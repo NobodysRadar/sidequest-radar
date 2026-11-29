@@ -1,44 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 29.11.2026, 11:02 Uhr
+# 🎮 Sidequest-Radar – Stand 29.11.2026, 14:13 Uhr
 
-Gesichtet: **153 GTA-6-Shorts** der letzten 24 Std. · Median 12.312 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **156 GTA-6-Shorts** der letzten 24 Std. · Median 12.600 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 21 | 21 | 311.892 | Cuando No Paras de Jugar GTA 6🤣⚠️ comedia (57.470) | `4SInviNQanU` |
-| 2 | 🌴 Vice City & Leonida | 10 | 9 | 224.546 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (106.970) | `BcRxldG8Fjw` |
-| 3 | 📱 Handy & Social Media | 4 | 4 | 126.189 | TECHNO MIMIC MUNNA BHAIYA technogamerz ujjwal techno gta6 gta5 (96.200) | `S0Pg-OV-knw` |
-| 4 | 🚗 Autos & Crashs | 14 | 13 | 79.298 | Grand Theft Auto VI Characters Are Color Mixing gta gaming gta6 rocks… (18.666) | `7Lxbmsf6JEI` |
-| 5 | 💥 Physik & Glitches | 8 | 7 | 55.489 | Verity GLITCHES GTA VI😳 (18.851) | `zVG3Y_8vxbA` |
-| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 21.006 | Gta 6 Marathon Core shorts gamerfleet gta6 (8.626) | `kapDxropoHg` |
-| 7 | 🗺️ Orte & Geheimnisse | 5 | 5 | 18.576 | ¡SONIC ACABA DE HACER UNA REFERENCIA A GTA VI! 🤯 (7.834) | `MGbHhpxvbtY` |
+| 1 | 🧑 Jason & Lucia | 23 | 21 | 345.604 | APA YANG TERJADI TERHADAP JASON DAN LUCIA DI CHAPTER 4.... GTA 6 GAME… (69.506) | `FqsOxDalo6U` |
+| 2 | 🌴 Vice City & Leonida | 11 | 11 | 220.199 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (61.134) | `vdA36LS3lNI` |
+| 3 | 📱 Handy & Social Media | 6 | 6 | 160.443 | TECHNO MIMIC MUNNA BHAIYA technogamerz ujjwal techno gta6 gta5 (101.028) | `S0Pg-OV-knw` |
+| 4 | 🚗 Autos & Crashs | 12 | 11 | 119.022 | This is Why GTA 6 Sold 50 Million Copies in Just 7 Days (26.915) | `LFN-GGt4CNw` |
+| 5 | 💥 Physik & Glitches | 8 | 8 | 66.785 | This is Why GTA 6 Sold 50 Million Copies in Just 7 Days (26.915) | `LFN-GGt4CNw` |
+| 6 | 🗺️ Orte & Geheimnisse | 7 | 6 | 63.712 | This is Why GTA 6 Sold 50 Million Copies in Just 7 Days (26.915) | `LFN-GGt4CNw` |
+| 7 | 🧍 NPC-Reaktionen | 6 | 6 | 56.402 | This is Why GTA 6 Sold 50 Million Copies in Just 7 Days (26.915) | `LFN-GGt4CNw` |
+| 8 | 🎱 Aktivitäten & Alltag | 3 | 3 | 18.580 | How to Get MAX Stats in GTA 6 (Fastest Way) gta6 (10.706) | `ob7Gvjx1eOg` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| gta gta6 shorts kpop | 992.641 | 6.0 | `nwSqIlnc_tA` |
-| GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 620.666 | 23.0 | `3kI0FUPn9GM` |
-| GTA 6, 7, 8, 9, 10 💀🎮 shorts shortsfeed | 256.128 | 18.2 | `GimOGCUz_sQ` |
-| 跟我的节奏一起来啊 gta gta6 shorts kpop | 208.570 | 20.0 | `6yVtbLC5gwo` |
-| gta gta6 shorts | 169.311 | 21.0 | `Bjz5B3Xcawo` |
+| gta gta6 shorts kpop | 1.501.842 | 9.2 | `nwSqIlnc_tA` |
+| When you plan to buy PS5 gta gta6 ps5 trending viral shorts funny gta… | 342.749 | 8.7 | `g6KYLJuATwI` |
+| 勇敢的小狗！！！ GTA GTA6 shorts | 322.193 | 3.2 | `ZfVrpujP89g` |
+| GTA 6, 7, 8, 9, 10 💀🎮 shorts shortsfeed | 289.860 | 21.4 | `GimOGCUz_sQ` |
+| 跟我的节奏一起来啊 gta gta6 shorts kpop | 192.519 | 23.2 | `6yVtbLC5gwo` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (7) · gaming (6) · city (5) · trend (5) · gangnam (5) · vice (5) · style (5) · gtavi (4) · playing (4) · edit (4)
+viral (7) · gtavi (6) · vice (6) · city (6) · gaming (5) · comedy (5) · gangnam (5) · playing (4) · style (4) · trend (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | gta gta6 shorts kpop | 5.988.479 | 6.0 | 992.641 | `nwSqIlnc_tA` |
-| 2 | GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 14.282.623 | 23.0 | 620.666 | `3kI0FUPn9GM` |
-| 3 | GTA 6, 7, 8, 9, 10 💀🎮 shorts shortsfeed | 4.660.639 | 18.2 | 256.128 | `GimOGCUz_sQ` |
-| 4 | 跟我的节奏一起来啊 gta gta6 shorts kpop | 4.177.214 | 20.0 | 208.570 | `6yVtbLC5gwo` |
-| 5 | gta gta6 shorts | 3.561.983 | 21.0 | 169.311 | `Bjz5B3Xcawo` |
-| 6 | Shakira NO ESTÁ en GTA 6 😭 youtubeshorts shorts | 2.072.340 | 18.0 | 114.897 | `Z9YcP9lv2UU` |
-| 7 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 2.356.532 | 22.0 | 106.970 | `BcRxldG8Fjw` |
-| 8 | TECHNO MIMIC MUNNA BHAIYA technogamerz ujjwal techno gta6 gta5 | 809.501 | 8.4 | 96.200 | `S0Pg-OV-knw` |
-| 9 | 变变变变变 gta gta6 shorts kpop | 1.504.355 | 19.0 | 79.027 | `EWgcEbcdnmM` |
-| 10 | gta gta6 shorts | 1.648.236 | 22.5 | 73.153 | `JMJrCew_gxQ` |
+| 1 | gta gta6 shorts kpop | 13.857.813 | 9.2 | 1.501.842 | `nwSqIlnc_tA` |
+| 2 | When you plan to buy PS5 gta gta6 ps5 trending viral shorts funny gta… | 2.989.342 | 8.7 | 342.749 | `g6KYLJuATwI` |
+| 3 | 勇敢的小狗！！！ GTA GTA6 shorts | 1.041.039 | 3.2 | 322.193 | `ZfVrpujP89g` |
+| 4 | GTA 6, 7, 8, 9, 10 💀🎮 shorts shortsfeed | 6.200.335 | 21.4 | 289.860 | `GimOGCUz_sQ` |
+| 5 | 跟我的节奏一起来啊 gta gta6 shorts kpop | 4.470.716 | 23.2 | 192.519 | `6yVtbLC5gwo` |
+| 6 | gta gta6 shorts | 398.191 | 2.5 | 160.940 | `lSYKm2OJqxU` |
+| 7 | TECHNO MIMIC MUNNA BHAIYA technogamerz ujjwal techno gta6 gta5 | 1.172.846 | 11.6 | 101.028 | `S0Pg-OV-knw` |
+| 8 | Shakira NO ESTÁ en GTA 6 😭 youtubeshorts shorts | 2.128.730 | 21.2 | 100.266 | `Z9YcP9lv2UU` |
+| 9 | gta gta6 shorts kpop | 518.727 | 5.6 | 92.109 | `6FatlYhcEj8` |
+| 10 | GTA 6 MULTIPLAYER IS RUNNING ON PC shorts | 1.495.632 | 17.6 | 84.876 | `59gFtF93PWg` |
