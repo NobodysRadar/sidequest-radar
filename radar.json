@@ -1,124 +1,135 @@
 {
- "stand_utc": "2026-11-29T07:28:08Z",
- "gesichtet": 148,
- "median_vph": 12214.95,
+ "stand_utc": "2026-11-29T10:02:17Z",
+ "gesichtet": 153,
+ "median_vph": 12312.0,
  "trends": [
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 8,
-   "channels": 7,
-   "vph_sum": 474723,
-   "top": {
-    "id": "leBm8LwPBNY",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 295777.2
-   }
-  },
-  {
    "theme": "🧑 Jason & Lucia",
-   "videos": 13,
-   "channels": 13,
-   "vph_sum": 176523,
+   "videos": 21,
+   "channels": 21,
+   "vph_sum": 311892,
    "top": {
     "id": "4SInviNQanU",
     "title": "Cuando No Paras de Jugar GTA 6🤣⚠️ comedia",
-    "vph": 65577.2
+    "vph": 57469.5
+   }
+  },
+  {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 10,
+   "channels": 9,
+   "vph_sum": 224546,
+   "top": {
+    "id": "BcRxldG8Fjw",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 106970.1
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 6,
-   "channels": 5,
-   "vph_sum": 139727,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 126189,
    "top": {
-    "id": "2fGNg-fzOTQ",
-    "title": "Part 3 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
-    "vph": 71224.9
+    "id": "S0Pg-OV-knw",
+    "title": "TECHNO MIMIC MUNNA BHAIYA technogamerz ujjwal techno gta6 gta5",
+    "vph": 96199.5
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 97075,
+   "videos": 14,
+   "channels": 13,
+   "vph_sum": 79298,
    "top": {
-    "id": "2fGNg-fzOTQ",
-    "title": "Part 3 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
-    "vph": 71224.9
+    "id": "7Lxbmsf6JEI",
+    "title": "Grand Theft Auto VI Characters Are Color Mixing gta gaming gta6 rocks…",
+    "vph": 18665.5
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 43926,
+   "videos": 8,
+   "channels": 7,
+   "vph_sum": 55489,
    "top": {
     "id": "zVG3Y_8vxbA",
     "title": "Verity GLITCHES GTA VI😳",
-    "vph": 19267.7
+    "vph": 18851.4
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
+   "videos": 4,
    "channels": 4,
-   "vph_sum": 26221,
+   "vph_sum": 21006,
    "top": {
-    "id": "_Q3xsFooJZQ",
-    "title": "This NPC Can TELEPORT in GTA 6! 😱",
-    "vph": 8529.2
+    "id": "kapDxropoHg",
+    "title": "Gta 6 Marathon Core shorts gamerfleet gta6",
+    "vph": 8626.5
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 18576,
+   "top": {
+    "id": "MGbHhpxvbtY",
+    "title": "¡SONIC ACABA DE HACER UNA REFERENCIA A GTA VI! 🤯",
+    "vph": 7833.5
    }
   }
  ],
  "geruechte": [
   {
+   "id": "nwSqIlnc_tA",
+   "title": "gta gta6 shorts kpop",
+   "views": 5988479,
+   "likes": 51738,
+   "comments": 5,
+   "hours": 6.0,
+   "vph": 992641.3,
+   "themes": []
+  },
+  {
    "id": "3kI0FUPn9GM",
    "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 12926458,
+   "views": 14282623,
    "likes": 0,
-   "comments": 7,
-   "hours": 20.4,
-   "vph": 632327.0,
-   "themes": []
-  },
-  {
-   "id": "6yVtbLC5gwo",
-   "title": "跟我的节奏一起来啊 gta gta6 shorts kpop",
-   "views": 3702332,
-   "likes": 12921,
    "comments": 8,
-   "hours": 17.5,
-   "vph": 212061.2,
-   "themes": []
-  },
-  {
-   "id": "fSXiADFqYgQ",
-   "title": "什么声音？大家都被吓到了吗？ gta gta6 shorts kpop",
-   "views": 3931275,
-   "likes": 25580,
-   "comments": 13,
-   "hours": 23.5,
-   "vph": 167550.4,
+   "hours": 23.0,
+   "vph": 620666.2,
    "themes": []
   },
   {
    "id": "GimOGCUz_sQ",
    "title": "GTA 6, 7, 8, 9, 10 💀🎮 shorts shortsfeed",
-   "views": 2385916,
-   "likes": 48901,
-   "comments": 92,
-   "hours": 15.6,
-   "vph": 152675.2,
+   "views": 4660639,
+   "likes": 67930,
+   "comments": 123,
+   "hours": 18.2,
+   "vph": 256128.5,
+   "themes": []
+  },
+  {
+   "id": "6yVtbLC5gwo",
+   "title": "跟我的节奏一起来啊 gta gta6 shorts kpop",
+   "views": 4177214,
+   "likes": 13767,
+   "comments": 8,
+   "hours": 20.0,
+   "vph": 208570.0,
    "themes": []
   },
   {
    "id": "Bjz5B3Xcawo",
    "title": "gta gta6 shorts",
-   "views": 2399009,
-   "likes": 14997,
-   "comments": 4,
-   "hours": 18.5,
-   "vph": 129893.3,
+   "views": 3561983,
+   "likes": 19805,
+   "comments": 5,
+   "hours": 21.0,
+   "vph": 169310.7,
    "themes": []
   }
  ],
@@ -128,15 +139,15 @@
    7
   ],
   [
-   "gtavi",
+   "gaming",
    6
   ],
   [
-   "vice",
+   "city",
    5
   ],
   [
-   "city",
+   "trend",
    5
   ],
   [
@@ -144,127 +155,129 @@
    5
   ],
   [
-   "playing",
-   5
-  ],
-  [
-   "moments",
+   "vice",
    5
   ],
   [
    "style",
+   5
+  ],
+  [
+   "gtavi",
    4
   ],
   [
-   "trend",
+   "playing",
    4
   ],
   [
-   "comedy",
+   "edit",
    4
   ]
  ],
  "top10": [
   {
+   "id": "nwSqIlnc_tA",
+   "title": "gta gta6 shorts kpop",
+   "views": 5988479,
+   "likes": 51738,
+   "comments": 5,
+   "hours": 6.0,
+   "vph": 992641.3,
+   "themes": []
+  },
+  {
    "id": "3kI0FUPn9GM",
    "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 12926458,
+   "views": 14282623,
    "likes": 0,
-   "comments": 7,
-   "hours": 20.4,
-   "vph": 632327.0,
-   "themes": []
-  },
-  {
-   "id": "leBm8LwPBNY",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 6764560,
-   "likes": 0,
-   "comments": 20,
-   "hours": 22.9,
-   "vph": 295777.2,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "6yVtbLC5gwo",
-   "title": "跟我的节奏一起来啊 gta gta6 shorts kpop",
-   "views": 3702332,
-   "likes": 12921,
    "comments": 8,
-   "hours": 17.5,
-   "vph": 212061.2,
-   "themes": []
-  },
-  {
-   "id": "fSXiADFqYgQ",
-   "title": "什么声音？大家都被吓到了吗？ gta gta6 shorts kpop",
-   "views": 3931275,
-   "likes": 25580,
-   "comments": 13,
-   "hours": 23.5,
-   "vph": 167550.4,
+   "hours": 23.0,
+   "vph": 620666.2,
    "themes": []
   },
   {
    "id": "GimOGCUz_sQ",
    "title": "GTA 6, 7, 8, 9, 10 💀🎮 shorts shortsfeed",
-   "views": 2385916,
-   "likes": 48901,
-   "comments": 92,
-   "hours": 15.6,
-   "vph": 152675.2,
+   "views": 4660639,
+   "likes": 67930,
+   "comments": 123,
+   "hours": 18.2,
+   "vph": 256128.5,
+   "themes": []
+  },
+  {
+   "id": "6yVtbLC5gwo",
+   "title": "跟我的节奏一起来啊 gta gta6 shorts kpop",
+   "views": 4177214,
+   "likes": 13767,
+   "comments": 8,
+   "hours": 20.0,
+   "vph": 208570.0,
    "themes": []
   },
   {
    "id": "Bjz5B3Xcawo",
    "title": "gta gta6 shorts",
-   "views": 2399009,
-   "likes": 14997,
-   "comments": 4,
-   "hours": 18.5,
-   "vph": 129893.3,
+   "views": 3561983,
+   "likes": 19805,
+   "comments": 5,
+   "hours": 21.0,
+   "vph": 169310.7,
    "themes": []
   },
   {
    "id": "Z9YcP9lv2UU",
    "title": "Shakira NO ESTÁ en GTA 6 😭 youtubeshorts shorts",
-   "views": 1970669,
-   "likes": 32977,
-   "comments": 85,
-   "hours": 15.5,
-   "vph": 127407.9,
+   "views": 2072340,
+   "likes": 33726,
+   "comments": 90,
+   "hours": 18.0,
+   "vph": 114897.1,
+   "themes": []
+  },
+  {
+   "id": "BcRxldG8Fjw",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 2356532,
+   "likes": 0,
+   "comments": 17,
+   "hours": 22.0,
+   "vph": 106970.1,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "S0Pg-OV-knw",
+   "title": "TECHNO MIMIC MUNNA BHAIYA technogamerz ujjwal techno gta6 gta5",
+   "views": 809501,
+   "likes": 0,
+   "comments": 25,
+   "hours": 8.4,
+   "vph": 96199.5,
+   "themes": [
+    "📱 Handy & Social Media"
+   ]
+  },
+  {
+   "id": "EWgcEbcdnmM",
+   "title": "变变变变变 gta gta6 shorts kpop",
+   "views": 1504355,
+   "likes": 5990,
+   "comments": 9,
+   "hours": 19.0,
+   "vph": 79027.1,
    "themes": []
   },
   {
    "id": "JMJrCew_gxQ",
    "title": "gta gta6 shorts",
-   "views": 1580483,
-   "likes": 5806,
+   "views": 1648236,
+   "likes": 5973,
    "comments": 3,
-   "hours": 20.0,
-   "vph": 79173.0,
-   "themes": []
-  },
-  {
-   "id": "RP8ZF57NXus",
-   "title": "gta gta6 shorts",
-   "views": 1449318,
-   "likes": 5601,
-   "comments": 4,
-   "hours": 19.5,
-   "vph": 74452.7,
-   "themes": []
-  },
-  {
-   "id": "EWgcEbcdnmM",
-   "title": "变变变变变 gta gta6 shorts kpop",
-   "views": 1224927,
-   "likes": 5162,
-   "comments": 8,
-   "hours": 16.5,
-   "vph": 74387.5,
+   "hours": 22.5,
+   "vph": 73152.6,
    "themes": []
   }
  ],
