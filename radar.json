@@ -1,211 +1,221 @@
 {
- "stand_utc": "2026-11-29T21:58:45Z",
- "gesichtet": 144,
- "median_vph": 16971.5,
+ "stand_utc": "2026-11-30T01:32:17Z",
+ "gesichtet": 146,
+ "median_vph": 14286.150000000001,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 12,
-   "channels": 12,
-   "vph_sum": 4024894,
+   "videos": 22,
+   "channels": 21,
+   "vph_sum": 3705728,
    "top": {
     "id": "TH3m5TXv0CI",
     "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 2265037.8
-   }
-  },
-  {
-   "theme": "📱 Handy & Social Media",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 356027,
-   "top": {
-    "id": "KyrsKQAh2dE",
-    "title": "Jynxzi Breaks Down NickEh30's GTA 6 Playthrough! 💀😭",
-    "vph": 144353.7
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 261799,
-   "top": {
-    "id": "KyrsKQAh2dE",
-    "title": "Jynxzi Breaks Down NickEh30's GTA 6 Playthrough! 💀😭",
-    "vph": 144353.7
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 152160,
-   "top": {
-    "id": "7uMzbZRA--0",
-    "title": "FAMILY FRIENDLY GTA 6! (Day 12)",
-    "vph": 63848.1
-   }
-  },
-  {
-   "theme": "🚗 Autos & Crashs",
-   "videos": 10,
-   "channels": 10,
-   "vph_sum": 147985,
-   "top": {
-    "id": "uvDZU17sHE4",
-    "title": "Part 4 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
-    "vph": 70103.8
+    "vph": 1865441.2
    }
   },
   {
    "theme": "🎱 Aktivitäten & Alltag",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 109918,
+   "vph_sum": 277626,
    "top": {
-    "id": "7uMzbZRA--0",
+    "id": "CPAHMfCuELI",
     "title": "FAMILY FRIENDLY GTA 6! (Day 12)",
-    "vph": 63848.1
+    "vph": 177212.2
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 271570,
+   "top": {
+    "id": "CPAHMfCuELI",
+    "title": "FAMILY FRIENDLY GTA 6! (Day 12)",
+    "vph": 177212.2
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 7,
+   "channels": 6,
+   "vph_sum": 145205,
+   "top": {
+    "id": "S0Pg-OV-knw",
+    "title": "TECHNO MIMIC MUNNA BHAIYA technogamerz ujjwal techno gta6 gta5",
+    "vph": 91416.8
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 64682,
+   "videos": 11,
+   "channels": 10,
+   "vph_sum": 102815,
    "top": {
-    "id": "s2DxxosFG_c",
-    "title": "GTA 6 Secretos 😱☠️ mrrelevante videojuegos",
-    "vph": 27112.5
+    "id": "C28iCgGJjIo",
+    "title": "GTA 6 se puso raro 😳⚠️ comedia",
+    "vph": 25340.4
+   }
+  },
+  {
+   "theme": "🚗 Autos & Crashs",
+   "videos": 8,
+   "channels": 7,
+   "vph_sum": 78418,
+   "top": {
+    "id": "jz2twQOa31Q",
+    "title": "CELLBIT (clone) JOGANDO GTA 6",
+    "vph": 24115.1
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 45326,
+   "top": {
+    "id": "D5k1VB30p7U",
+    "title": "Glitch dei Soldi su Gta 6",
+    "vph": 22804.7
    }
   },
   {
    "theme": "🚓 Polizei & Verfolgung",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 57373,
+   "vph_sum": 43670,
    "top": {
-    "id": "UFWqLTNIiAA",
-    "title": "Trick to avoid the cops in GTA 6 💀",
-    "vph": 28084.1
+    "id": "lp0sB5n4TWM",
+    "title": "GTA VI MUST WATCH🔥🔥 gta6 bank robbery police moneyheist",
+    "vph": 28644.7
    }
   },
   {
-   "theme": "💥 Physik & Glitches",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 15897,
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 6,
+   "channels": 5,
+   "vph_sum": 27350,
    "top": {
-    "id": "P-DvOyzkEDQ",
-    "title": "BRO BIKIN MOD MENU GTA 6🤔 gta6 grandtheftauto ps5 games streamer hulk…",
-    "vph": 6872.3
+    "id": "6AQTCHUFrbU",
+    "title": "POV: Robbing A Store (GTA 6) 💀 shorts gta",
+    "vph": 7032.6
    }
   }
  ],
  "geruechte": [
   {
-   "id": "nwSqIlnc_tA",
-   "title": "gta gta6 shorts kpop",
-   "views": 21151429,
-   "likes": 96346,
-   "comments": 9,
-   "hours": 18.0,
-   "vph": 1176769.6,
+   "id": "WmnSCQYJpgs",
+   "title": "GTA 6-Hulk Vs Spiderman Challenge 🤣 18 hulk spiderman gta",
+   "views": 33972845,
+   "likes": 77023,
+   "comments": 36,
+   "hours": 15.0,
+   "vph": 2259689.1,
    "themes": []
   },
   {
    "id": "ZfVrpujP89g",
    "title": "勇敢的小狗！！！ GTA GTA6 shorts",
-   "views": 12630458,
-   "likes": 262672,
-   "comments": 628,
-   "hours": 12.0,
-   "vph": 1054468.3,
+   "views": 16710494,
+   "likes": 374296,
+   "comments": 916,
+   "hours": 15.5,
+   "vph": 1075542.8,
+   "themes": []
+  },
+  {
+   "id": "nwSqIlnc_tA",
+   "title": "gta gta6 shorts kpop",
+   "views": 21319391,
+   "likes": 97199,
+   "comments": 9,
+   "hours": 21.5,
+   "vph": 990084.0,
    "themes": []
   },
   {
    "id": "MSHhtuEdU8U",
    "title": "这个不要那个也不要 gta gta6 shorts",
-   "views": 7918350,
-   "likes": 62163,
-   "comments": 15,
-   "hours": 9.0,
-   "vph": 882597.2,
+   "views": 8474244,
+   "likes": 66480,
+   "comments": 19,
+   "hours": 12.5,
+   "vph": 676294.1,
    "themes": []
   },
   {
    "id": "Ojvz6D5t7Ic",
    "title": "gta gta6 shorts",
-   "views": 4710138,
-   "likes": 18156,
-   "comments": 2,
-   "hours": 12.0,
-   "vph": 393249.5,
-   "themes": []
-  },
-  {
-   "id": "g6KYLJuATwI",
-   "title": "When you plan to buy PS5 gta gta6 ps5 trending viral shorts funny gta…",
-   "views": 6735535,
-   "likes": 35500,
-   "comments": 43,
-   "hours": 17.5,
-   "vph": 385579.8,
+   "views": 5026518,
+   "likes": 19910,
+   "comments": 3,
+   "hours": 15.5,
+   "vph": 323534.9,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   9
+   16
   ],
   [
    "vice",
-   8
+   12
   ],
   [
    "city",
-   8
+   12
   ],
   [
    "gangnam",
-   8
+   12
   ],
   [
    "style",
-   7
+   10
   ],
   [
    "trend",
-   7
+   10
   ],
   [
    "comedy",
    7
   ],
   [
+   "trending",
+   4
+  ],
+  [
    "gtavi",
-   5
-  ],
-  [
-   "moments",
    4
   ],
   [
-   "ranking",
-   4
+   "family",
+   3
   ]
  ],
  "top10": [
   {
+   "id": "WmnSCQYJpgs",
+   "title": "GTA 6-Hulk Vs Spiderman Challenge 🤣 18 hulk spiderman gta",
+   "views": 33972845,
+   "likes": 77023,
+   "comments": 36,
+   "hours": 15.0,
+   "vph": 2259689.1,
+   "themes": []
+  },
+  {
    "id": "TH3m5TXv0CI",
    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 31646307,
-   "likes": 80636,
-   "comments": 107,
-   "hours": 14.0,
-   "vph": 2265037.8,
+   "views": 32701952,
+   "likes": 82418,
+   "comments": 109,
+   "hours": 17.5,
+   "vph": 1865441.2,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
@@ -213,95 +223,86 @@
   {
    "id": "vdA36LS3lNI",
    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 19838756,
+   "views": 25156910,
    "likes": 0,
-   "comments": 641,
-   "hours": 14.0,
-   "vph": 1420240.4,
+   "comments": 1035,
+   "hours": 17.5,
+   "vph": 1435294.0,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "nwSqIlnc_tA",
-   "title": "gta gta6 shorts kpop",
-   "views": 21151429,
-   "likes": 96346,
-   "comments": 9,
-   "hours": 18.0,
-   "vph": 1176769.6,
+   "id": "ZfVrpujP89g",
+   "title": "勇敢的小狗！！！ GTA GTA6 shorts",
+   "views": 16710494,
+   "likes": 374296,
+   "comments": 916,
+   "hours": 15.5,
+   "vph": 1075542.8,
    "themes": []
   },
   {
-   "id": "ZfVrpujP89g",
-   "title": "勇敢的小狗！！！ GTA GTA6 shorts",
-   "views": 12630458,
-   "likes": 262672,
-   "comments": 628,
-   "hours": 12.0,
-   "vph": 1054468.3,
+   "id": "nwSqIlnc_tA",
+   "title": "gta gta6 shorts kpop",
+   "views": 21319391,
+   "likes": 97199,
+   "comments": 9,
+   "hours": 21.5,
+   "vph": 990084.0,
    "themes": []
   },
   {
    "id": "MSHhtuEdU8U",
    "title": "这个不要那个也不要 gta gta6 shorts",
-   "views": 7918350,
-   "likes": 62163,
-   "comments": 15,
-   "hours": 9.0,
-   "vph": 882597.2,
+   "views": 8474244,
+   "likes": 66480,
+   "comments": 19,
+   "hours": 12.5,
+   "vph": 676294.1,
    "themes": []
   },
   {
    "id": "Ojvz6D5t7Ic",
    "title": "gta gta6 shorts",
-   "views": 4710138,
-   "likes": 18156,
-   "comments": 2,
-   "hours": 12.0,
-   "vph": 393249.5,
+   "views": 5026518,
+   "likes": 19910,
+   "comments": 3,
+   "hours": 15.5,
+   "vph": 323534.9,
    "themes": []
   },
   {
    "id": "g6KYLJuATwI",
    "title": "When you plan to buy PS5 gta gta6 ps5 trending viral shorts funny gta…",
-   "views": 6735535,
-   "likes": 35500,
+   "views": 6743693,
+   "likes": 36109,
    "comments": 43,
-   "hours": 17.5,
-   "vph": 385579.8,
+   "hours": 21.0,
+   "vph": 320710.5,
    "themes": []
   },
   {
    "id": "yCJk56Yx9eg",
    "title": "GTA 6 revealed his true nature",
-   "views": 636446,
-   "likes": 13707,
-   "comments": 140,
-   "hours": 3.7,
-   "vph": 173485.2,
+   "views": 1568693,
+   "likes": 22872,
+   "comments": 222,
+   "hours": 7.2,
+   "vph": 217049.4,
    "themes": []
   },
   {
-   "id": "KeqmczDwMSw",
-   "title": "gta gta6 shorts",
-   "views": 1719559,
-   "likes": 6529,
-   "comments": 2,
-   "hours": 10.0,
-   "vph": 172468.9,
-   "themes": []
-  },
-  {
-   "id": "BARdpafvv7Y",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 3278087,
-   "likes": 0,
-   "comments": 4,
-   "hours": 19.4,
-   "vph": 169123.9,
+   "id": "CPAHMfCuELI",
+   "title": "FAMILY FRIENDLY GTA 6! (Day 12)",
+   "views": 1977712,
+   "likes": 9317,
+   "comments": 0,
+   "hours": 11.2,
+   "vph": 177212.2,
    "themes": [
-    "🌴 Vice City & Leonida"
+    "🗺️ Orte & Geheimnisse",
+    "🎱 Aktivitäten & Alltag"
    ]
   }
  ],
