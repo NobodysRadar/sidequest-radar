@@ -1,283 +1,306 @@
 {
- "stand_utc": "2026-11-30T07:50:01Z",
- "gesichtet": 143,
- "median_vph": 15312.0,
+ "stand_utc": "2026-11-30T10:37:02Z",
+ "gesichtet": 144,
+ "median_vph": 11014.7,
  "trends": [
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 16,
-   "channels": 15,
-   "vph_sum": 3363970,
-   "top": {
-    "id": "vdA36LS3lNI",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 1598313.9
-   }
-  },
-  {
    "theme": "🧑 Jason & Lucia",
-   "videos": 9,
-   "channels": 9,
-   "vph_sum": 250911,
+   "videos": 16,
+   "channels": 14,
+   "vph_sum": 315893,
    "top": {
     "id": "fOdNd6-jKWQ",
     "title": "Lucia's Laugh in GTA 6 vs the Real Actress 😭❤️ gta6",
-    "vph": 100005.3
+    "vph": 127201.6
+   }
+  },
+  {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 242726,
+   "top": {
+    "id": "Qg4dRG-H5NY",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 56021.6
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 190514,
+   "videos": 15,
+   "channels": 13,
+   "vph_sum": 224629,
    "top": {
     "id": "UHYxMVIZdTo",
     "title": "Part 5 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
-    "vph": 78183.5
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 120424,
-   "top": {
-    "id": "IhNyj9A6fkE",
-    "title": "GTA 6 NPCs better watch their language",
-    "vph": 52353.9
+    "vph": 92998.6
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 66263,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 98366,
    "top": {
     "id": "nvlVQNc6K0Q",
     "title": "Michael Finally Found His Boat In GTA 6 gta6 nedluke",
-    "vph": 51163.8
-   }
-  },
-  {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 63704,
-   "top": {
-    "id": "R0iFF56BtE4",
-    "title": "POV: GTA 6 Cops React To Your Wanted Level...",
-    "vph": 45741.1
+    "vph": 54023.2
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 5,
-   "channels": 4,
-   "vph_sum": 58846,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 96860,
    "top": {
     "id": "sNT2PiWoN2k",
     "title": "Ranking five funniest GTA 6 gift ever moments 🎯 shorts",
-    "vph": 22211.8
+    "vph": 54492.2
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 95563,
+   "top": {
+    "id": "UHYxMVIZdTo",
+    "title": "Part 5 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
+    "vph": 92998.6
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 7,
+   "channels": 6,
+   "vph_sum": 79427,
+   "top": {
+    "id": "nvlVQNc6K0Q",
+    "title": "Michael Finally Found His Boat In GTA 6 gta6 nedluke",
+    "vph": 54023.2
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 4,
+   "channels": 3,
+   "vph_sum": 67126,
+   "top": {
+    "id": "R0iFF56BtE4",
+    "title": "POV: GTA 6 Cops React To Your Wanted Level...",
+    "vph": 48290.5
+   }
+  },
+  {
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 22622,
+   "top": {
+    "id": "5rYoI9ngBs0",
+    "title": "Beers in GTA 6 are the best weapons part 2 😭 gta6 gtavi",
+    "vph": 16764.8
    }
   }
  ],
  "geruechte": [
   {
-   "id": "WmnSCQYJpgs",
-   "title": "GTA 6-Hulk Vs Spiderman Challenge 🤣 18 hulk spiderman gta",
-   "views": 36221790,
-   "likes": 82074,
-   "comments": 32,
-   "hours": 21.3,
-   "vph": 1698174.3,
-   "themes": []
-  },
-  {
-   "id": "ZfVrpujP89g",
-   "title": "勇敢的小狗！！！ GTA GTA6 shorts",
-   "views": 27550295,
-   "likes": 544497,
-   "comments": 1178,
-   "hours": 21.8,
-   "vph": 1261902.8,
-   "themes": []
-  },
-  {
    "id": "MSHhtuEdU8U",
    "title": "这个不要那个也不要 gta gta6 shorts",
-   "views": 9222669,
-   "likes": 69378,
+   "views": 9231608,
+   "likes": 69410,
    "comments": 22,
-   "hours": 18.8,
-   "vph": 489891.2,
-   "themes": []
-  },
-  {
-   "id": "Ojvz6D5t7Ic",
-   "title": "gta gta6 shorts",
-   "views": 6400226,
-   "likes": 25339,
-   "comments": 3,
-   "hours": 21.8,
-   "vph": 293160.9,
+   "hours": 21.6,
+   "vph": 427200.0,
    "themes": []
   },
   {
    "id": "Txo6DIvO1l0",
    "title": "GTA 6-Hulk Vs Spiderman Challenge😱14 hulk spiderman gta",
-   "views": 4512648,
+   "views": 5675744,
    "likes": 0,
-   "comments": 3,
-   "hours": 18.5,
-   "vph": 243570.6,
-   "themes": []
-  }
- ],
- "woerter": [
-  [
-   "viral",
-   11
-  ],
-  [
-   "trend",
-   11
-  ],
-  [
-   "style",
-   10
-  ],
-  [
-   "gangnam",
-   10
-  ],
-  [
-   "city",
-   10
-  ],
-  [
-   "vice",
-   10
-  ],
-  [
-   "comedy",
-   8
-  ],
-  [
-   "spiderman",
-   4
-  ],
-  [
-   "moments",
-   4
-  ],
-  [
-   "gtavi",
-   4
-  ]
- ],
- "top10": [
-  {
-   "id": "WmnSCQYJpgs",
-   "title": "GTA 6-Hulk Vs Spiderman Challenge 🤣 18 hulk spiderman gta",
-   "views": 36221790,
-   "likes": 82074,
-   "comments": 32,
+   "comments": 4,
    "hours": 21.3,
-   "vph": 1698174.3,
-   "themes": []
-  },
-  {
-   "id": "vdA36LS3lNI",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 38076470,
-   "likes": 0,
-   "comments": 1812,
-   "hours": 23.8,
-   "vph": 1598313.9,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "TH3m5TXv0CI",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 34163030,
-   "likes": 85609,
-   "comments": 112,
-   "hours": 23.8,
-   "vph": 1433857.8,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "ZfVrpujP89g",
-   "title": "勇敢的小狗！！！ GTA GTA6 shorts",
-   "views": 27550295,
-   "likes": 544497,
-   "comments": 1178,
-   "hours": 21.8,
-   "vph": 1261902.8,
-   "themes": []
-  },
-  {
-   "id": "MSHhtuEdU8U",
-   "title": "这个不要那个也不要 gta gta6 shorts",
-   "views": 9222669,
-   "likes": 69378,
-   "comments": 22,
-   "hours": 18.8,
-   "vph": 489891.2,
-   "themes": []
-  },
-  {
-   "id": "Ojvz6D5t7Ic",
-   "title": "gta gta6 shorts",
-   "views": 6400226,
-   "likes": 25339,
-   "comments": 3,
-   "hours": 21.8,
-   "vph": 293160.9,
-   "themes": []
-  },
-  {
-   "id": "Txo6DIvO1l0",
-   "title": "GTA 6-Hulk Vs Spiderman Challenge😱14 hulk spiderman gta",
-   "views": 4512648,
-   "likes": 0,
-   "comments": 3,
-   "hours": 18.5,
-   "vph": 243570.6,
+   "vph": 266333.3,
    "themes": []
   },
   {
    "id": "zdFckRewjp4",
    "title": "Tillu Plays GTA 6 in PS5🎮😂 shorts comedy funny olidavines",
-   "views": 2911903,
-   "likes": 21484,
-   "comments": 13,
-   "hours": 15.9,
-   "vph": 182569.4,
+   "views": 4437518,
+   "likes": 29749,
+   "comments": 14,
+   "hours": 18.7,
+   "vph": 236880.1,
    "themes": []
   },
   {
    "id": "yCJk56Yx9eg",
    "title": "GTA 6 revealed his true nature",
-   "views": 2441679,
-   "likes": 34512,
-   "comments": 278,
-   "hours": 13.5,
-   "vph": 180558.9,
+   "views": 2806289,
+   "likes": 38637,
+   "comments": 307,
+   "hours": 16.3,
+   "vph": 172096.2,
    "themes": []
   },
   {
    "id": "pGyMfIW0vSI",
    "title": "gta gta6 shorts",
-   "views": 2392698,
-   "likes": 9861,
+   "views": 2963021,
+   "likes": 12057,
    "comments": 3,
-   "hours": 18.8,
-   "vph": 127090.1,
+   "hours": 21.6,
+   "vph": 137110.9,
+   "themes": []
+  }
+ ],
+ "woerter": [
+  [
+   "moments",
+   8
+  ],
+  [
+   "viral",
+   6
+  ],
+  [
+   "ranking",
+   6
+  ],
+  [
+   "gaming",
+   6
+  ],
+  [
+   "comedy",
+   5
+  ],
+  [
+   "trend",
+   5
+  ],
+  [
+   "funniest",
+   5
+  ],
+  [
+   "vice",
+   4
+  ],
+  [
+   "gangnam",
+   4
+  ],
+  [
+   "city",
+   4
+  ]
+ ],
+ "top10": [
+  {
+   "id": "MSHhtuEdU8U",
+   "title": "这个不要那个也不要 gta gta6 shorts",
+   "views": 9231608,
+   "likes": 69410,
+   "comments": 22,
+   "hours": 21.6,
+   "vph": 427200.0,
+   "themes": []
+  },
+  {
+   "id": "Txo6DIvO1l0",
+   "title": "GTA 6-Hulk Vs Spiderman Challenge😱14 hulk spiderman gta",
+   "views": 5675744,
+   "likes": 0,
+   "comments": 4,
+   "hours": 21.3,
+   "vph": 266333.3,
+   "themes": []
+  },
+  {
+   "id": "zdFckRewjp4",
+   "title": "Tillu Plays GTA 6 in PS5🎮😂 shorts comedy funny olidavines",
+   "views": 4437518,
+   "likes": 29749,
+   "comments": 14,
+   "hours": 18.7,
+   "vph": 236880.1,
+   "themes": []
+  },
+  {
+   "id": "yCJk56Yx9eg",
+   "title": "GTA 6 revealed his true nature",
+   "views": 2806289,
+   "likes": 38637,
+   "comments": 307,
+   "hours": 16.3,
+   "vph": 172096.2,
+   "themes": []
+  },
+  {
+   "id": "pGyMfIW0vSI",
+   "title": "gta gta6 shorts",
+   "views": 2963021,
+   "likes": 12057,
+   "comments": 3,
+   "hours": 21.6,
+   "vph": 137110.9,
+   "themes": []
+  },
+  {
+   "id": "fOdNd6-jKWQ",
+   "title": "Lucia's Laugh in GTA 6 vs the Real Actress 😭❤️ gta6",
+   "views": 2898834,
+   "likes": 61026,
+   "comments": 705,
+   "hours": 22.8,
+   "vph": 127201.6,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
+  },
+  {
+   "id": "KeqmczDwMSw",
+   "title": "gta gta6 shorts",
+   "views": 2283340,
+   "likes": 8940,
+   "comments": 2,
+   "hours": 22.6,
+   "vph": 100996.2,
+   "themes": []
+  },
+  {
+   "id": "L1DHx-pDEFs",
+   "title": "When GTA 6 Is More Important Than Your Wife 😭🎮",
+   "views": 2024322,
+   "likes": 10777,
+   "comments": 145,
+   "hours": 21.6,
+   "vph": 93690.3,
+   "themes": []
+  },
+  {
+   "id": "UHYxMVIZdTo",
+   "title": "Part 5 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
+   "views": 665210,
+   "likes": 16411,
+   "comments": 0,
+   "hours": 7.2,
+   "vph": 92998.6,
+   "themes": [
+    "🚗 Autos & Crashs",
+    "📱 Handy & Social Media"
+   ]
+  },
+  {
+   "id": "oWCdXgr5gJc",
+   "title": "Comprou GTA 6 e esqueceu que NÃO tinha PS5! 😱",
+   "views": 1240526,
+   "likes": 163918,
+   "comments": 9556,
+   "hours": 19.6,
+   "vph": 63271.1,
    "themes": []
   }
  ],
