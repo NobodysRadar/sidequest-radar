@@ -1,105 +1,116 @@
 {
- "stand_utc": "2026-11-30T19:19:30Z",
- "gesichtet": 148,
- "median_vph": 12719.75,
+ "stand_utc": "2026-11-30T22:13:23Z",
+ "gesichtet": 146,
+ "median_vph": 15332.05,
  "trends": [
   {
-   "theme": "📱 Handy & Social Media",
-   "videos": 7,
-   "channels": 6,
-   "vph_sum": 269737,
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 17,
+   "channels": 16,
+   "vph_sum": 403217,
    "top": {
-    "id": "myfBrWkJnBY",
-    "title": "THE END Part 6 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
-    "vph": 101019.0
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 224239,
-   "top": {
-    "id": "sNT2PiWoN2k",
-    "title": "Ranking five funniest GTA 6 gift ever moments 🎯 shorts",
-    "vph": 141781.1
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 14,
-   "channels": 12,
-   "vph_sum": 220473,
-   "top": {
-    "id": "Oo79Dt9n1jw",
-    "title": "POV: You are an NPC 🚙 GTA 6",
-    "vph": 68381.5
+    "id": "mJi7FkRUZnY",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 125937.1
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 13,
-   "channels": 11,
-   "vph_sum": 212060,
+   "videos": 21,
+   "channels": 19,
+   "vph_sum": 346328,
    "top": {
     "id": "myfBrWkJnBY",
     "title": "THE END Part 6 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
-    "vph": 101019.0
+    "vph": 87127.0
    }
   },
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 14,
-   "channels": 12,
-   "vph_sum": 178330,
+   "theme": "📱 Handy & Social Media",
+   "videos": 8,
+   "channels": 7,
+   "vph_sum": 280143,
    "top": {
-    "id": "kFhigGHwL-k",
-    "title": "Let’s do this trend / Divya Ghamu Saran / Lucia from GTA VI shorts lu…",
-    "vph": 45292.4
+    "id": "myfBrWkJnBY",
+    "title": "THE END Part 6 - PLAYING GTA 6 UNTIL I BEAT IT 😎 GTA 6 MARATHON",
+    "vph": 87127.0
    }
   },
   {
-   "theme": "🔫 Waffen & Überfälle",
-   "videos": 4,
-   "channels": 3,
-   "vph_sum": 117790,
+   "theme": "💥 Physik & Glitches",
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 274319,
    "top": {
-    "id": "xie05_Uj7sk",
-    "title": "Aaj Karenge Bank Robbery in GTA 6 🛑",
-    "vph": 99751.1
+    "id": "sNT2PiWoN2k",
+    "title": "Ranking five funniest GTA 6 gift ever moments 🎯 shorts",
+    "vph": 129442.5
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 13,
+   "channels": 10,
+   "vph_sum": 250497,
+   "top": {
+    "id": "Oo79Dt9n1jw",
+    "title": "POV: You are an NPC 🚙 GTA 6",
+    "vph": 75835.3
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 12,
-   "channels": 11,
-   "vph_sum": 105104,
+   "videos": 13,
+   "channels": 12,
+   "vph_sum": 221934,
    "top": {
-    "id": "crwG5RO6iEE",
-    "title": "You Might Be Playing as a Clone in GTA 6",
-    "vph": 31353.0
+    "id": "LmDAg8-IqUU",
+    "title": "NickEh30 plays GTA 6! (Day 13)",
+    "vph": 65315.6
    }
   },
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 82693,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 12,
+   "channels": 10,
+   "vph_sum": 141088,
    "top": {
-    "id": "r3mKDQUvjg8",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 24892.7
+    "id": "kFhigGHwL-k",
+    "title": "Let’s do this trend / Divya Ghamu Saran / Lucia from GTA VI shorts lu…",
+    "vph": 41124.5
    }
   },
   {
    "theme": "🎱 Aktivitäten & Alltag",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 26473,
+   "vph_sum": 137258,
    "top": {
     "id": "LmDAg8-IqUU",
     "title": "NickEh30 plays GTA 6! (Day 13)",
-    "vph": 18819.7
+    "vph": 65315.6
+   }
+  },
+  {
+   "theme": "🚁 Flugzeuge & Helis",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 20027,
+   "top": {
+    "id": "rcWUpAYjsbw",
+    "title": "Helicopter Blade Crashes Have a NEW Ending in GTA 6",
+    "vph": 8898.2
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 19662,
+   "top": {
+    "id": "mQXPNCND088",
+    "title": "Detail Kecil GTA 6 Ini Terlalu Niat",
+    "vph": 8140.6
    }
   }
  ],
@@ -107,65 +118,85 @@
   {
    "id": "gQAuPMFp1yY",
    "title": "gta gta6 shorts",
-   "views": 8203936,
-   "likes": 37356,
-   "comments": 7,
-   "hours": 6.3,
-   "vph": 1298860.8,
+   "views": 9931924,
+   "likes": 40157,
+   "comments": 10,
+   "hours": 9.2,
+   "vph": 1077878.4,
    "themes": []
   },
   {
    "id": "wRv4OX6YKQk",
    "title": "I planned ahead, lost to accident gta gta6 shorts",
-   "views": 3179879,
-   "likes": 23307,
-   "comments": 9,
-   "hours": 10.3,
-   "vph": 308198.2,
+   "views": 4241453,
+   "likes": 29404,
+   "comments": 10,
+   "hours": 13.2,
+   "vph": 320940.1,
+   "themes": []
+  },
+  {
+   "id": "g2KUcURa9Zc",
+   "title": "gtavi",
+   "views": 3840510,
+   "likes": 0,
+   "comments": 28,
+   "hours": 15.7,
+   "vph": 244408.4,
    "themes": []
   },
   {
    "id": "kJM8caLcwxw",
    "title": "After GTA 6 PS5 Paglu Be Like 😱😍 funny comedy gift shorts",
-   "views": 1535393,
-   "likes": 6881,
+   "views": 1733718,
+   "likes": 6976,
    "comments": 7,
-   "hours": 5.8,
-   "vph": 263768.9,
+   "hours": 8.7,
+   "vph": 198842.6,
    "themes": []
   },
   {
    "id": "T1AfX9AcBE4",
    "title": "你会怎么选择？ GTA GTA6 shorts",
-   "views": 1646919,
-   "likes": 34953,
-   "comments": 99,
-   "hours": 9.3,
-   "vph": 176610.6,
-   "themes": []
-  },
-  {
-   "id": "6Zkah0lu0No",
-   "title": "Can My Brother Find Michael, Franklin & Trevor’s GTA 6 Houses to Win …",
-   "views": 2235100,
-   "likes": 106636,
-   "comments": 2272,
-   "hours": 12.8,
-   "vph": 174354.1,
+   "views": 2046489,
+   "likes": 39438,
+   "comments": 124,
+   "hours": 12.2,
+   "vph": 167426.4,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gaming",
-   8
+   "city",
+   12
+  ],
+  [
+   "viral",
+   12
+  ],
+  [
+   "vice",
+   12
+  ],
+  [
+   "trend",
+   11
+  ],
+  [
+   "gangnam",
+   10
+  ],
+  [
+   "style",
+   10
   ],
   [
    "comedy",
-   7
+   8
   ],
   [
-   "gtavi",
+   "gaming",
    7
   ],
   [
@@ -173,131 +204,113 @@
    6
   ],
   [
-   "seconds",
-   5
-  ],
-  [
    "rewatched",
    5
-  ],
-  [
-   "these",
-   5
-  ],
-  [
-   "viral",
-   5
-  ],
-  [
-   "nickeh",
-   4
-  ],
-  [
-   "trend",
-   4
   ]
  ],
  "top10": [
   {
    "id": "gQAuPMFp1yY",
    "title": "gta gta6 shorts",
-   "views": 8203936,
-   "likes": 37356,
-   "comments": 7,
-   "hours": 6.3,
-   "vph": 1298860.8,
+   "views": 9931924,
+   "likes": 40157,
+   "comments": 10,
+   "hours": 9.2,
+   "vph": 1077878.4,
    "themes": []
   },
   {
    "id": "wRv4OX6YKQk",
    "title": "I planned ahead, lost to accident gta gta6 shorts",
-   "views": 3179879,
-   "likes": 23307,
-   "comments": 9,
-   "hours": 10.3,
-   "vph": 308198.2,
+   "views": 4241453,
+   "likes": 29404,
+   "comments": 10,
+   "hours": 13.2,
+   "vph": 320940.1,
+   "themes": []
+  },
+  {
+   "id": "g2KUcURa9Zc",
+   "title": "gtavi",
+   "views": 3840510,
+   "likes": 0,
+   "comments": 28,
+   "hours": 15.7,
+   "vph": 244408.4,
    "themes": []
   },
   {
    "id": "kJM8caLcwxw",
    "title": "After GTA 6 PS5 Paglu Be Like 😱😍 funny comedy gift shorts",
-   "views": 1535393,
-   "likes": 6881,
+   "views": 1733718,
+   "likes": 6976,
    "comments": 7,
-   "hours": 5.8,
-   "vph": 263768.9,
+   "hours": 8.7,
+   "vph": 198842.6,
    "themes": []
   },
   {
    "id": "T1AfX9AcBE4",
    "title": "你会怎么选择？ GTA GTA6 shorts",
-   "views": 1646919,
-   "likes": 34953,
-   "comments": 99,
-   "hours": 9.3,
-   "vph": 176610.6,
+   "views": 2046489,
+   "likes": 39438,
+   "comments": 124,
+   "hours": 12.2,
+   "vph": 167426.4,
    "themes": []
   },
   {
    "id": "6Zkah0lu0No",
    "title": "Can My Brother Find Michael, Franklin & Trevor’s GTA 6 Houses to Win …",
-   "views": 2235100,
-   "likes": 106636,
-   "comments": 2272,
-   "hours": 12.8,
-   "vph": 174354.1,
-   "themes": []
-  },
-  {
-   "id": "-1KFgnZkjPU",
-   "title": "GTA 6 is love😭🫶🏻 funny comedy gta6 shorts koushalmonga",
-   "views": 1420333,
-   "likes": 6625,
-   "comments": 16,
-   "hours": 8.7,
-   "vph": 162605.0,
-   "themes": []
-  },
-  {
-   "id": "uEJDEfxjP60",
-   "title": "It was boring until this shot gta gta6 shorts kpop",
-   "views": 719843,
-   "likes": 4948,
-   "comments": 5,
-   "hours": 4.8,
-   "vph": 149521.5,
+   "views": 2293807,
+   "likes": 107514,
+   "comments": 2286,
+   "hours": 15.7,
+   "vph": 145940.8,
    "themes": []
   },
   {
    "id": "sNT2PiWoN2k",
    "title": "Ranking five funniest GTA 6 gift ever moments 🎯 shorts",
-   "views": 2596899,
+   "views": 2746036,
    "likes": 0,
-   "comments": 80,
-   "hours": 18.3,
-   "vph": 141781.1,
+   "comments": 87,
+   "hours": 21.2,
+   "vph": 129442.5,
    "themes": [
     "💥 Physik & Glitches"
    ]
   },
   {
-   "id": "2i0TOsKorIA",
-   "title": "Cool one second, embarrassed the next gta gta6 shorts",
-   "views": 1569460,
-   "likes": 4798,
-   "comments": 2,
-   "hours": 12.3,
-   "vph": 127369.6,
+   "id": "mJi7FkRUZnY",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 1790391,
+   "likes": 0,
+   "comments": 9,
+   "hours": 14.2,
+   "vph": 125937.1,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "-1KFgnZkjPU",
+   "title": "GTA 6 is love😭🫶🏻 funny comedy gta6 shorts koushalmonga",
+   "views": 1452808,
+   "likes": 6701,
+   "comments": 16,
+   "hours": 11.6,
+   "vph": 124887.5,
    "themes": []
   },
   {
-   "id": "Op0TyvTHzhk",
-   "title": "｜I rewatched these few seconds 10 times gta gta6 shorts",
-   "views": 852837,
-   "likes": 3227,
+   "id": "2i0TOsKorIA",
+   "title": "Cool one second, embarrassed the next gta gta6 shorts",
+   "views": 1688871,
+   "likes": 5218,
    "comments": 2,
-   "hours": 8.3,
-   "vph": 102441.1,
+   "hours": 15.2,
+   "vph": 110962.8,
    "themes": []
   }
  ],
