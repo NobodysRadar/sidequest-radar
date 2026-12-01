@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-01T20:16:11Z",
- "gesichtet": 145,
- "median_vph": 16202.8,
+ "stand_utc": "2026-12-01T22:53:11Z",
+ "gesichtet": 154,
+ "median_vph": 15971.900000000001,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 12,
-   "channels": 12,
-   "vph_sum": 271425,
+   "videos": 16,
+   "channels": 15,
+   "vph_sum": 419063,
    "top": {
-    "id": "pykvMcEe2nk",
+    "id": "GVWKRwIz_lk",
     "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 52903.6
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 244632,
-   "top": {
-    "id": "nWgorYJ7jK0",
-    "title": "NickEh30 plays GTA 6! (Final Day)",
-    "vph": 138729.6
+    "vph": 79606.8
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 17,
-   "channels": 17,
-   "vph_sum": 228660,
+   "videos": 18,
+   "channels": 18,
+   "vph_sum": 313516,
    "top": {
     "id": "H7jkf7d_FRs",
     "title": "This GTA 6 Setting Can Make Driving Feel SO Much Better! gta6 gaming",
-    "vph": 57355.3
+    "vph": 63756.1
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 303030,
+   "top": {
+    "id": "nWgorYJ7jK0",
+    "title": "NickEh30 plays GTA 6! (Final Day)",
+    "vph": 173444.2
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 159062,
+   "videos": 17,
+   "channels": 17,
+   "vph_sum": 254509,
    "top": {
-    "id": "tj9KbeH8Pl8",
-    "title": "What If You Try To Kill Lucia in GTA 6?",
-    "vph": 38618.3
+    "id": "hNNzlzjnpvM",
+    "title": "Which one is correct? in GTA 6 Jason and Lucia gta6 gaming",
+    "vph": 50639.7
    }
   },
   {
    "theme": "📱 Handy & Social Media",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 58783,
+   "vph_sum": 129359,
    "top": {
-    "id": "GfUHAzEBtys",
-    "title": "How To Skip Phone Calls In GTA 6 gta6 gtavi gtaonline",
-    "vph": 28713.1
+    "id": "0DUH8f9V820",
+    "title": "Gta v Live Panther Fire Attack 243 gta5 gtav gta6",
+    "vph": 85655.7
+   }
+  },
+  {
+   "theme": "🐊 Tiere & Natur",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 115855,
+   "top": {
+    "id": "0DUH8f9V820",
+    "title": "Gta v Live Panther Fire Attack 243 gta5 gtav gta6",
+    "vph": 85655.7
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 39859,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 75944,
    "top": {
-    "id": "MIdXsQ9wC2A",
-    "title": "Get This Fully Customized Mercedes for FREE in GTA 6!",
-    "vph": 22683.5
+    "id": "NTkJrhqLu18",
+    "title": "POV: You're an NPC in GTA VI",
+    "vph": 31973.2
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 10212,
+   "vph_sum": 17728,
    "top": {
-    "id": "ul-ErWdQbHA",
-    "title": "GTA 6 vs GTA 5 vs GTA 4 - HEAD-ON CRASH PHYSICS! gta gta5 gta6 gtav g…",
-    "vph": 4767.9
+    "id": "yW96p_fVg_A",
+    "title": "Joe Bart Tries the Unlimited Money Glitch in GTA 6 👀💸",
+    "vph": 11415.9
    }
   }
  ],
@@ -85,93 +96,93 @@
   {
    "id": "vuZ3XO1i4JU",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 14155502,
-   "likes": 65389,
-   "comments": 24,
-   "hours": 18.8,
-   "vph": 754178.8,
+   "views": 15269642,
+   "likes": 69235,
+   "comments": 27,
+   "hours": 21.4,
+   "vph": 714005.5,
    "themes": []
   },
   {
    "id": "S_a-wievyl4",
    "title": "gta gta6 shorts",
-   "views": 4559803,
-   "likes": 18156,
+   "views": 4974865,
+   "likes": 19242,
    "comments": 3,
-   "hours": 8.3,
-   "vph": 551720.1,
+   "hours": 10.9,
+   "vph": 457199.7,
    "themes": []
   },
   {
    "id": "YGr462ufkEY",
    "title": "他们为什么阻止他 gta gta6 shorts",
-   "views": 2576772,
-   "likes": 17406,
+   "views": 2678122,
+   "likes": 17893,
    "comments": 6,
-   "hours": 17.3,
-   "vph": 149224.5,
+   "hours": 19.9,
+   "vph": 134685.8,
    "themes": []
   },
   {
    "id": "dMjz1lLp3ZM",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 2659355,
-   "likes": 13814,
+   "views": 2809209,
+   "likes": 14272,
    "comments": 2,
-   "hours": 19.8,
-   "vph": 134516.7,
+   "hours": 22.4,
+   "vph": 125488.6,
    "themes": []
   },
   {
    "id": "gEY3expVKqM",
    "title": "佐伊好害怕 gta gta6 shorts",
-   "views": 957469,
-   "likes": 3853,
+   "views": 979798,
+   "likes": 3925,
    "comments": 1,
-   "hours": 8.8,
-   "vph": 109217.2,
+   "hours": 11.4,
+   "vph": 86074.7,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   11
-  ],
-  [
-   "vice",
-   7
+   13
   ],
   [
    "city",
-   7
+   9
   ],
   [
    "gangnam",
+   9
+  ],
+  [
+   "vice",
+   9
+  ],
+  [
+   "gaming",
    7
   ],
   [
    "trend",
-   6
+   7
   ],
   [
    "style",
-   6
-  ],
-  [
-   "nickeh",
-   5
-  ],
-  [
-   "memes",
-   5
+   7
   ],
   [
    "gtavi",
+   6
+  ],
+  [
+   "gtav",
    5
   ],
   [
-   "gaming",
+   "plays",
    4
   ]
  ],
@@ -179,106 +190,107 @@
   {
    "id": "vuZ3XO1i4JU",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 14155502,
-   "likes": 65389,
-   "comments": 24,
-   "hours": 18.8,
-   "vph": 754178.8,
+   "views": 15269642,
+   "likes": 69235,
+   "comments": 27,
+   "hours": 21.4,
+   "vph": 714005.5,
    "themes": []
   },
   {
    "id": "S_a-wievyl4",
    "title": "gta gta6 shorts",
-   "views": 4559803,
-   "likes": 18156,
+   "views": 4974865,
+   "likes": 19242,
    "comments": 3,
-   "hours": 8.3,
-   "vph": 551720.1,
-   "themes": []
-  },
-  {
-   "id": "YGr462ufkEY",
-   "title": "他们为什么阻止他 gta gta6 shorts",
-   "views": 2576772,
-   "likes": 17406,
-   "comments": 6,
-   "hours": 17.3,
-   "vph": 149224.5,
+   "hours": 10.9,
+   "vph": 457199.7,
    "themes": []
   },
   {
    "id": "nWgorYJ7jK0",
    "title": "NickEh30 plays GTA 6! (Final Day)",
-   "views": 913686,
-   "likes": 5197,
+   "views": 1596130,
+   "likes": 8198,
    "comments": 0,
-   "hours": 6.6,
-   "vph": 138729.6,
+   "hours": 9.2,
+   "vph": 173444.2,
    "themes": [
     "🗺️ Orte & Geheimnisse",
     "🎱 Aktivitäten & Alltag"
    ]
   },
   {
+   "id": "YGr462ufkEY",
+   "title": "他们为什么阻止他 gta gta6 shorts",
+   "views": 2678122,
+   "likes": 17893,
+   "comments": 6,
+   "hours": 19.9,
+   "vph": 134685.8,
+   "themes": []
+  },
+  {
    "id": "dMjz1lLp3ZM",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 2659355,
-   "likes": 13814,
+   "views": 2809209,
+   "likes": 14272,
    "comments": 2,
-   "hours": 19.8,
-   "vph": 134516.7,
+   "hours": 22.4,
+   "vph": 125488.6,
    "themes": []
   },
   {
    "id": "gEY3expVKqM",
    "title": "佐伊好害怕 gta gta6 shorts",
-   "views": 957469,
-   "likes": 3853,
+   "views": 979798,
+   "likes": 3925,
    "comments": 1,
-   "hours": 8.8,
-   "vph": 109217.2,
+   "hours": 11.4,
+   "vph": 86074.7,
    "themes": []
   },
   {
-   "id": "18IrLU4QORA",
-   "title": "Cops in GTA 5 vs GTA 6😭",
-   "views": 2185532,
-   "likes": 29928,
-   "comments": 155,
-   "hours": 21.5,
-   "vph": 101800.1,
+   "id": "0DUH8f9V820",
+   "title": "Gta v Live Panther Fire Attack 243 gta5 gtav gta6",
+   "views": 471706,
+   "likes": 803,
+   "comments": 0,
+   "hours": 5.5,
+   "vph": 85655.7,
    "themes": [
-    "🚓 Polizei & Verfolgung"
+    "🐊 Tiere & Natur",
+    "📱 Handy & Social Media"
    ]
-  },
-  {
-   "id": "YPkkx5KXvVU",
-   "title": "什么在呼喊鲁米 gta gta6 shorts kpop",
-   "views": 634728,
-   "likes": 4146,
-   "comments": 2,
-   "hours": 6.3,
-   "vph": 101291.2,
-   "themes": []
   },
   {
    "id": "nWlKhEzHy2s",
    "title": "What is Tommy afraid of gta gta6 shorts",
-   "views": 1271664,
-   "likes": 8859,
+   "views": 1317232,
+   "likes": 9149,
    "comments": 3,
-   "hours": 13.3,
-   "vph": 95886.3,
+   "hours": 15.9,
+   "vph": 82956.1,
+   "themes": []
+  },
+  {
+   "id": "YPkkx5KXvVU",
+   "title": "什么在呼喊鲁米 gta gta6 shorts kpop",
+   "views": 727559,
+   "likes": 4644,
+   "comments": 2,
+   "hours": 8.9,
+   "vph": 81906.2,
    "themes": []
   },
   {
    "id": "ZEKEGu-V3gQ",
    "title": "调皮的朱迪 gta gta6 shorts",
-   "views": 1094304,
-   "likes": 3696,
+   "views": 1127416,
+   "likes": 3767,
    "comments": 1,
-   "hours": 11.5,
-   "vph": 95046.8,
+   "hours": 14.1,
+   "vph": 79790.1,
    "themes": []
   }
  ],
