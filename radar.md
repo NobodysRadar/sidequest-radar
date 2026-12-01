@@ -1,45 +1,43 @@
-# 🎮 Sidequest-Radar – Stand 01.12.2026, 15:19 Uhr
+# 🎮 Sidequest-Radar – Stand 01.12.2026, 18:00 Uhr
 
-Gesichtet: **150 GTA-6-Shorts** der letzten 24 Std. · Median 14.848 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **145 GTA-6-Shorts** der letzten 24 Std. · Median 13.613 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🚗 Autos & Crashs | 23 | 22 | 275.618 | This GTA 6 Setting Can Make Driving Feel SO Much Better! gta6 gaming (34.944) | `H7jkf7d_FRs` |
-| 2 | 🧑 Jason & Lucia | 15 | 14 | 265.126 | Who Escapes? BJ vs Jason vs Lucia! 😱💦 gta6 shorts (113.854) | `6ZmhfWyeCaw` |
-| 3 | 🌴 Vice City & Leonida | 7 | 6 | 202.983 | Agent00 Used EVERY Cheat in GTA 6! 😭 (70.072) | `HlAPoAn0YDU` |
-| 4 | 🗺️ Orte & Geheimnisse | 11 | 10 | 157.876 | No Office, No Gym, Only GTA 6 🎮🔥 - PS5 Cooling & Charging Stand (32.105) | `N_UgOus8uUM` |
-| 5 | 🧍 NPC-Reaktionen | 6 | 5 | 114.925 | SAATNYA RAMPOK BANK BANDARA TERBESAR DAN MISTERI NPC.... GTA 6 GAMEPL… (57.242) | `R8qAK6u_o9Y` |
-| 6 | 💥 Physik & Glitches | 8 | 8 | 82.969 | GTA 6 Turns Doomscrolling Into Money! gta6 gtavi gaming shorts (19.691) | `YOvexqyoYtw` |
-| 7 | 🎱 Aktivitäten & Alltag | 3 | 3 | 69.024 | No Office, No Gym, Only GTA 6 🎮🔥 - PS5 Cooling & Charging Stand (32.105) | `N_UgOus8uUM` |
-| 8 | 📱 Handy & Social Media | 3 | 3 | 46.038 | GTA 6 Turns Doomscrolling Into Money! gta6 gtavi gaming shorts (19.691) | `YOvexqyoYtw` |
+| 1 | 🌴 Vice City & Leonida | 11 | 11 | 350.552 | Agent00 Used EVERY Cheat in GTA 6! 😭 (70.278) | `HlAPoAn0YDU` |
+| 2 | 🚗 Autos & Crashs | 15 | 15 | 190.850 | This GTA 6 Setting Can Make Driving Feel SO Much Better! gta6 gaming (39.372) | `H7jkf7d_FRs` |
+| 3 | 🗺️ Orte & Geheimnisse | 10 | 10 | 121.485 | GTA 5 vs GTA 6: How Long It Takes To FLY Across The Map! (27.468) | `LpFhBYSSd6U` |
+| 4 | 🧑 Jason & Lucia | 11 | 11 | 117.178 | What If You Try To Kill Lucia in GTA 6? (35.880) | `tj9KbeH8Pl8` |
+| 5 | 🧍 NPC-Reaktionen | 4 | 4 | 80.122 | SAATNYA RAMPOK BANK BANDARA TERBESAR DAN MISTERI NPC.... GTA 6 GAMEPL… (57.217) | `R8qAK6u_o9Y` |
+| 6 | 💥 Physik & Glitches | 7 | 7 | 65.642 | What Happens If You Crouch in a Pool in GTA 6? (23.061) | `woIDhjsv4NM` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 639.923 | 12.8 | `vuZ3XO1i4JU` |
-| Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 165.378 | 22.5 | `f9o5i4Zco68` |
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 143.194 | 13.8 | `dMjz1lLp3ZM` |
-| 调皮的朱迪 gta gta6 shorts | 135.410 | 5.6 | `ZEKEGu-V3gQ` |
-| 他们为什么阻止他 gta gta6 shorts | 115.202 | 11.3 | `YGr462ufkEY` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 644.614 | 15.5 | `vuZ3XO1i4JU` |
+| gta gta6 shorts | 163.143 | 5.0 | `S_a-wievyl4` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 130.857 | 16.5 | `dMjz1lLp3ZM` |
+| 他们为什么阻止他 gta gta6 shorts | 126.771 | 14.0 | `YGr462ufkEY` |
+| 调皮的朱迪 gta gta6 shorts | 117.680 | 8.3 | `ZEKEGu-V3gQ` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (10) · moments (6) · gaming (6) · viral (5) · memes (5) · ranking (4) · much (3) · nickeh (3) · rockstar (3) · they (3)
+viral (8) · city (6) · vice (6) · gaming (5) · gangnam (5) · memes (4) · nickeh (4) · moments (4) · gtavi (4) · much (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 8.203.616 | 12.8 | 639.923 | `vuZ3XO1i4JU` |
-| 2 | Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 3.717.794 | 22.5 | 165.378 | `f9o5i4Zco68` |
-| 3 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.978.938 | 13.8 | 143.194 | `dMjz1lLp3ZM` |
-| 4 | 调皮的朱迪 gta gta6 shorts | 753.362 | 5.6 | 135.410 | `ZEKEGu-V3gQ` |
-| 5 | 他们为什么阻止他 gta gta6 shorts | 1.303.861 | 11.3 | 115.202 | `YGr462ufkEY` |
-| 6 | Who Escapes? BJ vs Jason vs Lucia! 😱💦 gta6 shorts | 2.433.685 | 21.4 | 113.854 | `6ZmhfWyeCaw` |
-| 7 | 空中泳ぎバグ gta gta6 グラセフ | 1.120.458 | 11.9 | 94.130 | `NZif8Pb8qe4` |
-| 8 | Always try this safe code in GTA VI: | 1.867.024 | 20.3 | 91.901 | `Ins8rRtifoo` |
-| 9 | 快乐敲门经历 gta gta6 shorts kpop | 636.702 | 7.3 | 86.998 | `jdrOEXBIT8I` |
-| 10 | It was boring until this shot gta gta6 shorts kpop | 2.030.243 | 23.8 | 85.271 | `uEJDEfxjP60` |
+| 1 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 9.999.876 | 15.5 | 644.614 | `vuZ3XO1i4JU` |
+| 2 | gta gta6 shorts | 817.058 | 5.0 | 163.143 | `S_a-wievyl4` |
+| 3 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.160.873 | 16.5 | 130.857 | `dMjz1lLp3ZM` |
+| 4 | 他们为什么阻止他 gta gta6 shorts | 1.776.227 | 14.0 | 126.771 | `YGr462ufkEY` |
+| 5 | 调皮的朱迪 gta gta6 shorts | 971.667 | 8.3 | 117.680 | `ZEKEGu-V3gQ` |
+| 6 | Always try this safe code in GTA VI: | 2.108.191 | 23.0 | 91.625 | `Ins8rRtifoo` |
+| 7 | 空中泳ぎバグ gta gta6 グラセフ | 1.262.974 | 14.6 | 86.525 | `NZif8Pb8qe4` |
+| 8 | What is Tommy afraid of gta gta6 shorts | 836.707 | 10.0 | 83.623 | `nWlKhEzHy2s` |
+| 9 | 马面人游戏 gta gta6 shorts | 784.989 | 10.0 | 78.406 | `FBlb1Tq6q2g` |
+| 10 | 快乐敲门经历 gta gta6 shorts kpop | 776.069 | 10.0 | 77.515 | `jdrOEXBIT8I` |
