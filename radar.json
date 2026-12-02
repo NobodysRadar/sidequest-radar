@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-02T05:20:24Z",
- "gesichtet": 151,
- "median_vph": 11777.0,
+ "stand_utc": "2026-12-02T08:40:45Z",
+ "gesichtet": 147,
+ "median_vph": 12467.8,
  "trends": [
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 16,
-   "channels": 12,
-   "vph_sum": 325759,
-   "top": {
-    "id": "1aIBQ2NDKrM",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 72321.8
-   }
-  },
-  {
    "theme": "🧑 Jason & Lucia",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 285661,
+   "videos": 17,
+   "channels": 16,
+   "vph_sum": 333723,
    "top": {
     "id": "ycnd2Wy82aE",
     "title": "Cuando NO puedes JUGAR GTA 6⚠️💀 comedia",
-    "vph": 91669.7
-   }
-  },
-  {
-   "theme": "🚗 Autos & Crashs",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 181132,
-   "top": {
-    "id": "WwAZzu1PaCY",
-    "title": "GTA6でまた失言しそうになるヒカキン【グラセフ】",
-    "vph": 49264.3
+    "vph": 74462.8
    }
   },
   {
    "theme": "🔫 Waffen & Überfälle",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 113868,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 182798,
    "top": {
     "id": "cvdN5rFLvss",
     "title": "Beers in GTA 6 are the best weapons 😭 Part 3 gta6 gtavi",
-    "vph": 73727.1
+    "vph": 77029.9
    }
   },
   {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 84272,
+   "theme": "🚗 Autos & Crashs",
+   "videos": 13,
+   "channels": 13,
+   "vph_sum": 168345,
    "top": {
-    "id": "NTkJrhqLu18",
-    "title": "POV: You're an NPC in GTA VI",
-    "vph": 32365.1
+    "id": "CiiidPhAiGo",
+    "title": "THIS IS THE LAZIEST ROBBERY EVER 😂 GTA 6 gta6",
+    "vph": 33153.7
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 52204,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 97872,
    "top": {
     "id": "g9qqD_xRfHc",
     "title": "GTA VI Thought of EVERYTHING...Literally!",
-    "vph": 27969.9
+    "vph": 33074.8
+   }
+  },
+  {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 10,
+   "channels": 9,
+   "vph_sum": 91335,
+   "top": {
+    "id": "bXcyZHaQRDY",
+    "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 27404.2
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 78981,
+   "top": {
+    "id": "N0IKsGjPItQ",
+    "title": "Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭",
+    "vph": 30501.3
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 49152,
+   "top": {
+    "id": "GfUHAzEBtys",
+    "title": "How To Skip Phone Calls In GTA 6 gta6 gtavi gtaonline",
+    "vph": 24505.8
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 36647,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 45145,
    "top": {
     "id": "N0IKsGjPItQ",
     "title": "Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭",
-    "vph": 25945.8
+    "vph": 30501.3
    }
   }
  ],
@@ -85,93 +96,93 @@
   {
    "id": "S_a-wievyl4",
    "title": "gta gta6 shorts",
-   "views": 6611940,
-   "likes": 28716,
-   "comments": 5,
-   "hours": 17.3,
-   "vph": 381426.9,
+   "views": 8141104,
+   "likes": 37509,
+   "comments": 6,
+   "hours": 20.7,
+   "vph": 393783.9,
    "themes": []
   },
   {
    "id": "ImVFHy910RA",
    "title": "Sheru bhai agye GTA6 khelne😱 Sheru bhai GTA6 chetanmonga comedy gta6 …",
-   "views": 3027674,
-   "likes": 61877,
-   "comments": 139,
-   "hours": 16.1,
-   "vph": 188047.5,
+   "views": 3739351,
+   "likes": 72412,
+   "comments": 161,
+   "hours": 19.4,
+   "vph": 192354.7,
    "themes": []
   },
   {
    "id": "SwKqP43_whU",
    "title": "Just Deleted GTA 6's First-Person Mode",
-   "views": 2690296,
-   "likes": 65342,
-   "comments": 732,
-   "hours": 16.3,
-   "vph": 164748.1,
-   "themes": []
-  },
-  {
-   "id": "rMHh7knpa2U",
-   "title": "CUANDO VAS AL TACÓN EN GTA 6 👠🤣",
-   "views": 482971,
-   "likes": 11499,
-   "comments": 123,
-   "hours": 4.2,
-   "vph": 115657.8,
+   "views": 3410480,
+   "likes": 78350,
+   "comments": 872,
+   "hours": 19.7,
+   "vph": 173393.3,
    "themes": []
   },
   {
    "id": "_-70sXrRh5M",
    "title": "GTA 6 IN Middle class family funny viral gta6",
-   "views": 1721988,
-   "likes": 19866,
-   "comments": 12,
-   "hours": 15.4,
-   "vph": 111625.9,
+   "views": 2659433,
+   "likes": 31445,
+   "comments": 19,
+   "hours": 18.8,
+   "vph": 141717.7,
+   "themes": []
+  },
+  {
+   "id": "rMHh7knpa2U",
+   "title": "CUANDO VAS AL TACÓN EN GTA 6 👠🤣",
+   "views": 641059,
+   "likes": 12350,
+   "comments": 132,
+   "hours": 7.5,
+   "vph": 85302.2,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   13
-  ],
-  [
-   "gangnam",
-   9
-  ],
-  [
-   "city",
-   9
-  ],
-  [
-   "vice",
-   9
-  ],
-  [
-   "gaming",
    8
   ],
   [
    "comedy",
-   8
+   7
   ],
   [
-   "style",
+   "gaming",
+   6
+  ],
+  [
+   "city",
    5
   ],
   [
-   "trend",
+   "vice",
    5
   ],
   [
-   "styletrend",
+   "gtavi",
    4
   ],
   [
-   "games",
+   "cuando",
+   4
+  ],
+  [
+   "youtubeshorts",
+   4
+  ],
+  [
+   "gangnam",
+   4
+  ],
+  [
+   "memes",
    4
   ]
  ],
@@ -179,107 +190,107 @@
   {
    "id": "S_a-wievyl4",
    "title": "gta gta6 shorts",
-   "views": 6611940,
-   "likes": 28716,
-   "comments": 5,
-   "hours": 17.3,
-   "vph": 381426.9,
+   "views": 8141104,
+   "likes": 37509,
+   "comments": 6,
+   "hours": 20.7,
+   "vph": 393783.9,
    "themes": []
   },
   {
    "id": "ImVFHy910RA",
    "title": "Sheru bhai agye GTA6 khelne😱 Sheru bhai GTA6 chetanmonga comedy gta6 …",
-   "views": 3027674,
-   "likes": 61877,
-   "comments": 139,
-   "hours": 16.1,
-   "vph": 188047.5,
+   "views": 3739351,
+   "likes": 72412,
+   "comments": 161,
+   "hours": 19.4,
+   "vph": 192354.7,
    "themes": []
   },
   {
    "id": "SwKqP43_whU",
    "title": "Just Deleted GTA 6's First-Person Mode",
-   "views": 2690296,
-   "likes": 65342,
-   "comments": 732,
-   "hours": 16.3,
-   "vph": 164748.1,
-   "themes": []
-  },
-  {
-   "id": "rMHh7knpa2U",
-   "title": "CUANDO VAS AL TACÓN EN GTA 6 👠🤣",
-   "views": 482971,
-   "likes": 11499,
-   "comments": 123,
-   "hours": 4.2,
-   "vph": 115657.8,
+   "views": 3410480,
+   "likes": 78350,
+   "comments": 872,
+   "hours": 19.7,
+   "vph": 173393.3,
    "themes": []
   },
   {
    "id": "_-70sXrRh5M",
    "title": "GTA 6 IN Middle class family funny viral gta6",
-   "views": 1721988,
-   "likes": 19866,
-   "comments": 12,
-   "hours": 15.4,
-   "vph": 111625.9,
+   "views": 2659433,
+   "likes": 31445,
+   "comments": 19,
+   "hours": 18.8,
+   "vph": 141717.7,
    "themes": []
   },
   {
-   "id": "ycnd2Wy82aE",
-   "title": "Cuando NO puedes JUGAR GTA 6⚠️💀 comedia",
-   "views": 752993,
-   "likes": 9309,
-   "comments": 58,
-   "hours": 8.2,
-   "vph": 91669.7,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "OctqKZzvcXg",
-   "title": "si caminamos sobre un coche al borde en gta6",
-   "views": 2170180,
-   "likes": 42489,
-   "comments": 398,
-   "hours": 23.9,
-   "vph": 90700.2,
-   "themes": []
-  },
-  {
-   "id": "nWlKhEzHy2s",
-   "title": "What is Tommy afraid of gta gta6 shorts",
-   "views": 1647642,
-   "likes": 12044,
-   "comments": 3,
-   "hours": 22.3,
-   "vph": 73778.6,
+   "id": "rMHh7knpa2U",
+   "title": "CUANDO VAS AL TACÓN EN GTA 6 👠🤣",
+   "views": 641059,
+   "likes": 12350,
+   "comments": 132,
+   "hours": 7.5,
+   "vph": 85302.2,
    "themes": []
   },
   {
    "id": "cvdN5rFLvss",
    "title": "Beers in GTA 6 are the best weapons 😭 Part 3 gta6 gtavi",
-   "views": 1241137,
-   "likes": 43637,
-   "comments": 502,
-   "hours": 16.8,
-   "vph": 73727.1,
+   "views": 1553962,
+   "likes": 50993,
+   "comments": 572,
+   "hours": 20.2,
+   "vph": 77029.9,
    "themes": [
     "🔫 Waffen & Überfälle"
    ]
   },
   {
-   "id": "1aIBQ2NDKrM",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1564986,
-   "likes": 0,
-   "comments": 0,
-   "hours": 21.6,
-   "vph": 72321.8,
+   "id": "ycnd2Wy82aE",
+   "title": "Cuando NO puedes JUGAR GTA 6⚠️💀 comedia",
+   "views": 860305,
+   "likes": 9525,
+   "comments": 60,
+   "hours": 11.6,
+   "vph": 74462.8,
    "themes": [
-    "🌴 Vice City & Leonida"
+    "🧑 Jason & Lucia"
+   ]
+  },
+  {
+   "id": "YPkkx5KXvVU",
+   "title": "什么在呼喊鲁米 gta gta6 shorts kpop",
+   "views": 1301223,
+   "likes": 8023,
+   "comments": 3,
+   "hours": 18.7,
+   "vph": 69674.6,
+   "themes": []
+  },
+  {
+   "id": "4xfWTJBBzmg",
+   "title": "Rebel Rooster from GTA VI",
+   "views": 1142725,
+   "likes": 38796,
+   "comments": 357,
+   "hours": 17.7,
+   "vph": 64674.9,
+   "themes": []
+  },
+  {
+   "id": "9g4fcCmN1gU",
+   "title": "POV: GTA 6 cops react to your criminal profile...",
+   "views": 852030,
+   "likes": 24908,
+   "comments": 136,
+   "hours": 13.4,
+   "vph": 63454.7,
+   "themes": [
+    "🚓 Polizei & Verfolgung"
    ]
   }
  ],
