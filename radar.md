@@ -1,46 +1,46 @@
-# 🎮 Sidequest-Radar – Stand 02.12.2026, 18:13 Uhr
+# 🎮 Sidequest-Radar – Stand 02.12.2026, 21:08 Uhr
 
-Gesichtet: **163 GTA-6-Shorts** der letzten 24 Std. · Median 12.134 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **160 GTA-6-Shorts** der letzten 24 Std. · Median 13.786 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🚗 Autos & Crashs | 15 | 15 | 474.026 | Spiderman Funny Moments 47 (295.318) | `dyuYGVBiJPw` |
-| 2 | 🗺️ Orte & Geheimnisse | 9 | 9 | 430.641 | Spiderman Funny Moments 47 (295.318) | `dyuYGVBiJPw` |
-| 3 | 🧑 Jason & Lucia | 19 | 19 | 415.012 | GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 36 NO COMMENTRY PS5 LIVE G… (58.946) | `sxXcrYmrmjs` |
-| 4 | 💥 Physik & Glitches | 6 | 6 | 315.827 | Spiderman Funny Moments 47 (295.318) | `dyuYGVBiJPw` |
-| 5 | 🚓 Polizei & Verfolgung | 3 | 3 | 106.610 | POV: GTA 6 cops react to your criminal profile... (58.579) | `9g4fcCmN1gU` |
-| 6 | 🔫 Waffen & Überfälle | 4 | 4 | 100.521 | THIS IS THE LAZIEST ROBBERY EVER 😂 GTA 6 gta6 (40.402) | `CiiidPhAiGo` |
-| 7 | 🌴 Vice City & Leonida | 8 | 8 | 55.894 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (15.947) | `rd1GvWB4qfA` |
-| 8 | 🧍 NPC-Reaktionen | 7 | 7 | 55.586 | POV: You're an NPC in GTA VI (22.217) | `NTkJrhqLu18` |
-| 9 | 🐊 Tiere & Natur | 3 | 3 | 42.385 | GTA VI The Shark not want to SLEEP ! gta (18.620) | `ViNjCCKIoC4` |
+| 1 | 🧑 Jason & Lucia | 16 | 15 | 207.785 | GTA 6 Transition reel / Ghamu Saran / GTA VI Lucia shorta transition (49.556) | `Rfp0U5DOZTE` |
+| 2 | 🚗 Autos & Crashs | 13 | 13 | 138.750 | GTA 6 खेलने के लिए पूरा Theatre ही Book कर दिया! 🤯🎮🔥 shorts (54.166) | `D8QhJrEYO9M` |
+| 3 | 🧍 NPC-Reaktionen | 8 | 8 | 113.573 | GTA 6 खेलने के लिए पूरा Theatre ही Book कर दिया! 🤯🎮🔥 shorts (54.166) | `D8QhJrEYO9M` |
+| 4 | 🗺️ Orte & Geheimnisse | 7 | 7 | 84.092 | GTA VI EASTER EGG HUNTER - GW MENGIKUTI KALIAN MAU EASTER EGG APA (41.937) | `Q_TwDPtH9aM` |
+| 5 | 🌴 Vice City & Leonida | 6 | 6 | 59.575 | GOODBYE VICE CITY! - GTA VI FINAL (20.732) | `uZuYond5xq8` |
+| 6 | 🚓 Polizei & Verfolgung | 3 | 3 | 51.032 | POV: Getting Arrested In GTA 6 Based On Your Criminal Profile (33.615) | `9H24rcPREwM` |
+| 7 | 🐊 Tiere & Natur | 4 | 4 | 42.658 | GTA VI The Shark not want to SLEEP ! gta (16.572) | `ViNjCCKIoC4` |
+| 8 | 📱 Handy & Social Media | 4 | 4 | 11.405 | GTA 6 Speedrun Rules Announced (4.537) | `l8qr9wDqyvw` |
+| 9 | 💥 Physik & Glitches | 3 | 3 | 7.728 | GTA 6 Speedrun Rules Announced (4.537) | `l8qr9wDqyvw` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 浪费是可耻的 gta gta6 shorts | 535.415 | 8.2 | `pCX_6O1oIIs` |
-| 鲁米的糟糕之旅 gta gta6 shorts kpop | 152.781 | 3.7 | `aLjIYBzzZNc` |
-| 神奇的中线 gta gta6 shorts kpop | 147.942 | 10.2 | `k20VS-4Ftu8` |
-| 寻找属于自己的门 gta gta6 shorts kpop | 106.299 | 3.2 | `2ORR2MXiHCM` |
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 96.751 | 14.7 | `rNJXLCc9qJk` |
+| 浪费是可耻的 gta gta6 shorts | 536.149 | 11.1 | `pCX_6O1oIIs` |
+| gta gta6 shorts | 250.972 | 7.1 | `yMTRt7wholQ` |
+| 神奇的中线 gta gta6 shorts kpop | 126.083 | 13.1 | `k20VS-4Ftu8` |
+| 鲁米的糟糕之旅 gta gta6 shorts kpop | 114.514 | 6.6 | `aLjIYBzzZNc` |
+| Stealing the Fastest Superbikes & Supercars Today in GTA 6 🛑 | 106.709 | 8.1 | `RUglDhbZ7S4` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gaming (9) · gtavi (8) · memes (7) · moments (6) · viral (5) · comedy (5) · trending (5) · ranking (5) · youtubeshorts (4) · cuando (3)
+viral (7) · gaming (6) · gtavi (5) · comedy (5) · rockstar (4) · relatable (4) · youtubeshorts (4) · memes (4) · ranking (4) · cuando (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 浪费是可耻的 gta gta6 shorts | 4.397.631 | 8.2 | 535.415 | `pCX_6O1oIIs` |
-| 2 | Spiderman Funny Moments 47 | 3.750.583 | 12.7 | 295.318 | `dyuYGVBiJPw` |
-| 3 | 鲁米的糟糕之旅 gta gta6 shorts kpop | 567.693 | 3.7 | 152.781 | `aLjIYBzzZNc` |
-| 4 | 神奇的中线 gta gta6 shorts kpop | 1.511.750 | 10.2 | 147.942 | `k20VS-4Ftu8` |
-| 5 | 寻找属于自己的门 gta gta6 shorts kpop | 342.065 | 3.2 | 106.299 | `2ORR2MXiHCM` |
-| 6 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.424.186 | 14.7 | 96.751 | `rNJXLCc9qJk` |
-| 7 | 快来帮帮他 gta gta6 shorts | 303.183 | 3.2 | 94.404 | `c88ftCCnmFc` |
-| 8 | Stealing the Fastest Superbikes & Supercars Today in GTA 6 🛑 | 378.565 | 5.2 | 73.025 | `RUglDhbZ7S4` |
-| 9 | GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 36 NO COMMENTRY PS5 LIVE G… | 207.875 | 3.5 | 58.946 | `sxXcrYmrmjs` |
-| 10 | POV: GTA 6 cops react to your criminal profile... | 1.287.002 | 22.0 | 58.579 | `9g4fcCmN1gU` |
+| 1 | 浪费是可耻的 gta gta6 shorts | 5.964.797 | 11.1 | 536.149 | `pCX_6O1oIIs` |
+| 2 | gta gta6 shorts | 1.789.985 | 7.1 | 250.972 | `yMTRt7wholQ` |
+| 3 | 神奇的中线 gta gta6 shorts kpop | 1.655.501 | 13.1 | 126.083 | `k20VS-4Ftu8` |
+| 4 | 鲁米的糟糕之旅 gta gta6 shorts kpop | 758.940 | 6.6 | 114.514 | `aLjIYBzzZNc` |
+| 5 | Stealing the Fastest Superbikes & Supercars Today in GTA 6 🛑 | 863.893 | 8.1 | 106.709 | `RUglDhbZ7S4` |
+| 6 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 606.217 | 6.1 | 98.862 | `sz5KZxoE3oo` |
+| 7 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.581.968 | 17.6 | 89.722 | `rNJXLCc9qJk` |
+| 8 | 寻找属于自己的门 gta gta6 shorts kpop | 531.630 | 6.1 | 86.730 | `2ORR2MXiHCM` |
+| 9 | 他们一起创造了好多的巧克力酱 gta gta6 shorts | 999.566 | 13.1 | 76.135 | `nlG29Pm12HA` |
+| 10 | GTA6 ke liye kya kardiya😱😭🤣 chetanmonga comedy shorts | 516.625 | 6.9 | 74.792 | `JZByQURfCYg` |

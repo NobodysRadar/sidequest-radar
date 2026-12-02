@@ -1,105 +1,105 @@
 {
- "stand_utc": "2026-12-02T17:13:20Z",
- "gesichtet": 163,
- "median_vph": 12133.9,
+ "stand_utc": "2026-12-02T20:08:02Z",
+ "gesichtet": 160,
+ "median_vph": 13785.6,
  "trends": [
   {
-   "theme": "🚗 Autos & Crashs",
-   "videos": 15,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 16,
    "channels": 15,
-   "vph_sum": 474026,
+   "vph_sum": 207785,
    "top": {
-    "id": "dyuYGVBiJPw",
-    "title": "Spiderman Funny Moments 47",
-    "vph": 295317.6
+    "id": "Rfp0U5DOZTE",
+    "title": "GTA 6 Transition reel / Ghamu Saran / GTA VI Lucia shorta transition",
+    "vph": 49555.7
+   }
+  },
+  {
+   "theme": "🚗 Autos & Crashs",
+   "videos": 13,
+   "channels": 13,
+   "vph_sum": 138750,
+   "top": {
+    "id": "D8QhJrEYO9M",
+    "title": "GTA 6 खेलने के लिए पूरा Theatre ही Book कर दिया! 🤯🎮🔥 shorts",
+    "vph": 54166.2
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 113573,
+   "top": {
+    "id": "D8QhJrEYO9M",
+    "title": "GTA 6 खेलने के लिए पूरा Theatre ही Book कर दिया! 🤯🎮🔥 shorts",
+    "vph": 54166.2
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 9,
-   "channels": 9,
-   "vph_sum": 430641,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 84092,
    "top": {
-    "id": "dyuYGVBiJPw",
-    "title": "Spiderman Funny Moments 47",
-    "vph": 295317.6
+    "id": "Q_TwDPtH9aM",
+    "title": "GTA VI EASTER EGG HUNTER - GW MENGIKUTI KALIAN MAU EASTER EGG APA",
+    "vph": 41937.0
    }
   },
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 19,
-   "channels": 19,
-   "vph_sum": 415012,
-   "top": {
-    "id": "sxXcrYmrmjs",
-    "title": "GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 36 NO COMMENTRY PS5 LIVE G…",
-    "vph": 58945.6
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
+   "theme": "🌴 Vice City & Leonida",
    "videos": 6,
    "channels": 6,
-   "vph_sum": 315827,
+   "vph_sum": 59575,
    "top": {
-    "id": "dyuYGVBiJPw",
-    "title": "Spiderman Funny Moments 47",
-    "vph": 295317.6
+    "id": "uZuYond5xq8",
+    "title": "GOODBYE VICE CITY! - GTA VI FINAL",
+    "vph": 20732.2
    }
   },
   {
    "theme": "🚓 Polizei & Verfolgung",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 106610,
+   "vph_sum": 51032,
    "top": {
-    "id": "9g4fcCmN1gU",
-    "title": "POV: GTA 6 cops react to your criminal profile...",
-    "vph": 58578.8
-   }
-  },
-  {
-   "theme": "🔫 Waffen & Überfälle",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 100521,
-   "top": {
-    "id": "CiiidPhAiGo",
-    "title": "THIS IS THE LAZIEST ROBBERY EVER 😂 GTA 6 gta6",
-    "vph": 40401.9
-   }
-  },
-  {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 55894,
-   "top": {
-    "id": "rd1GvWB4qfA",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 15946.7
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 55586,
-   "top": {
-    "id": "NTkJrhqLu18",
-    "title": "POV: You're an NPC in GTA VI",
-    "vph": 22217.3
+    "id": "9H24rcPREwM",
+    "title": "POV: Getting Arrested In GTA 6 Based On Your Criminal Profile",
+    "vph": 33615.1
    }
   },
   {
    "theme": "🐊 Tiere & Natur",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 42385,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 42658,
    "top": {
     "id": "ViNjCCKIoC4",
     "title": "GTA VI The Shark not want to SLEEP ! gta",
-    "vph": 18620.0
+    "vph": 16571.9
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 11405,
+   "top": {
+    "id": "l8qr9wDqyvw",
+    "title": "GTA 6 Speedrun Rules Announced",
+    "vph": 4537.2
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 7728,
+   "top": {
+    "id": "l8qr9wDqyvw",
+    "title": "GTA 6 Speedrun Rules Announced",
+    "vph": 4537.2
    }
   }
  ],
@@ -107,73 +107,65 @@
   {
    "id": "pCX_6O1oIIs",
    "title": "浪费是可耻的 gta gta6 shorts",
-   "views": 4397631,
-   "likes": 27720,
-   "comments": 10,
-   "hours": 8.2,
-   "vph": 535415.0,
+   "views": 5964797,
+   "likes": 32216,
+   "comments": 11,
+   "hours": 11.1,
+   "vph": 536149.1,
    "themes": []
   },
   {
-   "id": "aLjIYBzzZNc",
-   "title": "鲁米的糟糕之旅 gta gta6 shorts kpop",
-   "views": 567693,
-   "likes": 3935,
-   "comments": 1,
-   "hours": 3.7,
-   "vph": 152781.3,
+   "id": "yMTRt7wholQ",
+   "title": "gta gta6 shorts",
+   "views": 1789985,
+   "likes": 9661,
+   "comments": 3,
+   "hours": 7.1,
+   "vph": 250972.3,
    "themes": []
   },
   {
    "id": "k20VS-4Ftu8",
    "title": "神奇的中线 gta gta6 shorts kpop",
-   "views": 1511750,
-   "likes": 5327,
+   "views": 1655501,
+   "likes": 5567,
    "comments": 7,
-   "hours": 10.2,
-   "vph": 147942.5,
+   "hours": 13.1,
+   "vph": 126082.9,
    "themes": []
   },
   {
-   "id": "2ORR2MXiHCM",
-   "title": "寻找属于自己的门 gta gta6 shorts kpop",
-   "views": 342065,
-   "likes": 2395,
+   "id": "aLjIYBzzZNc",
+   "title": "鲁米的糟糕之旅 gta gta6 shorts kpop",
+   "views": 758940,
+   "likes": 4785,
    "comments": 1,
-   "hours": 3.2,
-   "vph": 106299.2,
+   "hours": 6.6,
+   "vph": 114514.1,
    "themes": []
   },
   {
-   "id": "rNJXLCc9qJk",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1424186,
-   "likes": 9497,
-   "comments": 3,
-   "hours": 14.7,
-   "vph": 96750.7,
+   "id": "RUglDhbZ7S4",
+   "title": "Stealing the Fastest Superbikes & Supercars Today in GTA 6 🛑",
+   "views": 863893,
+   "likes": 11927,
+   "comments": 0,
+   "hours": 8.1,
+   "vph": 106708.6,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gaming",
-   9
-  ],
-  [
-   "gtavi",
-   8
-  ],
-  [
-   "memes",
+   "viral",
    7
   ],
   [
-   "moments",
+   "gaming",
    6
   ],
   [
-   "viral",
+   "gtavi",
    5
   ],
   [
@@ -181,15 +173,23 @@
    5
   ],
   [
-   "trending",
-   5
+   "rockstar",
+   4
   ],
   [
-   "ranking",
-   5
+   "relatable",
+   4
   ],
   [
    "youtubeshorts",
+   4
+  ],
+  [
+   "memes",
+   4
+  ],
+  [
+   "ranking",
    4
   ],
   [
@@ -201,111 +201,102 @@
   {
    "id": "pCX_6O1oIIs",
    "title": "浪费是可耻的 gta gta6 shorts",
-   "views": 4397631,
-   "likes": 27720,
-   "comments": 10,
-   "hours": 8.2,
-   "vph": 535415.0,
+   "views": 5964797,
+   "likes": 32216,
+   "comments": 11,
+   "hours": 11.1,
+   "vph": 536149.1,
    "themes": []
   },
   {
-   "id": "dyuYGVBiJPw",
-   "title": "Spiderman Funny Moments 47",
-   "views": 3750583,
-   "likes": 15215,
-   "comments": 2,
-   "hours": 12.7,
-   "vph": 295317.6,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "💥 Physik & Glitches",
-    "🗺️ Orte & Geheimnisse"
-   ]
-  },
-  {
-   "id": "aLjIYBzzZNc",
-   "title": "鲁米的糟糕之旅 gta gta6 shorts kpop",
-   "views": 567693,
-   "likes": 3935,
-   "comments": 1,
-   "hours": 3.7,
-   "vph": 152781.3,
+   "id": "yMTRt7wholQ",
+   "title": "gta gta6 shorts",
+   "views": 1789985,
+   "likes": 9661,
+   "comments": 3,
+   "hours": 7.1,
+   "vph": 250972.3,
    "themes": []
   },
   {
    "id": "k20VS-4Ftu8",
    "title": "神奇的中线 gta gta6 shorts kpop",
-   "views": 1511750,
-   "likes": 5327,
+   "views": 1655501,
+   "likes": 5567,
    "comments": 7,
-   "hours": 10.2,
-   "vph": 147942.5,
+   "hours": 13.1,
+   "vph": 126082.9,
    "themes": []
   },
   {
-   "id": "2ORR2MXiHCM",
-   "title": "寻找属于自己的门 gta gta6 shorts kpop",
-   "views": 342065,
-   "likes": 2395,
+   "id": "aLjIYBzzZNc",
+   "title": "鲁米的糟糕之旅 gta gta6 shorts kpop",
+   "views": 758940,
+   "likes": 4785,
    "comments": 1,
-   "hours": 3.2,
-   "vph": 106299.2,
-   "themes": []
-  },
-  {
-   "id": "rNJXLCc9qJk",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1424186,
-   "likes": 9497,
-   "comments": 3,
-   "hours": 14.7,
-   "vph": 96750.7,
-   "themes": []
-  },
-  {
-   "id": "c88ftCCnmFc",
-   "title": "快来帮帮他 gta gta6 shorts",
-   "views": 303183,
-   "likes": 2212,
-   "comments": 0,
-   "hours": 3.2,
-   "vph": 94403.8,
+   "hours": 6.6,
+   "vph": 114514.1,
    "themes": []
   },
   {
    "id": "RUglDhbZ7S4",
    "title": "Stealing the Fastest Superbikes & Supercars Today in GTA 6 🛑",
-   "views": 378565,
-   "likes": 9336,
+   "views": 863893,
+   "likes": 11927,
    "comments": 0,
-   "hours": 5.2,
-   "vph": 73024.9,
+   "hours": 8.1,
+   "vph": 106708.6,
    "themes": []
   },
   {
-   "id": "sxXcrYmrmjs",
-   "title": "GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 36 NO COMMENTRY PS5 LIVE G…",
-   "views": 207875,
-   "likes": 663,
-   "comments": 0,
-   "hours": 3.5,
-   "vph": 58945.6,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia"
-   ]
+   "id": "sz5KZxoE3oo",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 606217,
+   "likes": 4394,
+   "comments": 1,
+   "hours": 6.1,
+   "vph": 98862.4,
+   "themes": []
   },
   {
-   "id": "9g4fcCmN1gU",
-   "title": "POV: GTA 6 cops react to your criminal profile...",
-   "views": 1287002,
-   "likes": 35205,
-   "comments": 205,
-   "hours": 22.0,
-   "vph": 58578.8,
-   "themes": [
-    "🚓 Polizei & Verfolgung"
-   ]
+   "id": "rNJXLCc9qJk",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 1581968,
+   "likes": 10065,
+   "comments": 4,
+   "hours": 17.6,
+   "vph": 89721.8,
+   "themes": []
+  },
+  {
+   "id": "2ORR2MXiHCM",
+   "title": "寻找属于自己的门 gta gta6 shorts kpop",
+   "views": 531630,
+   "likes": 2745,
+   "comments": 1,
+   "hours": 6.1,
+   "vph": 86730.2,
+   "themes": []
+  },
+  {
+   "id": "nlG29Pm12HA",
+   "title": "他们一起创造了好多的巧克力酱 gta gta6 shorts",
+   "views": 999566,
+   "likes": 6775,
+   "comments": 6,
+   "hours": 13.1,
+   "vph": 76135.0,
+   "themes": []
+  },
+  {
+   "id": "JZByQURfCYg",
+   "title": "GTA6 ke liye kya kardiya😱😭🤣 chetanmonga comedy shorts",
+   "views": 516625,
+   "likes": 17707,
+   "comments": 67,
+   "hours": 6.9,
+   "vph": 74792.1,
+   "themes": []
   }
  ],
  "stoerungen": []
