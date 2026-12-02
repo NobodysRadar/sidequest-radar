@@ -1,45 +1,47 @@
-# 🎮 Sidequest-Radar – Stand 02.12.2026, 12:27 Uhr
+# 🎮 Sidequest-Radar – Stand 02.12.2026, 15:25 Uhr
 
-Gesichtet: **146 GTA-6-Shorts** der letzten 24 Std. · Median 14.018 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **160 GTA-6-Shorts** der letzten 24 Std. · Median 9.317 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🚗 Autos & Crashs | 13 | 13 | 457.734 | Spiderman Funny Moments 47 (293.554) | `dyuYGVBiJPw` |
-| 2 | 🧑 Jason & Lucia | 18 | 17 | 423.369 | Which one is correct? in GTA 6 Jason & Lucia shorts gta6 papercraft a… (102.760) | `zxMntouykqU` |
-| 3 | 🗺️ Orte & Geheimnisse | 6 | 6 | 390.456 | Spiderman Funny Moments 47 (293.554) | `dyuYGVBiJPw` |
-| 4 | 💥 Physik & Glitches | 6 | 6 | 334.412 | Spiderman Funny Moments 47 (293.554) | `dyuYGVBiJPw` |
-| 5 | 🔫 Waffen & Überfälle | 6 | 6 | 185.808 | Beers in GTA 6 are the best weapons 😭 Part 3 gta6 gtavi (76.968) | `cvdN5rFLvss` |
-| 6 | 🚓 Polizei & Verfolgung | 4 | 4 | 107.062 | POV: GTA 6 cops react to your criminal profile... (60.935) | `9g4fcCmN1gU` |
-| 7 | 🧍 NPC-Reaktionen | 4 | 4 | 74.464 | Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭 (31.394) | `N0IKsGjPItQ` |
-| 8 | 🌴 Vice City & Leonida | 7 | 7 | 67.284 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (18.432) | `DbMqDnTWBCE` |
+| 1 | 🧑 Jason & Lucia | 22 | 22 | 449.719 | Cuando NO puedes JUGAR GTA 6⚠️💀 comedia (52.316) | `ycnd2Wy82aE` |
+| 2 | 🚗 Autos & Crashs | 15 | 15 | 185.354 | THIS IS THE LAZIEST ROBBERY EVER 😂 GTA 6 gta6 (37.173) | `CiiidPhAiGo` |
+| 3 | 🔫 Waffen & Überfälle | 5 | 5 | 115.844 | THIS IS THE LAZIEST ROBBERY EVER 😂 GTA 6 gta6 (37.173) | `CiiidPhAiGo` |
+| 4 | 🚓 Polizei & Verfolgung | 6 | 6 | 114.168 | POV: GTA 6 cops react to your criminal profile... (59.714) | `9g4fcCmN1gU` |
+| 5 | 🗺️ Orte & Geheimnisse | 9 | 9 | 110.605 | 4 Secret Legendary Weapon Locations in GTA 6 (33.743) | `_QQh0gj5Jj4` |
+| 6 | 🧍 NPC-Reaktionen | 6 | 6 | 66.327 | Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭 (34.303) | `N0IKsGjPItQ` |
+| 7 | 💥 Physik & Glitches | 8 | 8 | 61.926 | Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭 (34.303) | `N0IKsGjPItQ` |
+| 8 | 📱 Handy & Social Media | 4 | 4 | 52.061 | ACHCHA JI AISA HAI KYA MIMIC edit technogamerz ujjwal techno gta6 gta5 (32.545) | `s-cfP6sddWw` |
+| 9 | 🌴 Vice City & Leonida | 7 | 7 | 40.910 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (17.418) | `DbMqDnTWBCE` |
+| 10 | 🐊 Tiere & Natur | 3 | 3 | 39.606 | GTA VI The Shark not want to SLEEP ! gta (19.178) | `ViNjCCKIoC4` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| gta gta6 shorts | 455.810 | 23.4 | `S_a-wievyl4` |
-| Sheru bhai agye GTA6 khelne😱 Sheru bhai GTA6 chetanmonga comedy gta6 … | 213.502 | 22.2 | `ImVFHy910RA` |
-| GTA 6 IN Middle class family funny viral gta6 | 202.817 | 21.5 | `_-70sXrRh5M` |
-| Just Deleted GTA 6's First-Person Mode | 171.693 | 22.4 | `SwKqP43_whU` |
-| 神奇的中线 gta gta6 shorts kpop | 162.920 | 4.4 | `k20VS-4Ftu8` |
+| 浪费是可耻的 gta gta6 shorts | 261.784 | 5.4 | `pCX_6O1oIIs` |
+| 神奇的中线 gta gta6 shorts kpop | 156.221 | 7.4 | `k20VS-4Ftu8` |
+| 阴魂不散的球球 gta gta6 shorts kpop | 79.658 | 2.9 | `K9sKTpsCx0U` |
+| Boys After GTA 6😱💔 shorts comedy funny | 73.257 | 22.2 | `EYBHeoVDJ_Q` |
+| 中线舞 gta gta6 shorts | 67.815 | 3.2 | `5kncE8gR1eM` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (7) · gaming (7) · comedy (6) · memes (6) · gtavi (5) · cuando (4) · vice (4) · city (4) · moments (4) · youtubeshorts (4)
+gaming (9) · memes (7) · gtavi (6) · viral (6) · trending (6) · comedy (5) · youtubeshorts (4) · city (4) · moments (4) · cuando (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | gta gta6 shorts | 10.687.227 | 23.4 | 455.810 | `S_a-wievyl4` |
-| 2 | Spiderman Funny Moments 47 | 2.034.250 | 6.9 | 293.554 | `dyuYGVBiJPw` |
-| 3 | Sheru bhai agye GTA6 khelne😱 Sheru bhai GTA6 chetanmonga comedy gta6 … | 4.742.416 | 22.2 | 213.502 | `ImVFHy910RA` |
-| 4 | GTA 6 IN Middle class family funny viral gta6 | 4.368.341 | 21.5 | 202.817 | `_-70sXrRh5M` |
-| 5 | Just Deleted GTA 6's First-Person Mode | 3.853.076 | 22.4 | 171.693 | `SwKqP43_whU` |
-| 6 | 神奇的中线 gta gta6 shorts kpop | 724.679 | 4.4 | 162.920 | `k20VS-4Ftu8` |
-| 7 | Which one is correct? in GTA 6 Jason & Lucia shorts gta6 papercraft a… | 2.271.623 | 22.1 | 102.760 | `zxMntouykqU` |
-| 8 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 801.101 | 8.9 | 89.511 | `rNJXLCc9qJk` |
-| 9 | Beers in GTA 6 are the best weapons 😭 Part 3 gta6 gtavi | 1.766.126 | 22.9 | 76.968 | `cvdN5rFLvss` |
-| 10 | 谁敢欺负他 gta gta6 shorts | 1.545.687 | 22.5 | 68.850 | `mj2ul1KwLKk` |
+| 1 | 浪费是可耻的 gta gta6 shorts | 1.419.516 | 5.4 | 261.784 | `pCX_6O1oIIs` |
+| 2 | 神奇的中线 gta gta6 shorts kpop | 1.160.329 | 7.4 | 156.221 | `k20VS-4Ftu8` |
+| 3 | 阴魂不散的球球 gta gta6 shorts kpop | 232.952 | 2.9 | 79.658 | `K9sKTpsCx0U` |
+| 4 | Boys After GTA 6😱💔 shorts comedy funny | 1.624.164 | 22.2 | 73.257 | `EYBHeoVDJ_Q` |
+| 5 | 中线舞 gta gta6 shorts | 215.255 | 3.2 | 67.815 | `5kncE8gR1eM` |
+| 6 | 寻找属于自己的门 gta gta6 shorts kpop | 279.032 | 4.4 | 63.027 | `ZSWsuTLr7ps` |
+| 7 | POV: GTA 6 cops react to your criminal profile... | 1.145.281 | 19.2 | 59.714 | `9g4fcCmN1gU` |
+| 8 | GTA VI Mei Spiderman comedy funny cutebaby shortsfeed viralvideo | 753.907 | 13.9 | 54.118 | `w8leU7QTfcs` |
+| 9 | 寻找属于自己的门 gta gta6 shorts kpop | 364.676 | 6.9 | 52.615 | `rnpEDtagUFQ` |
+| 10 | Cuando NO puedes JUGAR GTA 6⚠️💀 comedia | 905.350 | 17.3 | 52.316 | `ycnd2Wy82aE` |
