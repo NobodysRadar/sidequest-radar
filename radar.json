@@ -1,94 +1,72 @@
 {
- "stand_utc": "2026-12-03T05:24:40Z",
- "gesichtet": 146,
- "median_vph": 12134.45,
+ "stand_utc": "2026-12-03T08:46:15Z",
+ "gesichtet": 155,
+ "median_vph": 9185.1,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
    "videos": 12,
    "channels": 12,
-   "vph_sum": 164156,
+   "vph_sum": 136919,
    "top": {
     "id": "g0ayHS9tM8c",
     "title": "Who Escapes? BJ vs Jason vs Lucia! 😱💦 gta6 shorts",
-    "vph": 49723.1
+    "vph": 45434.8
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 17,
-   "channels": 17,
-   "vph_sum": 135554,
+   "videos": 15,
+   "channels": 15,
+   "vph_sum": 97612,
    "top": {
-    "id": "D8QhJrEYO9M",
-    "title": "GTA 6 खेलने के लिए पूरा Theatre ही Book कर दिया! 🤯🎮🔥 shorts",
-    "vph": 25152.1
+    "id": "uws0pHZYrsc",
+    "title": "GTA 6 vs RDR2 Cloth Physics Comparison",
+    "vph": 23145.9
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 59488,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 65453,
    "top": {
     "id": "D8QhJrEYO9M",
     "title": "GTA 6 खेलने के लिए पूरा Theatre ही Book कर दिया! 🤯🎮🔥 shorts",
-    "vph": 25152.1
+    "vph": 22031.0
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 52300,
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 46038,
    "top": {
     "id": "uws0pHZYrsc",
     "title": "GTA 6 vs RDR2 Cloth Physics Comparison",
-    "vph": 24042.0
+    "vph": 23145.9
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 27357,
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 41412,
    "top": {
-    "id": "u6qqhfzNYAg",
-    "title": "GTA 6 VS GTA 5 VS GTA 4 - Bike Physics Comparison",
-    "vph": 6921.2
-   }
-  },
-  {
-   "theme": "🐊 Tiere & Natur",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 25925,
-   "top": {
-    "id": "x1UKLrAyP7M",
-    "title": "Jetpack di GTA San Andreas vs GTA 5 vs GTA 6 🤣",
-    "vph": 17712.3
+    "id": "0Zu9iFtjATE",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts​ viral​",
+    "vph": 8969.4
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 16774,
+   "vph_sum": 25993,
    "top": {
-    "id": "C7NH9HctjPQ",
-    "title": "EASTER EGG IN GTA 6 gta6 shorts",
-    "vph": 8100.7
-   }
-  },
-  {
-   "theme": "📱 Handy & Social Media",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 14848,
-   "top": {
-    "id": "VHGbRiJyHvQ",
-    "title": "Emiru Didn't Expect the GTA 6 Shower 😭",
-    "vph": 6938.8
+    "id": "mYcoWjULOUk",
+    "title": "Don't Skip These 3 Secret Side Missions In GTA 6 🤫🗺️",
+    "vph": 16540.7
    }
   }
  ],
@@ -96,70 +74,70 @@
   {
    "id": "pCX_6O1oIIs",
    "title": "浪费是可耻的 gta gta6 shorts",
-   "views": 7298799,
-   "likes": 40401,
+   "views": 7511665,
+   "likes": 43316,
    "comments": 14,
-   "hours": 20.4,
-   "vph": 357744.1,
+   "hours": 23.8,
+   "vph": 316120.8,
    "themes": []
   },
   {
    "id": "uZkLi6EryZY",
    "title": "gta gta6 shorts",
-   "views": 2827443,
-   "likes": 11833,
-   "comments": 3,
-   "hours": 10.4,
-   "vph": 271613.8,
+   "views": 3151829,
+   "likes": 14524,
+   "comments": 6,
+   "hours": 13.8,
+   "vph": 228899.2,
    "themes": []
   },
   {
    "id": "FNMMQbU6F8Y",
    "title": "gta gta6 shorts",
-   "views": 1802831,
-   "likes": 9256,
-   "comments": 4,
-   "hours": 9.4,
-   "vph": 191687.2,
+   "views": 2307939,
+   "likes": 12468,
+   "comments": 6,
+   "hours": 12.8,
+   "vph": 180805.2,
    "themes": []
   },
   {
    "id": "gNREwE1IQY8",
    "title": "si tomamos o rechazamos la inyección en gta6",
-   "views": 1773848,
-   "likes": 58127,
-   "comments": 311,
-   "hours": 11.7,
-   "vph": 152054.1,
+   "views": 1990702,
+   "likes": 63954,
+   "comments": 327,
+   "hours": 15.0,
+   "vph": 132487.2,
    "themes": []
   },
   {
-   "id": "yMTRt7wholQ",
-   "title": "gta gta6 shorts",
-   "views": 2203179,
-   "likes": 11763,
-   "comments": 3,
-   "hours": 16.4,
-   "vph": 134264.6,
+   "id": "c88ftCCnmFc",
+   "title": "快来帮帮他 gta gta6 shorts",
+   "views": 2192902,
+   "likes": 11129,
+   "comments": 2,
+   "hours": 18.8,
+   "vph": 116892.0,
    "themes": []
   }
  ],
  "woerter": [
   [
    "gtavi",
-   8
-  ],
-  [
-   "gtav",
-   5
+   6
   ],
   [
    "moments",
+   6
+  ],
+  [
+   "city",
    5
   ],
   [
-   "gtaonline",
-   4
+   "vice",
+   5
   ],
   [
    "viral",
@@ -170,11 +148,19 @@
    4
   ],
   [
-   "difference",
+   "after",
    3
   ],
   [
-   "ranking",
+   "gtaonline",
+   3
+  ],
+  [
+   "gtav",
+   3
+  ],
+  [
+   "gangnam",
    3
   ]
  ],
@@ -182,101 +168,101 @@
   {
    "id": "pCX_6O1oIIs",
    "title": "浪费是可耻的 gta gta6 shorts",
-   "views": 7298799,
-   "likes": 40401,
+   "views": 7511665,
+   "likes": 43316,
    "comments": 14,
-   "hours": 20.4,
-   "vph": 357744.1,
+   "hours": 23.8,
+   "vph": 316120.8,
    "themes": []
   },
   {
    "id": "uZkLi6EryZY",
    "title": "gta gta6 shorts",
-   "views": 2827443,
-   "likes": 11833,
-   "comments": 3,
-   "hours": 10.4,
-   "vph": 271613.8,
+   "views": 3151829,
+   "likes": 14524,
+   "comments": 6,
+   "hours": 13.8,
+   "vph": 228899.2,
    "themes": []
   },
   {
    "id": "FNMMQbU6F8Y",
    "title": "gta gta6 shorts",
-   "views": 1802831,
-   "likes": 9256,
-   "comments": 4,
-   "hours": 9.4,
-   "vph": 191687.2,
+   "views": 2307939,
+   "likes": 12468,
+   "comments": 6,
+   "hours": 12.8,
+   "vph": 180805.2,
    "themes": []
   },
   {
    "id": "gNREwE1IQY8",
    "title": "si tomamos o rechazamos la inyección en gta6",
-   "views": 1773848,
-   "likes": 58127,
-   "comments": 311,
-   "hours": 11.7,
-   "vph": 152054.1,
-   "themes": []
-  },
-  {
-   "id": "yMTRt7wholQ",
-   "title": "gta gta6 shorts",
-   "views": 2203179,
-   "likes": 11763,
-   "comments": 3,
-   "hours": 16.4,
-   "vph": 134264.6,
+   "views": 1990702,
+   "likes": 63954,
+   "comments": 327,
+   "hours": 15.0,
+   "vph": 132487.2,
    "themes": []
   },
   {
    "id": "c88ftCCnmFc",
    "title": "快来帮帮他 gta gta6 shorts",
-   "views": 1994300,
-   "likes": 8786,
+   "views": 2192902,
+   "likes": 11129,
    "comments": 2,
-   "hours": 15.4,
-   "vph": 129497.1,
+   "hours": 18.8,
+   "vph": 116892.0,
    "themes": []
   },
   {
-   "id": "nlG29Pm12HA",
-   "title": "他们一起创造了好多的巧克力酱 gta gta6 shorts",
-   "views": 2628599,
-   "likes": 15458,
-   "comments": 7,
-   "hours": 22.4,
-   "vph": 117317.3,
-   "themes": []
-  },
-  {
-   "id": "19-1uZ0Cs8k",
-   "title": "ESTER EGG EM GTA VI!! shorts",
-   "views": 1405039,
-   "likes": 53280,
-   "comments": 508,
-   "hours": 14.6,
-   "vph": 96169.2,
+   "id": "yMTRt7wholQ",
+   "title": "gta gta6 shorts",
+   "views": 2263157,
+   "likes": 12005,
+   "comments": 4,
+   "hours": 19.8,
+   "vph": 114480.4,
    "themes": []
   },
   {
    "id": "sz5KZxoE3oo",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1269337,
-   "likes": 8455,
-   "comments": 1,
-   "hours": 15.4,
-   "vph": 82376.6,
+   "views": 1471499,
+   "likes": 10871,
+   "comments": 4,
+   "hours": 18.8,
+   "vph": 78401.9,
    "themes": []
   },
   {
    "id": "WggTI1b9txk",
    "title": "Cuando quieres jugar GTA 6",
-   "views": 904563,
-   "likes": 10077,
+   "views": 980839,
+   "likes": 10111,
    "comments": 34,
-   "hours": 11.0,
-   "vph": 82338.5,
+   "hours": 14.3,
+   "vph": 68372.0,
+   "themes": []
+  },
+  {
+   "id": "DVcwCqzanv8",
+   "title": "咚咚 gta gta6 shorts kpop",
+   "views": 1531252,
+   "likes": 6274,
+   "comments": 5,
+   "hours": 23.3,
+   "vph": 65811.4,
+   "themes": []
+  },
+  {
+   "id": "aLjIYBzzZNc",
+   "title": "鲁米的糟糕之旅 gta gta6 shorts kpop",
+   "views": 1216647,
+   "likes": 9533,
+   "comments": 4,
+   "hours": 19.3,
+   "vph": 63155.8,
    "themes": []
   }
  ],
