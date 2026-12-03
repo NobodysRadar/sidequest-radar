@@ -1,46 +1,46 @@
-# 🎮 Sidequest-Radar – Stand 03.12.2026, 15:27 Uhr
+# 🎮 Sidequest-Radar – Stand 03.12.2026, 18:13 Uhr
 
-Gesichtet: **158 GTA-6-Shorts** der letzten 24 Std. · Median 7.458 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **158 GTA-6-Shorts** der letzten 24 Std. · Median 7.448 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 21 | 21 | 196.901 | Who Escapes? BJ vs Jason vs Lucia! 😱💦 gta6 shorts (41.911) | `g0ayHS9tM8c` |
-| 2 | 🚗 Autos & Crashs | 22 | 22 | 155.685 | Why You NEED This Truck For Heists In GTA 6 🚛 gta6 grandtheftauto sho… (25.219) | `wzpOdzKHTAk` |
-| 3 | 🧍 NPC-Reaktionen | 7 | 7 | 66.353 | The NPCs are free from Nick Eh 30 (22.533) | `1t71hyBRNfM` |
-| 4 | 🏗️ Baumaschinen & Jobs | 4 | 4 | 55.773 | Why You NEED This Truck For Heists In GTA 6 🚛 gta6 grandtheftauto sho… (25.219) | `wzpOdzKHTAk` |
-| 5 | 🗺️ Orte & Geheimnisse | 7 | 7 | 51.908 | GTA 6 Has a SECRET Monster Truck! (17.242) | `qXt9Uq1jBlQ` |
-| 6 | 🌴 Vice City & Leonida | 6 | 6 | 40.072 | GTA 6 Has a SECRET Monster Truck! (17.242) | `qXt9Uq1jBlQ` |
-| 7 | 💥 Physik & Glitches | 5 | 5 | 35.970 | GTA 6 Has a SECRET Monster Truck! (17.242) | `qXt9Uq1jBlQ` |
-| 8 | 🎱 Aktivitäten & Alltag | 3 | 3 | 29.306 | Why You NEED This Truck For Heists In GTA 6 🚛 gta6 grandtheftauto sho… (25.219) | `wzpOdzKHTAk` |
-| 9 | 📱 Handy & Social Media | 6 | 6 | 20.647 | This Icon Shows Missable Missions in GTA 6 (8.610) | `z5R7RI63E48` |
+| 1 | 🚗 Autos & Crashs | 26 | 25 | 206.857 | Why You NEED This Truck For Heists In GTA 6 🚛 gta6 grandtheftauto sho… (26.980) | `wzpOdzKHTAk` |
+| 2 | 🧑 Jason & Lucia | 19 | 18 | 180.925 | Who Escapes? BJ vs Jason vs Lucia! 😱💦 gta6 shorts (40.576) | `g0ayHS9tM8c` |
+| 3 | 🧍 NPC-Reaktionen | 12 | 11 | 101.074 | The NPCs are free from Nick Eh 30 (29.208) | `1t71hyBRNfM` |
+| 4 | 🗺️ Orte & Geheimnisse | 15 | 14 | 91.543 | GTA 6 Has a SECRET Monster Truck! (22.258) | `qXt9Uq1jBlQ` |
+| 5 | 💥 Physik & Glitches | 12 | 12 | 71.845 | GTA 6 Has a SECRET Monster Truck! (22.258) | `qXt9Uq1jBlQ` |
+| 6 | 🌴 Vice City & Leonida | 9 | 8 | 65.864 | GTA 6 Has a SECRET Monster Truck! (22.258) | `qXt9Uq1jBlQ` |
+| 7 | 🏗️ Baumaschinen & Jobs | 3 | 3 | 61.501 | Why You NEED This Truck For Heists In GTA 6 🚛 gta6 grandtheftauto sho… (26.980) | `wzpOdzKHTAk` |
+| 8 | 🎱 Aktivitäten & Alltag | 3 | 3 | 43.367 | Why You NEED This Truck For Heists In GTA 6 🚛 gta6 grandtheftauto sho… (26.980) | `wzpOdzKHTAk` |
+| 9 | 📱 Handy & Social Media | 4 | 4 | 21.691 | This Icon Shows Missable Missions in GTA 6 (8.136) | `z5R7RI63E48` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 中线舞蹈 gta gta6 shorts | 918.935 | 11.0 | `1usdrem35yM` |
-| 中线舞蹈 gta gta6 shorts | 502.044 | 5.5 | `dFDvHxmlGfY` |
-| gta gta6 shorts | 221.108 | 19.5 | `uZkLi6EryZY` |
-| gta gta6 shorts | 201.208 | 18.5 | `FNMMQbU6F8Y` |
-| si tomamos o rechazamos la inyección en gta6 | 111.071 | 20.7 | `gNREwE1IQY8` |
+| 中线舞蹈 gta gta6 shorts | 1.189.631 | 13.7 | `1usdrem35yM` |
+| 123同化游戏 gta gta6 shorts | 255.584 | 12.2 | `UeYzGeeNz74` |
+| gta gta6 shorts | 224.392 | 22.2 | `uZkLi6EryZY` |
+| gta gta6 shorts | 202.208 | 21.2 | `FNMMQbU6F8Y` |
+| si tomamos o rechazamos la inyección en gta6 | 101.494 | 23.5 | `gNREwE1IQY8` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gaming (8) · gtavi (7) · memes (6) · which (5) · nick (4) · comedy (4) · roblox (3) · mais (3) · play (3) · relatable (3)
+gaming (11) · gtavi (7) · nick (5) · moments (5) · memes (5) · ranking (4) · grandtheftauto (3) · humor (3) · trending (3) · nickeh (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 中线舞蹈 gta gta6 shorts | 10.068.853 | 11.0 | 918.935 | `1usdrem35yM` |
-| 2 | 中线舞蹈 gta gta6 shorts | 2.741.932 | 5.5 | 502.044 | `dFDvHxmlGfY` |
-| 3 | gta gta6 shorts | 4.303.092 | 19.5 | 221.108 | `uZkLi6EryZY` |
-| 4 | gta gta6 shorts | 3.713.668 | 18.5 | 201.208 | `FNMMQbU6F8Y` |
-| 5 | si tomamos o rechazamos la inyección en gta6 | 2.301.134 | 20.7 | 111.071 | `gNREwE1IQY8` |
-| 6 | Part 2 Boys After GTA 6💀🤣 shorts comedy funny itshadip | 2.315.689 | 21.6 | 107.113 | `FwqQ4h_-Ags` |
-| 7 | 123同化游戏 gta gta6 shorts | 793.730 | 9.5 | 83.932 | `UeYzGeeNz74` |
-| 8 | GTA 6 EXPANSIONS CONFIRMED shorts | 956.378 | 14.2 | 67.124 | `mB6MVOYWEoE` |
-| 9 | ESTER EGG EM GTA VI!! shorts | 1.468.063 | 23.7 | 62.044 | `19-1uZ0Cs8k` |
-| 10 | 咚咚咚 gta gta6 shorts kpop | 315.464 | 5.5 | 57.861 | `KCXa6yRGPqY` |
+| 1 | 中线舞蹈 gta gta6 shorts | 16.329.384 | 13.7 | 1.189.631 | `1usdrem35yM` |
+| 2 | 123同化游戏 gta gta6 shorts | 3.124.816 | 12.2 | 255.584 | `UeYzGeeNz74` |
+| 3 | gta gta6 shorts | 4.988.430 | 22.2 | 224.392 | `uZkLi6EryZY` |
+| 4 | gta gta6 shorts | 4.292.102 | 21.2 | 202.208 | `FNMMQbU6F8Y` |
+| 5 | si tomamos o rechazamos la inyección en gta6 | 2.383.797 | 23.5 | 101.494 | `gNREwE1IQY8` |
+| 6 | GTA 6 EXPANSIONS CONFIRMED shorts | 1.143.541 | 17.0 | 67.199 | `mB6MVOYWEoE` |
+| 7 | Spider-Man vs Hulk! Who Stole My GTA 6? comedy funnyvideo funny comed… | 1.039.379 | 15.7 | 66.076 | `9syP0_JFjDs` |
+| 8 | GAME OF THE YEAR: GTA 6 VS ZELDA | 1.261.124 | 22.2 | 56.728 | `ML3sL2o1bns` |
+| 9 | Robbing malls in GTA VI gta6 | 1.141.170 | 21.4 | 53.359 | `wt-OLXQhcPQ` |
+| 10 | 鲁米的归来 gta GTA6 shorts | 1.061.107 | 20.2 | 52.449 | `ajjwGe21pfs` |
