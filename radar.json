@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-03T20:09:39Z",
- "gesichtet": 156,
- "median_vph": 11001.0,
+ "stand_utc": "2026-12-03T22:53:28Z",
+ "gesichtet": 148,
+ "median_vph": 10857.5,
  "trends": [
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 22,
-   "channels": 20,
-   "vph_sum": 254641,
+   "videos": 18,
+   "channels": 17,
+   "vph_sum": 183291,
    "top": {
-    "id": "d1eGggGIJVo",
-    "title": "GTA 6 Racing is AWFUL gta6 gtavi",
-    "vph": 32920.8
+    "id": "DFmBjrNZ6uU",
+    "title": "This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming",
+    "vph": 28814.0
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 20,
-   "channels": 19,
-   "vph_sum": 220105,
+   "videos": 12,
+   "channels": 12,
+   "vph_sum": 160347,
    "top": {
     "id": "tRasO1hfqss",
     "title": "Jason has personality! jasonduval gta gta6 shorts shortsfeed trending…",
-    "vph": 43202.0
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 10,
-   "channels": 10,
-   "vph_sum": 110105,
-   "top": {
-    "id": "1t71hyBRNfM",
-    "title": "The NPCs are free from Nick Eh 30",
-    "vph": 39543.5
+    "vph": 50594.0
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 9,
-   "channels": 8,
-   "vph_sum": 97521,
-   "top": {
-    "id": "PH8q_WxMeVk",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 35089.9
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
    "videos": 11,
    "channels": 11,
-   "vph_sum": 75102,
+   "vph_sum": 151550,
    "top": {
-    "id": "lJziJuMwezo",
-    "title": "Breaking GTA 6's Traffic System With a Truck gaming",
-    "vph": 13442.1
+    "id": "KMprZrEoQrM",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 34751.5
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 8,
-   "channels": 7,
-   "vph_sum": 72544,
+   "videos": 7,
+   "channels": 6,
+   "vph_sum": 79014,
    "top": {
     "id": "DFmBjrNZ6uU",
     "title": "This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming",
-    "vph": 20817.7
+    "vph": 28814.0
+   }
+  },
+  {
+   "theme": "🎱 Aktivitäten & Alltag",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 75065,
+   "top": {
+    "id": "LtkkPM3VzV4",
+    "title": "Anyone else excited for Christmas?!🎄🥰 gta6 funny dance christmas",
+    "vph": 42273.8
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 59924,
+   "top": {
+    "id": "Fbbom6VQg60",
+    "title": "Find One of the Rarest Watches in GTA 6!",
+    "vph": 18032.0
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 38281,
+   "top": {
+    "id": "1wvATHW7fq0",
+    "title": "O BUG MAIS ENGRAÇADO DO GTA 6?",
+    "vph": 11502.9
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 23241,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 19335,
    "top": {
     "id": "BHbjcLlcEww",
     "title": "GTA 6 BIKIN GUA KECEWA🥲 gta6 grandtheftauto ps5 games streamer gta gt…",
-    "vph": 6713.7
+    "vph": 6147.1
    }
   }
  ],
@@ -85,195 +96,195 @@
   {
    "id": "dFDvHxmlGfY",
    "title": "中线舞蹈 gta gta6 shorts",
-   "views": 34789550,
-   "likes": 183635,
-   "comments": 126,
-   "hours": 11.2,
-   "vph": 3117434.2,
+   "views": 52448542,
+   "likes": 193920,
+   "comments": 137,
+   "hours": 13.9,
+   "vph": 3776048.1,
    "themes": []
   },
   {
    "id": "1usdrem35yM",
    "title": "中线舞蹈 gta gta6 shorts",
-   "views": 18337440,
-   "likes": 61814,
-   "comments": 22,
-   "hours": 16.7,
-   "vph": 1101001.9,
+   "views": 18572169,
+   "likes": 61390,
+   "comments": 23,
+   "hours": 19.4,
+   "vph": 958051.6,
    "themes": []
   },
   {
    "id": "UeYzGeeNz74",
    "title": "123同化游戏 gta gta6 shorts",
-   "views": 8978275,
-   "likes": 126606,
-   "comments": 37,
-   "hours": 15.2,
-   "vph": 592431.8,
-   "themes": []
-  },
-  {
-   "id": "b-ymmFQDT14",
-   "title": "gta6",
-   "views": 3053691,
-   "likes": 0,
-   "comments": 32,
-   "hours": 15.6,
-   "vph": 196039.8,
+   "views": 13388968,
+   "likes": 138026,
+   "comments": 43,
+   "hours": 17.9,
+   "vph": 748611.2,
    "themes": []
   },
   {
    "id": "2YY8rasq6UE",
    "title": "一起寻找门 gta gta6 shorts kpop",
-   "views": 885889,
-   "likes": 7308,
+   "views": 1533805,
+   "likes": 8272,
    "comments": 2,
-   "hours": 7.2,
-   "vph": 123814.8,
+   "hours": 9.9,
+   "vph": 155163.7,
+   "themes": []
+  },
+  {
+   "id": "l2T6E-rrg-k",
+   "title": "When you Always Want PLAY GTA 6",
+   "views": 2632944,
+   "likes": 29160,
+   "comments": 85,
+   "hours": 23.2,
+   "vph": 113556.6,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gaming",
-   9
+   "viral",
+   11
   ],
   [
    "comedy",
-   8
+   10
+  ],
+  [
+   "city",
+   7
+  ],
+  [
+   "vice",
+   7
+  ],
+  [
+   "gangnam",
+   7
+  ],
+  [
+   "gaming",
+   5
+  ],
+  [
+   "style",
+   5
+  ],
+  [
+   "trend",
+   5
   ],
   [
    "bhai",
-   6
-  ],
-  [
-   "gtavi",
    5
   ],
   [
-   "relatable",
-   5
-  ],
-  [
-   "trending",
+   "after",
    4
-  ],
-  [
-   "viral",
-   4
-  ],
-  [
-   "play",
-   3
-  ],
-  [
-   "hulk",
-   3
-  ],
-  [
-   "nick",
-   3
   ]
  ],
  "top10": [
   {
    "id": "dFDvHxmlGfY",
    "title": "中线舞蹈 gta gta6 shorts",
-   "views": 34789550,
-   "likes": 183635,
-   "comments": 126,
-   "hours": 11.2,
-   "vph": 3117434.2,
+   "views": 52448542,
+   "likes": 193920,
+   "comments": 137,
+   "hours": 13.9,
+   "vph": 3776048.1,
    "themes": []
   },
   {
    "id": "1usdrem35yM",
    "title": "中线舞蹈 gta gta6 shorts",
-   "views": 18337440,
-   "likes": 61814,
-   "comments": 22,
-   "hours": 16.7,
-   "vph": 1101001.9,
+   "views": 18572169,
+   "likes": 61390,
+   "comments": 23,
+   "hours": 19.4,
+   "vph": 958051.6,
    "themes": []
   },
   {
    "id": "UeYzGeeNz74",
    "title": "123同化游戏 gta gta6 shorts",
-   "views": 8978275,
-   "likes": 126606,
-   "comments": 37,
-   "hours": 15.2,
-   "vph": 592431.8,
-   "themes": []
-  },
-  {
-   "id": "b-ymmFQDT14",
-   "title": "gta6",
-   "views": 3053691,
-   "likes": 0,
-   "comments": 32,
-   "hours": 15.6,
-   "vph": 196039.8,
+   "views": 13388968,
+   "likes": 138026,
+   "comments": 43,
+   "hours": 17.9,
+   "vph": 748611.2,
    "themes": []
   },
   {
    "id": "2YY8rasq6UE",
    "title": "一起寻找门 gta gta6 shorts kpop",
-   "views": 885889,
-   "likes": 7308,
+   "views": 1533805,
+   "likes": 8272,
    "comments": 2,
-   "hours": 7.2,
-   "vph": 123814.8,
+   "hours": 9.9,
+   "vph": 155163.7,
    "themes": []
   },
   {
    "id": "l2T6E-rrg-k",
    "title": "When you Always Want PLAY GTA 6",
-   "views": 2268898,
-   "likes": 26052,
-   "comments": 79,
-   "hours": 20.5,
-   "vph": 110915.7,
-   "themes": []
-  },
-  {
-   "id": "fnSF6S38aWg",
-   "title": "I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr…",
-   "views": 1815679,
-   "likes": 6598,
-   "comments": 6,
-   "hours": 17.3,
-   "vph": 104789.6,
-   "themes": []
-  },
-  {
-   "id": "KCXa6yRGPqY",
-   "title": "咚咚咚 gta gta6 shorts kpop",
-   "views": 1046448,
-   "likes": 5566,
-   "comments": 2,
-   "hours": 11.2,
-   "vph": 93849.9,
+   "views": 2632944,
+   "likes": 29160,
+   "comments": 85,
+   "hours": 23.2,
+   "vph": 113556.6,
    "themes": []
   },
   {
    "id": "T1_kAbzG6FU",
    "title": "gta gta6 shorts",
-   "views": 482141,
-   "likes": 6141,
+   "views": 978002,
+   "likes": 6607,
    "comments": 5,
-   "hours": 6.2,
-   "vph": 78358.6,
+   "hours": 8.9,
+   "vph": 110096.5,
    "themes": []
   },
   {
-   "id": "6WanSVFNoDA",
-   "title": "Chintu shot Maar comedy funny memes movie dailyshorts gta6 haha papa …",
-   "views": 398221,
-   "likes": 4354,
-   "comments": 14,
-   "hours": 5.6,
-   "vph": 71748.6,
+   "id": "KCXa6yRGPqY",
+   "title": "咚咚咚 gta gta6 shorts kpop",
+   "views": 1479400,
+   "likes": 6101,
+   "comments": 2,
+   "hours": 13.9,
+   "vph": 106582.3,
+   "themes": []
+  },
+  {
+   "id": "Aisw6eSIr3s",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 904087,
+   "likes": 5675,
+   "comments": 4,
+   "hours": 10.9,
+   "vph": 83046.9,
+   "themes": []
+  },
+  {
+   "id": "xpd8uTPi37M",
+   "title": "选择自己最爱的说yes gta gta6 shorts",
+   "views": 1298374,
+   "likes": 9790,
+   "comments": 5,
+   "hours": 16.6,
+   "vph": 78040.0,
+   "themes": []
+  },
+  {
+   "id": "mB6MVOYWEoE",
+   "title": "GTA 6 EXPANSIONS CONFIRMED shorts",
+   "views": 1603191,
+   "likes": 105553,
+   "comments": 5214,
+   "hours": 22.7,
+   "vph": 70699.3,
    "themes": []
   }
  ],
