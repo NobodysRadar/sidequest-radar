@@ -1,72 +1,61 @@
 {
- "stand_utc": "2026-12-04T02:31:30Z",
- "gesichtet": 158,
- "median_vph": 9307.599999999999,
+ "stand_utc": "2026-12-04T04:29:44Z",
+ "gesichtet": 153,
+ "median_vph": 8747.9,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 827760,
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 194426,
    "top": {
-    "id": "3afgluW9W-c",
-    "title": "Jason & Lucia Love Story GTA 6 Girl Rider shorts gaming youtubeshorts…",
-    "vph": 624626.2
-   }
-  },
-  {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 12,
-   "channels": 12,
-   "vph_sum": 133875,
-   "top": {
-    "id": "DFmBjrNZ6uU",
-    "title": "This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming",
-    "vph": 31240.5
+    "id": "GrF15hMJcv8",
+    "title": "Truco Para Jugar GTA 6⚠️🤣 comedia",
+    "vph": 93946.4
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
    "videos": 15,
    "channels": 15,
-   "vph_sum": 106831,
+   "vph_sum": 128089,
    "top": {
     "id": "DFmBjrNZ6uU",
     "title": "This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming",
-    "vph": 31240.5
+    "vph": 30691.0
+   }
+  },
+  {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 124654,
+   "top": {
+    "id": "DFmBjrNZ6uU",
+    "title": "This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming",
+    "vph": 30691.0
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
    "videos": 7,
    "channels": 7,
-   "vph_sum": 59436,
+   "vph_sum": 65159,
    "top": {
     "id": "DFmBjrNZ6uU",
     "title": "This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming",
-    "vph": 31240.5
+    "vph": 30691.0
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
    "videos": 5,
    "channels": 5,
-   "vph_sum": 33224,
+   "vph_sum": 34601,
    "top": {
     "id": "QV6PJD4nOfY",
     "title": "PAKET KIRIMAN STICK GAME CONSOLE GTA VI TERNYATA PERMEN😱😲 shorts reac…",
-    "vph": 11929.6
-   }
-  },
-  {
-   "theme": "📱 Handy & Social Media",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 20006,
-   "top": {
-    "id": "3lkgQb8DFeE",
-    "title": "GTA 6 Is A Feat Of Humanity",
-    "vph": 8813.9
+    "vph": 11857.7
    }
   }
  ],
@@ -74,89 +63,89 @@
   {
    "id": "dFDvHxmlGfY",
    "title": "中线舞蹈 gta gta6 shorts",
-   "views": 56989768,
-   "likes": 202763,
-   "comments": 152,
-   "hours": 17.5,
-   "vph": 3252167.8,
-   "themes": []
-  },
-  {
-   "id": "1usdrem35yM",
-   "title": "中线舞蹈 gta gta6 shorts",
-   "views": 18572169,
-   "likes": 61207,
-   "comments": 24,
-   "hours": 23.0,
-   "vph": 806812.8,
+   "views": 59972823,
+   "likes": 214154,
+   "comments": 159,
+   "hours": 19.5,
+   "vph": 3076418.2,
    "themes": []
   },
   {
    "id": "UeYzGeeNz74",
    "title": "123同化游戏 gta gta6 shorts",
-   "views": 15194728,
-   "likes": 169513,
-   "comments": 52,
-   "hours": 21.5,
-   "vph": 706110.7,
+   "views": 16249728,
+   "likes": 191112,
+   "comments": 59,
+   "hours": 23.5,
+   "vph": 691782.6,
    "themes": []
   },
   {
-   "id": "T1_kAbzG6FU",
-   "title": "gta gta6 shorts",
-   "views": 1652087,
-   "likes": 7312,
-   "comments": 5,
-   "hours": 12.5,
-   "vph": 131987.9,
+   "id": "1nBOI3EqA1A",
+   "title": "gta 6 hulk vs spiderman challenge14😱 hulk spiderman gta",
+   "views": 3894671,
+   "likes": 0,
+   "comments": 4,
+   "hours": 19.2,
+   "vph": 202455.8,
+   "themes": []
+  },
+  {
+   "id": "b-ymmFQDT14",
+   "title": "gta6",
+   "views": 3483685,
+   "likes": 0,
+   "comments": 37,
+   "hours": 23.9,
+   "vph": 145690.2,
    "themes": []
   },
   {
    "id": "2YY8rasq6UE",
    "title": "一起寻找门 gta gta6 shorts kpop",
-   "views": 1728173,
-   "likes": 9444,
+   "views": 1824793,
+   "likes": 11168,
    "comments": 3,
-   "hours": 13.5,
-   "vph": 127833.8,
+   "hours": 15.5,
+   "vph": 117807.3,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "viral",
-   9
-  ],
-  [
    "comedy",
-   9
+   11
   ],
   [
    "gaming",
    7
   ],
   [
-   "vice",
-   7
-  ],
-  [
-   "city",
-   7
+   "spiderman",
+   6
   ],
   [
    "bhai",
    5
   ],
   [
-   "gangnam",
-   5
+   "challenge",
+   3
   ],
   [
-   "spiderman",
-   4
+   "hulk",
+   3
   ],
   [
    "papa",
+   3
+  ],
+  [
+   "which",
+   3
+  ],
+  [
+   "viral",
    3
   ],
   [
@@ -168,106 +157,104 @@
   {
    "id": "dFDvHxmlGfY",
    "title": "中线舞蹈 gta gta6 shorts",
-   "views": 56989768,
-   "likes": 202763,
-   "comments": 152,
-   "hours": 17.5,
-   "vph": 3252167.8,
-   "themes": []
-  },
-  {
-   "id": "1usdrem35yM",
-   "title": "中线舞蹈 gta gta6 shorts",
-   "views": 18572169,
-   "likes": 61207,
-   "comments": 24,
-   "hours": 23.0,
-   "vph": 806812.8,
+   "views": 59972823,
+   "likes": 214154,
+   "comments": 159,
+   "hours": 19.5,
+   "vph": 3076418.2,
    "themes": []
   },
   {
    "id": "UeYzGeeNz74",
    "title": "123同化游戏 gta gta6 shorts",
-   "views": 15194728,
-   "likes": 169513,
-   "comments": 52,
-   "hours": 21.5,
-   "vph": 706110.7,
+   "views": 16249728,
+   "likes": 191112,
+   "comments": 59,
+   "hours": 23.5,
+   "vph": 691782.6,
    "themes": []
   },
   {
-   "id": "3afgluW9W-c",
-   "title": "Jason & Lucia Love Story GTA 6 Girl Rider shorts gaming youtubeshorts…",
-   "views": 14667793,
-   "likes": 104450,
-   "comments": 65,
-   "hours": 23.5,
-   "vph": 624626.2,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
+   "id": "1nBOI3EqA1A",
+   "title": "gta 6 hulk vs spiderman challenge14😱 hulk spiderman gta",
+   "views": 3894671,
+   "likes": 0,
+   "comments": 4,
+   "hours": 19.2,
+   "vph": 202455.8,
+   "themes": []
   },
   {
-   "id": "T1_kAbzG6FU",
-   "title": "gta gta6 shorts",
-   "views": 1652087,
-   "likes": 7312,
-   "comments": 5,
-   "hours": 12.5,
-   "vph": 131987.9,
+   "id": "b-ymmFQDT14",
+   "title": "gta6",
+   "views": 3483685,
+   "likes": 0,
+   "comments": 37,
+   "hours": 23.9,
+   "vph": 145690.2,
    "themes": []
   },
   {
    "id": "2YY8rasq6UE",
    "title": "一起寻找门 gta gta6 shorts kpop",
-   "views": 1728173,
-   "likes": 9444,
+   "views": 1824793,
+   "likes": 11168,
    "comments": 3,
-   "hours": 13.5,
-   "vph": 127833.8,
-   "themes": []
-  },
-  {
-   "id": "KCXa6yRGPqY",
-   "title": "咚咚咚 gta gta6 shorts kpop",
-   "views": 1705030,
-   "likes": 6358,
-   "comments": 2,
-   "hours": 17.5,
-   "vph": 97351.4,
-   "themes": []
-  },
-  {
-   "id": "Aisw6eSIr3s",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1183949,
-   "likes": 5834,
-   "comments": 4,
-   "hours": 14.5,
-   "vph": 81537.6,
-   "themes": []
-  },
-  {
-   "id": "xpd8uTPi37M",
-   "title": "选择自己最爱的说yes gta gta6 shorts",
-   "views": 1542659,
-   "likes": 10795,
-   "comments": 6,
-   "hours": 20.3,
-   "vph": 76101.3,
+   "hours": 15.5,
+   "vph": 117807.3,
    "themes": []
   },
   {
    "id": "GrF15hMJcv8",
    "title": "Truco Para Jugar GTA 6⚠️🤣 comedia",
-   "views": 393468,
-   "likes": 19927,
-   "comments": 69,
-   "hours": 5.6,
-   "vph": 70556.0,
+   "views": 709053,
+   "likes": 22727,
+   "comments": 77,
+   "hours": 7.5,
+   "vph": 93946.4,
    "themes": [
     "🧑 Jason & Lucia"
    ]
+  },
+  {
+   "id": "KCXa6yRGPqY",
+   "title": "咚咚咚 gta gta6 shorts kpop",
+   "views": 1756323,
+   "likes": 6536,
+   "comments": 2,
+   "hours": 19.5,
+   "vph": 90137.5,
+   "themes": []
+  },
+  {
+   "id": "Aisw6eSIr3s",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 1338700,
+   "likes": 6133,
+   "comments": 4,
+   "hours": 16.5,
+   "vph": 81177.4,
+   "themes": []
+  },
+  {
+   "id": "xpd8uTPi37M",
+   "title": "选择自己最爱的说yes gta gta6 shorts",
+   "views": 1652826,
+   "likes": 11863,
+   "comments": 6,
+   "hours": 22.2,
+   "vph": 74311.5,
+   "themes": []
+  },
+  {
+   "id": "JGOdskzrD9s",
+   "title": "BIKE GLIDING IS BACK IN GTA 6 🔥",
+   "views": 1540490,
+   "likes": 65664,
+   "comments": 1929,
+   "hours": 21.5,
+   "vph": 71807.7,
+   "themes": []
   }
  ],
  "stoerungen": []
