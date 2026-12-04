@@ -1,42 +1,43 @@
-# 🎮 Sidequest-Radar – Stand 04.12.2026, 05:29 Uhr
+# 🎮 Sidequest-Radar – Stand 04.12.2026, 08:40 Uhr
 
-Gesichtet: **153 GTA-6-Shorts** der letzten 24 Std. · Median 8.748 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **151 GTA-6-Shorts** der letzten 24 Std. · Median 8.658 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 11 | 11 | 194.426 | Truco Para Jugar GTA 6⚠️🤣 comedia (93.946) | `GrF15hMJcv8` |
-| 2 | 🚗 Autos & Crashs | 15 | 15 | 128.089 | This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming (30.691) | `DFmBjrNZ6uU` |
-| 3 | 🌴 Vice City & Leonida | 10 | 10 | 124.654 | This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming (30.691) | `DFmBjrNZ6uU` |
-| 4 | 🗺️ Orte & Geheimnisse | 7 | 7 | 65.159 | This Is One of My Favorite Hidden Controls in GTA 6! gta6 gaming (30.691) | `DFmBjrNZ6uU` |
-| 5 | 🧍 NPC-Reaktionen | 5 | 5 | 34.601 | PAKET KIRIMAN STICK GAME CONSOLE GTA VI TERNYATA PERMEN😱😲 shorts reac… (11.858) | `QV6PJD4nOfY` |
+| 1 | 🧑 Jason & Lucia | 13 | 13 | 288.199 | Truco Para Jugar GTA 6⚠️🤣 comedia (108.486) | `GrF15hMJcv8` |
+| 2 | 🚗 Autos & Crashs | 24 | 24 | 177.193 | Find This Hidden American Flag Easter Egg in GTA 6! (50.328) | `18VDYDj-mho` |
+| 3 | 🌴 Vice City & Leonida | 10 | 10 | 155.002 | Find This Hidden American Flag Easter Egg in GTA 6! (50.328) | `18VDYDj-mho` |
+| 4 | 🧍 NPC-Reaktionen | 7 | 7 | 80.991 | Find This Hidden American Flag Easter Egg in GTA 6! (50.328) | `18VDYDj-mho` |
+| 5 | 🗺️ Orte & Geheimnisse | 5 | 5 | 72.971 | Find This Hidden American Flag Easter Egg in GTA 6! (50.328) | `18VDYDj-mho` |
+| 6 | 📱 Handy & Social Media | 5 | 5 | 37.289 | khatarnak tution ma'am part-5 khatarnaktutionmam shortsfeed funnyshor… (14.178) | `_QBNS3UMjWQ` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 中线舞蹈 gta gta6 shorts | 3.076.418 | 19.5 | `dFDvHxmlGfY` |
-| 123同化游戏 gta gta6 shorts | 691.783 | 23.5 | `UeYzGeeNz74` |
-| gta 6 hulk vs spiderman challenge14😱 hulk spiderman gta | 202.456 | 19.2 | `1nBOI3EqA1A` |
-| gta6 | 145.690 | 23.9 | `b-ymmFQDT14` |
-| 一起寻找门 gta gta6 shorts kpop | 117.807 | 15.5 | `2YY8rasq6UE` |
+| 中线舞蹈 gta gta6 shorts | 2.924.695 | 22.7 | `dFDvHxmlGfY` |
+| gta 6 hulk vs spiderman challenge14😱 hulk spiderman gta | 187.696 | 22.4 | `1nBOI3EqA1A` |
+| 一起寻找门 gta gta6 shorts kpop | 115.566 | 18.7 | `2YY8rasq6UE` |
+| gta gta6 shorts | 110.385 | 17.7 | `T1_kAbzG6FU` |
+| 咚咚咚 gta gta6 shorts kpop | 81.119 | 22.7 | `KCXa6yRGPqY` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-comedy (11) · gaming (7) · spiderman (6) · bhai (5) · challenge (3) · hulk (3) · papa (3) · which (3) · viral (3) · trend (3)
+comedy (10) · viral (8) · vice (6) · city (5) · gangnam (5) · trend (5) · gaming (5) · gtavi (5) · challenge (4) · hulk (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 中线舞蹈 gta gta6 shorts | 59.972.823 | 19.5 | 3.076.418 | `dFDvHxmlGfY` |
-| 2 | 123同化游戏 gta gta6 shorts | 16.249.728 | 23.5 | 691.783 | `UeYzGeeNz74` |
-| 3 | gta 6 hulk vs spiderman challenge14😱 hulk spiderman gta | 3.894.671 | 19.2 | 202.456 | `1nBOI3EqA1A` |
-| 4 | gta6 | 3.483.685 | 23.9 | 145.690 | `b-ymmFQDT14` |
-| 5 | 一起寻找门 gta gta6 shorts kpop | 1.824.793 | 15.5 | 117.807 | `2YY8rasq6UE` |
-| 6 | Truco Para Jugar GTA 6⚠️🤣 comedia | 709.053 | 7.5 | 93.946 | `GrF15hMJcv8` |
-| 7 | 咚咚咚 gta gta6 shorts kpop | 1.756.323 | 19.5 | 90.138 | `KCXa6yRGPqY` |
-| 8 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.338.700 | 16.5 | 81.177 | `Aisw6eSIr3s` |
-| 9 | 选择自己最爱的说yes gta gta6 shorts | 1.652.826 | 22.2 | 74.312 | `xpd8uTPi37M` |
-| 10 | BIKE GLIDING IS BACK IN GTA 6 🔥 | 1.540.490 | 21.5 | 71.808 | `JGOdskzrD9s` |
+| 1 | 中线舞蹈 gta gta6 shorts | 66.298.810 | 22.7 | 2.924.695 | `dFDvHxmlGfY` |
+| 2 | gta 6 hulk vs spiderman challenge14😱 hulk spiderman gta | 4.206.535 | 22.4 | 187.696 | `1nBOI3EqA1A` |
+| 3 | 一起寻找门 gta gta6 shorts kpop | 2.156.906 | 18.7 | 115.566 | `2YY8rasq6UE` |
+| 4 | gta gta6 shorts | 1.949.623 | 17.7 | 110.385 | `T1_kAbzG6FU` |
+| 5 | Truco Para Jugar GTA 6⚠️🤣 comedia | 1.163.154 | 10.7 | 108.486 | `GrF15hMJcv8` |
+| 6 | 咚咚咚 gta gta6 shorts kpop | 1.838.085 | 22.7 | 81.119 | `KCXa6yRGPqY` |
+| 7 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.430.802 | 19.7 | 72.758 | `Aisw6eSIr3s` |
+| 8 | gta gta6 shorts | 835.279 | 12.7 | 65.928 | `x8dmb4oiGNk` |
+| 9 | Anyone else excited for Christmas?!🎄🥰 gta6 funny dance christmas | 1.210.289 | 20.9 | 57.889 | `LtkkPM3VzV4` |
+| 10 | Find This Hidden American Flag Easter Egg in GTA 6! | 793.122 | 15.8 | 50.328 | `18VDYDj-mho` |
