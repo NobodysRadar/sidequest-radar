@@ -1,46 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 04.12.2026, 17:15 Uhr
+# 🎮 Sidequest-Radar – Stand 04.12.2026, 20:20 Uhr
 
-Gesichtet: **153 GTA-6-Shorts** der letzten 24 Std. · Median 4.977 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **159 GTA-6-Shorts** der letzten 24 Std. · Median 7.351 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🚗 Autos & Crashs | 27 | 27 | 214.075 | Spiderman Funny Moments 48 (41.073) | `C7IACMcpwJI` |
-| 2 | 🧑 Jason & Lucia | 21 | 21 | 184.020 | Truco Para Jugar GTA 6⚠️🤣 comedia (71.878) | `GrF15hMJcv8` |
-| 3 | 🌴 Vice City & Leonida | 11 | 11 | 122.466 | Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral fyp (51.048) | `TTv6abh8Ia4` |
-| 4 | 🗺️ Orte & Geheimnisse | 12 | 12 | 110.958 | Spiderman Funny Moments 48 (41.073) | `C7IACMcpwJI` |
-| 5 | 💥 Physik & Glitches | 8 | 8 | 78.262 | Spiderman Funny Moments 48 (41.073) | `C7IACMcpwJI` |
-| 6 | 🧍 NPC-Reaktionen | 10 | 10 | 48.912 | GTA 6 JASON BIGGEST ROBBERY! SHOCKING CAR CRASH! 💀🚗 (8.431) | `pVetMGtqkvc` |
-| 7 | 🔫 Waffen & Überfälle | 3 | 3 | 32.794 | Time for the Biggest Mafia Heist in GTA 6 🛑 (18.042) | `YGnzZraR-Ok` |
-| 8 | 🏗️ Baumaschinen & Jobs | 3 | 3 | 29.475 | Could we wash a vehicle in GTA 6 with a fire truck (18.945) | `miTHphA-9Fw` |
-| 9 | 📱 Handy & Social Media | 3 | 3 | 15.669 | Jason's Personality (GTA VI) (7.663) | `7OkyunxnTuQ` |
+| 1 | 🌴 Vice City & Leonida | 14 | 14 | 346.935 | Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral (146.886) | `KEe7IVpu1Mk` |
+| 2 | 🚗 Autos & Crashs | 23 | 20 | 159.357 | 🔥como dirigir melhor no GTA 6? 😱 (23.206) | `0zHI1IdhDtU` |
+| 3 | 🎱 Aktivitäten & Alltag | 4 | 3 | 137.377 | The Behind The Scenes made me laughing so hard🤣 gta6 behindthescenes … (129.295) | `obb5dHDlR5Y` |
+| 4 | 🧑 Jason & Lucia | 20 | 19 | 124.740 | Truco Para Jugar GTA 6⚠️🤣 comedia (67.248) | `GrF15hMJcv8` |
+| 5 | 🗺️ Orte & Geheimnisse | 13 | 12 | 100.260 | 🔥como dirigir melhor no GTA 6? 😱 (23.206) | `0zHI1IdhDtU` |
+| 6 | 🧍 NPC-Reaktionen | 9 | 7 | 61.027 | UDAH ADA AJA GTA 7😹 gta6 grandtheftauto ps5 games streamer gta gtavi … (22.873) | `YXxvJBRYIQA` |
+| 7 | 💥 Physik & Glitches | 7 | 6 | 47.645 | UDAH ADA AJA GTA 7😹 gta6 grandtheftauto ps5 games streamer gta gtavi … (22.873) | `YXxvJBRYIQA` |
+| 8 | 📱 Handy & Social Media | 7 | 5 | 45.751 | UDAH ADA AJA GTA 7😹 gta6 grandtheftauto ps5 games streamer gta gtavi … (22.873) | `YXxvJBRYIQA` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| gta gta6 shorts | 174.860 | 21.3 | `x8dmb4oiGNk` |
-| Es difícil de creer como rdr2 pueda ser más realista qué gta6 | 172.209 | 18.6 | `KEhkbQ8-OuU` |
-| 这是什么游戏？ gta gta6 shorts | 161.575 | 21.8 | `xVnGcOaWkeg` |
-| The Behind The Scenes made me laughing so hard🤣 gta6 behindthescenes … | 119.340 | 16.6 | `obb5dHDlR5Y` |
-| Can I Find Aliens in GTA 6 and Travel to Space 😱 | 111.244 | 9.7 | `JO6mtr9qNww` |
+| 中线舞 gta gta6 shorts | 535.065 | 8.3 | `bHOnfExtu08` |
+| Es difícil de creer como rdr2 pueda ser más realista qué gta6 | 195.726 | 21.7 | `KEhkbQ8-OuU` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 157.981 | 17.8 | `S3WcY4rrJco` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 126.800 | 18.8 | `X6mW9Q1tvZQ` |
+| Can I Find Aliens in GTA 6 and Travel to Space 😱 | 122.939 | 12.8 | `JO6mtr9qNww` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gaming (11) · viral (7) · gtavi (7) · vice (5) · city (5) · memes (5) · gangnam (4) · play (4) · ytshorts (4) · como (3)
+viral (12) · gaming (12) · gangnam (9) · vice (9) · city (9) · gtavi (9) · style (7) · trend (7) · comedy (5) · styletrend (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | gta gta6 shorts | 3.715.925 | 21.3 | 174.860 | `x8dmb4oiGNk` |
-| 2 | Es difícil de creer como rdr2 pueda ser más realista qué gta6 | 3.195.291 | 18.6 | 172.209 | `KEhkbQ8-OuU` |
-| 3 | 这是什么游戏？ gta gta6 shorts | 3.527.375 | 21.8 | 161.575 | `xVnGcOaWkeg` |
-| 4 | The Behind The Scenes made me laughing so hard🤣 gta6 behindthescenes … | 1.982.704 | 16.6 | 119.340 | `obb5dHDlR5Y` |
-| 5 | Can I Find Aliens in GTA 6 and Travel to Space 😱 | 1.084.537 | 9.7 | 111.244 | `JO6mtr9qNww` |
-| 6 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.415.538 | 14.7 | 96.014 | `S3WcY4rrJco` |
-| 7 | Truco Para Jugar GTA 6⚠️🤣 comedia | 1.387.458 | 19.3 | 71.878 | `GrF15hMJcv8` |
-| 8 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 853.718 | 15.8 | 54.203 | `X6mW9Q1tvZQ` |
-| 9 | Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral fyp | 1.215.503 | 23.8 | 51.048 | `TTv6abh8Ia4` |
-| 10 | 咚咚 gta gta6 shorts | 453.501 | 9.2 | 49.064 | `Of0TE5fxc2Q` |
+| 1 | 中线舞 gta gta6 shorts | 4.465.432 | 8.3 | 535.065 | `bHOnfExtu08` |
+| 2 | Es difícil de creer como rdr2 pueda ser más realista qué gta6 | 4.237.809 | 21.7 | 195.726 | `KEhkbQ8-OuU` |
+| 3 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.818.384 | 17.8 | 157.981 | `S3WcY4rrJco` |
+| 4 | Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral | 2.303.827 | 15.7 | 146.886 | `KEe7IVpu1Mk` |
+| 5 | The Behind The Scenes made me laughing so hard🤣 gta6 behindthescenes … | 2.548.515 | 19.7 | 129.295 | `obb5dHDlR5Y` |
+| 6 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.389.823 | 18.8 | 126.800 | `X6mW9Q1tvZQ` |
+| 7 | Can I Find Aliens in GTA 6 and Travel to Space 😱 | 1.579.287 | 12.8 | 122.939 | `JO6mtr9qNww` |
+| 8 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.643.080 | 18.8 | 87.217 | `dBp673pikO4` |
+| 9 | 好多的水晶球 gta gta6 shorts | 622.917 | 7.3 | 84.840 | `xISQMV8i7F0` |
+| 10 | GTA VI New Character Style 🔥 gta gta6 grandtheftauto6 shorts | 1.314.202 | 17.1 | 76.825 | `UvHsLVDv5JU` |
