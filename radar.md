@@ -1,45 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 05.12.2026, 20:07 Uhr
+# 🎮 Sidequest-Radar – Stand 05.12.2026, 22:57 Uhr
 
-Gesichtet: **141 GTA-6-Shorts** der letzten 24 Std. · Median 13.821 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **135 GTA-6-Shorts** der letzten 24 Std. · Median 18.144 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 12 | 12 | 292.967 | Gangnam style Trend/ Vice City/ Gta 6 Gameplay shorts viral (101.834) | `W9y1rShANPg` |
-| 2 | 🧑 Jason & Lucia | 19 | 19 | 241.276 | Beide einfach Lucia😭🙏 viral funny fy geschwister spiel challenge gta6… (50.572) | `8IxX8Y7DMKU` |
-| 3 | 🗺️ Orte & Geheimnisse | 6 | 6 | 159.395 | Never Take What This GTA 6 Woman Offers You (55.471) | `isaGU8qb62A` |
-| 4 | 🚗 Autos & Crashs | 14 | 14 | 97.805 | Hulk Vs Green Goblin 🔥 Epic Challenge gta gta6 gtav shorts (29.565) | `1h3v7MCs7Ww` |
-| 5 | 💥 Physik & Glitches | 6 | 6 | 86.893 | GTA 6 Launch Flying across the Map glitch 💀 gta gta6 relishh (52.134) | `gDX9FcLVG-Q` |
-| 6 | 🧍 NPC-Reaktionen | 5 | 5 | 30.050 | Golu Got GTA 5 😂 But GTA 6 Price Shocked shorts funny comedy (8.469) | `qokhzAeSEKo` |
-| 7 | 🎱 Aktivitäten & Alltag | 3 | 3 | 22.268 | BTS & RESULT HERE!🤣 gta6 funny dance behindthescenes (12.756) | `L9qoPdq_bBA` |
-| 8 | 📱 Handy & Social Media | 5 | 5 | 21.595 | A streamer reportedly refunded GTA 6 after struggling with a seaplane… (9.898) | `Tchjkvbvdz4` |
+| 1 | 💥 Physik & Glitches | 6 | 6 | 500.126 | Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 shorts viral trending (396.180) | `HjasMXU62jk` |
+| 2 | 🧍 NPC-Reaktionen | 6 | 6 | 422.872 | Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 shorts viral trending (396.180) | `HjasMXU62jk` |
+| 3 | 🌴 Vice City & Leonida | 13 | 13 | 403.844 | Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral fyp (178.945) | `W4NynKHd4RA` |
+| 4 | 🗺️ Orte & Geheimnisse | 6 | 6 | 216.160 | GTA 6 Launch Flying across the Map glitch 💀 gta gta6 relishh (95.895) | `gDX9FcLVG-Q` |
+| 5 | 🧑 Jason & Lucia | 17 | 17 | 193.727 | JASON LE DA ASCO EN GTA 6! (43.307) | `wriZRettI9A` |
+| 6 | 🚗 Autos & Crashs | 14 | 14 | 87.085 | Hulk Vs Green Goblin 🔥 Epic Challenge gta gta6 gtav shorts (26.084) | `1h3v7MCs7Ww` |
+| 7 | 📱 Handy & Social Media | 5 | 5 | 24.002 | A streamer reportedly refunded GTA 6 after struggling with a seaplane… (9.140) | `Tchjkvbvdz4` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts | 757.281 | 9.6 | `xPZjk2mJmK0` |
-| Everything was fine until this happened gta gta6 shorts kpop | 253.588 | 7.1 | `fNRt8pLOhAk` |
-| gta gta6 shorts | 253.228 | 5.1 | `nKYRdzRWpD8` |
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 244.054 | 13.6 | `LqGt1OXvh_o` |
-| It was boring until this shot gta gta6 shorts | 242.948 | 7.1 | `bV_vBxN8OHg` |
+| 吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts | 1.826.067 | 15.0 | `wWSiMPv7W3g` |
+| 吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts | 648.208 | 12.5 | `xPZjk2mJmK0` |
+| gta gta6 shorts | 254.787 | 8.0 | `nKYRdzRWpD8` |
+| It was boring until this shot gta gta6 shorts | 243.241 | 10.0 | `bV_vBxN8OHg` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 212.112 | 16.5 | `LqGt1OXvh_o` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (14) · city (9) · vice (9) · style (8) · gangnam (8) · gaming (7) · trend (6) · comedy (6) · moments (6) · gtav (5)
+viral (13) · city (9) · vice (9) · gangnam (8) · style (7) · gaming (6) · trend (6) · gtav (5) · gtavi (5) · moments (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts | 7.284.060 | 9.6 | 757.281 | `xPZjk2mJmK0` |
-| 2 | Everything was fine until this happened gta gta6 shorts kpop | 1.804.939 | 7.1 | 253.588 | `fNRt8pLOhAk` |
-| 3 | gta gta6 shorts | 1.294.091 | 5.1 | 253.228 | `nKYRdzRWpD8` |
-| 4 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 3.323.494 | 13.6 | 244.054 | `LqGt1OXvh_o` |
-| 5 | It was boring until this shot gta gta6 shorts | 1.728.869 | 7.1 | 242.948 | `bV_vBxN8OHg` |
-| 6 | My Brother Has to Steal a Fighter Jet in GTA 6 to Win a Real RC Fight… | 2.435.532 | 12.6 | 193.163 | `87AO0HUiBtY` |
-| 7 | gta gta6 shorts | 3.531.440 | 23.1 | 152.800 | `8FGPcriRpFg` |
-| 8 | GTA 6 Lipstick?! shorts usa | 2.034.515 | 13.4 | 151.693 | `PFN3C26ey_A` |
-| 9 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.229.052 | 15.6 | 142.752 | `6yly-WN0NFE` |
-| 10 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 928.095 | 7.1 | 130.374 | `HBWJdiF5Wko` |
+| 1 | 吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts | 27.312.195 | 15.0 | 1.826.067 | `wWSiMPv7W3g` |
+| 2 | 吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts | 8.077.871 | 12.5 | 648.208 | `xPZjk2mJmK0` |
+| 3 | Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 shorts viral trending | 8.004.346 | 20.2 | 396.180 | `HjasMXU62jk` |
+| 4 | gta gta6 shorts | 2.026.450 | 8.0 | 254.787 | `nKYRdzRWpD8` |
+| 5 | It was boring until this shot gta gta6 shorts | 2.422.516 | 10.0 | 243.241 | `bV_vBxN8OHg` |
+| 6 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 3.491.573 | 16.5 | 212.112 | `LqGt1OXvh_o` |
+| 7 | Everything was fine until this happened gta gta6 shorts kpop | 2.039.437 | 10.0 | 204.748 | `fNRt8pLOhAk` |
+| 8 | Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral fyp | 3.435.132 | 19.2 | 178.945 | `W4NynKHd4RA` |
+| 9 | My Brother Has to Steal a Fighter Jet in GTA 6 to Win a Real RC Fight… | 2.519.542 | 15.5 | 163.058 | `87AO0HUiBtY` |
+| 10 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.522.464 | 18.5 | 136.660 | `6yly-WN0NFE` |
