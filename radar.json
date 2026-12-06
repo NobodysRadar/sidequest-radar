@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-05T21:57:42Z",
- "gesichtet": 135,
- "median_vph": 18144.4,
+ "stand_utc": "2026-12-06T01:26:31Z",
+ "gesichtet": 143,
+ "median_vph": 14740.9,
  "trends": [
   {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 17,
+   "channels": 17,
+   "vph_sum": 576452,
+   "top": {
+    "id": "W4NynKHd4RA",
+    "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral fyp",
+    "vph": 172012.9
+   }
+  },
+  {
    "theme": "💥 Physik & Glitches",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 500126,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 539995,
    "top": {
     "id": "HjasMXU62jk",
     "title": "Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 shorts viral trending",
-    "vph": 396180.5
+    "vph": 417931.1
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
    "videos": 6,
    "channels": 6,
-   "vph_sum": 422872,
+   "vph_sum": 450392,
    "top": {
     "id": "HjasMXU62jk",
     "title": "Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 shorts viral trending",
-    "vph": 396180.5
+    "vph": 417931.1
    }
   },
   {
-   "theme": "🌴 Vice City & Leonida",
+   "theme": "🧑 Jason & Lucia",
    "videos": 13,
    "channels": 13,
-   "vph_sum": 403844,
+   "vph_sum": 220515,
    "top": {
-    "id": "W4NynKHd4RA",
-    "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral fyp",
-    "vph": 178945.2
+    "id": "wriZRettI9A",
+    "title": "JASON LE DA ASCO EN GTA 6!",
+    "vph": 42226.6
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
    "videos": 6,
    "channels": 6,
-   "vph_sum": 216160,
+   "vph_sum": 212835,
    "top": {
     "id": "gDX9FcLVG-Q",
     "title": "GTA 6 Launch Flying across the Map glitch 💀 gta gta6 relishh",
-    "vph": 95894.6
-   }
-  },
-  {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 17,
-   "channels": 17,
-   "vph_sum": 193727,
-   "top": {
-    "id": "wriZRettI9A",
-    "title": "JASON LE DA ASCO EN GTA 6!",
-    "vph": 43306.9
+    "vph": 110726.0
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 87085,
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 73846,
    "top": {
-    "id": "1h3v7MCs7Ww",
-    "title": "Hulk Vs Green Goblin 🔥 Epic Challenge gta gta6 gtav shorts",
-    "vph": 26083.8
+    "id": "QZtX9bT-rII",
+    "title": "10 outta 10? GTA6",
+    "vph": 20869.9
+   }
+  },
+  {
+   "theme": "🐊 Tiere & Natur",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 41507,
+   "top": {
+    "id": "QZtX9bT-rII",
+    "title": "10 outta 10? GTA6",
+    "vph": 20869.9
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 24002,
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 24834,
    "top": {
-    "id": "Tchjkvbvdz4",
-    "title": "A streamer reportedly refunded GTA 6 after struggling with a seaplane…",
-    "vph": 9140.3
+    "id": "1-8799OvLQ8",
+    "title": "IT'S GETTING REAL OUT HERE WE MUST BE NEAR THE END!! GTA 6 09 LIVE",
+    "vph": 14740.9
    }
   }
  ],
@@ -85,81 +96,81 @@
   {
    "id": "wWSiMPv7W3g",
    "title": "吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts",
-   "views": 27312195,
-   "likes": 91736,
-   "comments": 27,
-   "hours": 15.0,
-   "vph": 1826067.1,
+   "views": 28371115,
+   "likes": 94950,
+   "comments": 28,
+   "hours": 18.4,
+   "vph": 1538809.0,
    "themes": []
   },
   {
    "id": "xPZjk2mJmK0",
    "title": "吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts",
-   "views": 8077871,
-   "likes": 29402,
-   "comments": 9,
-   "hours": 12.5,
-   "vph": 648208.5,
+   "views": 8838119,
+   "likes": 32228,
+   "comments": 11,
+   "hours": 15.9,
+   "vph": 554390.0,
    "themes": []
   },
   {
    "id": "nKYRdzRWpD8",
    "title": "gta gta6 shorts",
-   "views": 2026450,
-   "likes": 8430,
+   "views": 2299329,
+   "likes": 8903,
    "comments": 2,
-   "hours": 8.0,
-   "vph": 254787.0,
+   "hours": 11.4,
+   "vph": 201100.6,
    "themes": []
   },
   {
    "id": "bV_vBxN8OHg",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2422516,
-   "likes": 8475,
+   "views": 2473038,
+   "likes": 8559,
    "comments": 1,
-   "hours": 10.0,
-   "vph": 243240.6,
+   "hours": 13.4,
+   "vph": 184011.8,
    "themes": []
   },
   {
    "id": "LqGt1OXvh_o",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 3491573,
-   "likes": 11937,
+   "views": 3641803,
+   "likes": 12451,
    "comments": 2,
-   "hours": 16.5,
-   "vph": 212111.7,
+   "hours": 19.9,
+   "vph": 182626.8,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
+   16
+  ],
+  [
+   "vice",
    13
   ],
   [
    "city",
-   9
-  ],
-  [
-   "vice",
-   9
+   13
   ],
   [
    "gangnam",
-   8
-  ],
-  [
-   "style",
-   7
-  ],
-  [
-   "gaming",
-   6
+   12
   ],
   [
    "trend",
+   11
+  ],
+  [
+   "style",
+   11
+  ],
+  [
+   "gaming",
    6
   ],
   [
@@ -167,43 +178,43 @@
    5
   ],
   [
-   "gtavi",
-   5
+   "trending",
+   4
   ],
   [
-   "moments",
-   5
+   "gtavi",
+   4
   ]
  ],
  "top10": [
   {
    "id": "wWSiMPv7W3g",
    "title": "吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts",
-   "views": 27312195,
-   "likes": 91736,
-   "comments": 27,
-   "hours": 15.0,
-   "vph": 1826067.1,
+   "views": 28371115,
+   "likes": 94950,
+   "comments": 28,
+   "hours": 18.4,
+   "vph": 1538809.0,
    "themes": []
   },
   {
    "id": "xPZjk2mJmK0",
    "title": "吵吵闹闹，也是最珍贵的陪伴 gta gta6 shorts",
-   "views": 8077871,
-   "likes": 29402,
-   "comments": 9,
-   "hours": 12.5,
-   "vph": 648208.5,
+   "views": 8838119,
+   "likes": 32228,
+   "comments": 11,
+   "hours": 15.9,
+   "vph": 554390.0,
    "themes": []
   },
   {
    "id": "HjasMXU62jk",
    "title": "Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 shorts viral trending",
-   "views": 8004346,
-   "likes": 69058,
-   "comments": 1096,
-   "hours": 20.2,
-   "vph": 396180.5,
+   "views": 9898282,
+   "likes": 85078,
+   "comments": 1436,
+   "hours": 23.7,
+   "vph": 417931.1,
    "themes": [
     "🧍 NPC-Reaktionen",
     "💥 Physik & Glitches"
@@ -212,63 +223,63 @@
   {
    "id": "nKYRdzRWpD8",
    "title": "gta gta6 shorts",
-   "views": 2026450,
-   "likes": 8430,
+   "views": 2299329,
+   "likes": 8903,
    "comments": 2,
-   "hours": 8.0,
-   "vph": 254787.0,
+   "hours": 11.4,
+   "vph": 201100.6,
    "themes": []
   },
   {
    "id": "bV_vBxN8OHg",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2422516,
-   "likes": 8475,
+   "views": 2473038,
+   "likes": 8559,
    "comments": 1,
-   "hours": 10.0,
-   "vph": 243240.6,
+   "hours": 13.4,
+   "vph": 184011.8,
    "themes": []
   },
   {
    "id": "LqGt1OXvh_o",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 3491573,
-   "likes": 11937,
+   "views": 3641803,
+   "likes": 12451,
    "comments": 2,
-   "hours": 16.5,
-   "vph": 212111.7,
-   "themes": []
-  },
-  {
-   "id": "fNRt8pLOhAk",
-   "title": "Everything was fine until this happened gta gta6 shorts kpop",
-   "views": 2039437,
-   "likes": 12407,
-   "comments": 2,
-   "hours": 10.0,
-   "vph": 204747.7,
+   "hours": 19.9,
+   "vph": 182626.8,
    "themes": []
   },
   {
    "id": "W4NynKHd4RA",
    "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral fyp",
-   "views": 3435132,
+   "views": 3900700,
    "likes": 0,
-   "comments": 45,
-   "hours": 19.2,
-   "vph": 178945.2,
+   "comments": 51,
+   "hours": 22.7,
+   "vph": 172012.9,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
+   "id": "fNRt8pLOhAk",
+   "title": "Everything was fine until this happened gta gta6 shorts kpop",
+   "views": 2243898,
+   "likes": 13978,
+   "comments": 2,
+   "hours": 13.4,
+   "vph": 166944.9,
+   "themes": []
+  },
+  {
    "id": "87AO0HUiBtY",
    "title": "My Brother Has to Steal a Fighter Jet in GTA 6 to Win a Real RC Fight…",
-   "views": 2519542,
-   "likes": 88066,
-   "comments": 23945,
-   "hours": 15.5,
-   "vph": 163057.7,
+   "views": 2538521,
+   "likes": 91550,
+   "comments": 24928,
+   "hours": 18.9,
+   "vph": 134085.8,
    "themes": [
     "✈️ Kampfjets & Militär"
    ]
@@ -276,11 +287,11 @@
   {
    "id": "6yly-WN0NFE",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 2522464,
-   "likes": 13968,
+   "views": 2819694,
+   "likes": 15390,
    "comments": 4,
-   "hours": 18.5,
-   "vph": 136660.0,
+   "hours": 21.9,
+   "vph": 128529.1,
    "themes": []
   }
  ],
