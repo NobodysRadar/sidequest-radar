@@ -1,116 +1,94 @@
 {
- "stand_utc": "2026-12-07T16:21:30Z",
- "gesichtet": 147,
- "median_vph": 9991.1,
+ "stand_utc": "2026-12-07T19:38:30Z",
+ "gesichtet": 155,
+ "median_vph": 11328.9,
  "trends": [
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 30,
-   "channels": 29,
-   "vph_sum": 864684,
+   "videos": 20,
+   "channels": 20,
+   "vph_sum": 371395,
    "top": {
     "id": "a88vO5LOGX4",
     "title": "Every Time My Brother Crashes in GTA 6, He Pays Me ₹500 😱",
-    "vph": 226426.9
+    "vph": 216114.7
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 17,
-   "channels": 17,
-   "vph_sum": 245551,
+   "videos": 14,
+   "channels": 14,
+   "vph_sum": 263139,
    "top": {
-    "id": "PhkuRId9600",
-    "title": "Gangnam style Trend VICE CITY X GTA 6 GAMEPLAY shorts viral",
-    "vph": 45198.1
-   }
-  },
-  {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 18,
-   "channels": 18,
-   "vph_sum": 244442,
-   "top": {
-    "id": "pExkZGI-pQA",
-    "title": "GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 45 NO COMMENTRY PS5 LIVE G…",
-    "vph": 72776.1
+    "id": "jvLylBIn6Fw",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 53854.0
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 12,
-   "channels": 12,
-   "vph_sum": 189343,
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 202815,
    "top": {
     "id": "54Okc0CU7TM",
     "title": "Hidden Secrets Found On GTA 6 Part 8",
-    "vph": 67352.3
+    "vph": 101600.6
    }
   },
   {
-   "theme": "📱 Handy & Social Media",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 85890,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 17,
+   "channels": 17,
+   "vph_sum": 128277,
    "top": {
-    "id": "3mLUYJa7mHg",
-    "title": "Go To The Gym As A Couple In GTA 6",
-    "vph": 37123.5
-   }
-  },
-  {
-   "theme": "🎱 Aktivitäten & Alltag",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 59383,
-   "top": {
-    "id": "3mLUYJa7mHg",
-    "title": "Go To The Gym As A Couple In GTA 6",
-    "vph": 37123.5
+    "id": "USffaqDmggI",
+    "title": "Jason Found Mini Braithwaite Manor 😳🔥 The House gta6 shorts",
+    "vph": 30228.4
    }
   },
   {
    "theme": "🚓 Polizei & Verfolgung",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 57208,
+   "vph_sum": 65608,
    "top": {
     "id": "IbV-jSqAIc8",
     "title": "How to BLOCK COPS From Your Robberies in GTA 6 🚔",
-    "vph": 34212.6
+    "vph": 37619.6
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 25310,
+   "top": {
+    "id": "fZluKZ2fVMc",
+    "title": "POV: I Spotted Palm Beach Pete (GTA 6) 🤩",
+    "vph": 11328.9
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 5,
    "channels": 5,
-   "vph_sum": 36043,
+   "vph_sum": 12414,
    "top": {
-    "id": "spA69RIgqiI",
-    "title": "13 Years of Physics Evolution in Rockstar Games - GTA 6 vs RDR 2 vs G…",
-    "vph": 13991.6
+    "id": "cDckIB2aY20",
+    "title": "Top 5 GTA VI Best Moments shorts gta6",
+    "vph": 4443.4
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 26559,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 10637,
    "top": {
-    "id": "rVwy550aiZw",
-    "title": "What Happens If You Don’t Save Lucia’s Mom in GTA 6?",
-    "vph": 9991.1
-   }
-  },
-  {
-   "theme": "🚤 Boote & Wasser",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 17332,
-   "top": {
-    "id": "fZluKZ2fVMc",
-    "title": "POV: I Spotted Palm Beach Pete (GTA 6) 🤩",
-    "vph": 10477.0
+    "id": "ghSGMtbtCn8",
+    "title": "Michael Reacts to His Son Jimmy Being in GTA 6 😂 gta6 nedluke",
+    "vph": 3626.2
    }
   }
  ],
@@ -118,61 +96,65 @@
   {
    "id": "WvJj6iKvZ3Q",
    "title": "跳出强大，跳出未来 gta gta6 shorts",
-   "views": 26486945,
-   "likes": 104964,
-   "comments": 44,
-   "hours": 7.4,
-   "vph": 3601233.4,
+   "views": 32906789,
+   "likes": 113227,
+   "comments": 47,
+   "hours": 10.6,
+   "vph": 3093260.0,
    "themes": []
   },
   {
-   "id": "2eu8mImKmgY",
-   "title": "一起跳舞 gta gta6 shorts",
-   "views": 6773063,
-   "likes": 22582,
-   "comments": 6,
-   "hours": 12.4,
-   "vph": 548218.1,
+   "id": "ADhaQiGn22Y",
+   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
+   "views": 19357572,
+   "likes": 82689,
+   "comments": 14,
+   "hours": 9.1,
+   "vph": 2122178.7,
    "themes": []
   },
   {
    "id": "JK8mLgO_Xb8",
    "title": "gta gta6 shorts",
-   "views": 9858850,
-   "likes": 40208,
-   "comments": 8,
-   "hours": 20.4,
-   "vph": 484352.8,
-   "themes": []
-  },
-  {
-   "id": "I9Puc7VzSEg",
-   "title": "一起跳舞 gta gta6 shorts",
-   "views": 2541933,
-   "likes": 10448,
+   "views": 11755225,
+   "likes": 44329,
    "comments": 9,
-   "hours": 9.4,
-   "vph": 271736.3,
+   "hours": 23.6,
+   "vph": 497303.2,
    "themes": []
   },
   {
-   "id": "LpGy7UNGlt8",
-   "title": "GTA 6-Hulk Vs Spiderman Challenge😱 25 hulk spiderman gta",
-   "views": 1311151,
-   "likes": 4184,
-   "comments": 2,
-   "hours": 6.0,
-   "vph": 217659.8,
+   "id": "5LgOV5kyw_8",
+   "title": "这后面的怪物接踵而至 gta gta6 shorts",
+   "views": 3952080,
+   "likes": 21403,
+   "comments": 5,
+   "hours": 8.6,
+   "vph": 457613.8,
+   "themes": []
+  },
+  {
+   "id": "2eu8mImKmgY",
+   "title": "一起跳舞 gta gta6 shorts",
+   "views": 6926925,
+   "likes": 22820,
+   "comments": 6,
+   "hours": 15.6,
+   "vph": 442956.2,
    "themes": []
   }
  ],
  "woerter": [
   [
+   "viral",
+   10
+  ],
+  [
    "city",
    8
   ],
   [
-   "viral",
+   "gangnam",
    8
   ],
   [
@@ -184,101 +166,95 @@
    8
   ],
   [
-   "gaming",
+   "trend",
    7
   ],
   [
-   "gangnam",
-   6
-  ],
-  [
-   "moments",
-   6
-  ],
-  [
-   "rockstar",
-   5
-  ],
-  [
-   "comedy",
-   5
-  ],
-  [
    "style",
-   5
+   7
+  ],
+  [
+   "gaming",
+   6
+  ],
+  [
+   "live",
+   4
+  ],
+  [
+   "finally",
+   4
   ]
  ],
  "top10": [
   {
    "id": "WvJj6iKvZ3Q",
    "title": "跳出强大，跳出未来 gta gta6 shorts",
-   "views": 26486945,
-   "likes": 104964,
-   "comments": 44,
-   "hours": 7.4,
-   "vph": 3601233.4,
+   "views": 32906789,
+   "likes": 113227,
+   "comments": 47,
+   "hours": 10.6,
+   "vph": 3093260.0,
    "themes": []
   },
   {
-   "id": "2eu8mImKmgY",
-   "title": "一起跳舞 gta gta6 shorts",
-   "views": 6773063,
-   "likes": 22582,
-   "comments": 6,
-   "hours": 12.4,
-   "vph": 548218.1,
+   "id": "ADhaQiGn22Y",
+   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
+   "views": 19357572,
+   "likes": 82689,
+   "comments": 14,
+   "hours": 9.1,
+   "vph": 2122178.7,
    "themes": []
   },
   {
    "id": "JK8mLgO_Xb8",
    "title": "gta gta6 shorts",
-   "views": 9858850,
-   "likes": 40208,
-   "comments": 8,
-   "hours": 20.4,
-   "vph": 484352.8,
+   "views": 11755225,
+   "likes": 44329,
+   "comments": 9,
+   "hours": 23.6,
+   "vph": 497303.2,
+   "themes": []
+  },
+  {
+   "id": "5LgOV5kyw_8",
+   "title": "这后面的怪物接踵而至 gta gta6 shorts",
+   "views": 3952080,
+   "likes": 21403,
+   "comments": 5,
+   "hours": 8.6,
+   "vph": 457613.8,
+   "themes": []
+  },
+  {
+   "id": "2eu8mImKmgY",
+   "title": "一起跳舞 gta gta6 shorts",
+   "views": 6926925,
+   "likes": 22820,
+   "comments": 6,
+   "hours": 15.6,
+   "vph": 442956.2,
    "themes": []
   },
   {
    "id": "I9Puc7VzSEg",
    "title": "一起跳舞 gta gta6 shorts",
-   "views": 2541933,
-   "likes": 10448,
+   "views": 3021883,
+   "likes": 11693,
    "comments": 9,
-   "hours": 9.4,
-   "vph": 271736.3,
+   "hours": 12.6,
+   "vph": 239117.2,
    "themes": []
   },
   {
    "id": "a88vO5LOGX4",
    "title": "Every Time My Brother Crashes in GTA 6, He Pays Me ₹500 😱",
-   "views": 2232121,
-   "likes": 106149,
-   "comments": 2035,
-   "hours": 9.9,
-   "vph": 226426.9,
-   "themes": [
-    "🚗 Autos & Crashs"
-   ]
-  },
-  {
-   "id": "LpGy7UNGlt8",
-   "title": "GTA 6-Hulk Vs Spiderman Challenge😱 25 hulk spiderman gta",
-   "views": 1311151,
-   "likes": 4184,
-   "comments": 2,
-   "hours": 6.0,
-   "vph": 217659.8,
-   "themes": []
-  },
-  {
-   "id": "pY2Wukd-rLo",
-   "title": "Pirating With Just Brews 🍺 Grand Theft Auto 6",
-   "views": 4580487,
-   "likes": 147223,
-   "comments": 1257,
-   "hours": 21.6,
-   "vph": 211885.5,
+   "views": 2840024,
+   "likes": 115477,
+   "comments": 2165,
+   "hours": 13.1,
+   "vph": 216114.7,
    "themes": [
     "🚗 Autos & Crashs"
    ]
@@ -286,31 +262,31 @@
   {
    "id": "HCchTzxVkdM",
    "title": "阴魂不散的球球们 gta gta6 shorts kpop",
-   "views": 589136,
-   "likes": 6485,
+   "views": 1167456,
+   "likes": 8287,
    "comments": 4,
-   "hours": 3.3,
-   "vph": 175863.3,
+   "hours": 6.6,
+   "vph": 176001.3,
    "themes": []
   },
   {
    "id": "qZzvqRF9q84",
    "title": "鲁米被追杀的一天 gta gta6 shorts",
-   "views": 548423,
-   "likes": 4906,
-   "comments": 0,
-   "hours": 3.4,
-   "vph": 163655.8,
+   "views": 945709,
+   "likes": 6332,
+   "comments": 1,
+   "hours": 6.6,
+   "vph": 142547.7,
    "themes": []
   },
   {
-   "id": "5LgOV5kyw_8",
-   "title": "这后面的怪物接踵而至 gta gta6 shorts",
-   "views": 829016,
-   "likes": 14079,
-   "comments": 4,
-   "hours": 5.4,
-   "vph": 154868.8,
+   "id": "zUtg99zNucY",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 2110382,
+   "likes": 11955,
+   "comments": 3,
+   "hours": 16.1,
+   "vph": 130751.2,
    "themes": []
   }
  ],
