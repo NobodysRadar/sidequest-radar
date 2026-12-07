@@ -1,83 +1,72 @@
 {
- "stand_utc": "2026-12-07T01:29:27Z",
- "gesichtet": 146,
- "median_vph": 14490.45,
+ "stand_utc": "2026-12-07T04:30:30Z",
+ "gesichtet": 141,
+ "median_vph": 14351.9,
  "trends": [
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 26,
-   "channels": 23,
-   "vph_sum": 594967,
-   "top": {
-    "id": "Hyp0Vnwrn6M",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 172882.4
-   }
-  },
-  {
    "theme": "🧑 Jason & Lucia",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 499616,
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 621621,
    "top": {
     "id": "u6nDxtxO5kg",
     "title": "GTA 6 Lucia Hates Getting Typecast!",
-    "vph": 190821.2
+    "vph": 221917.7
+   }
+  },
+  {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 24,
+   "channels": 19,
+   "vph_sum": 565570,
+   "top": {
+    "id": "Hyp0Vnwrn6M",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 170737.0
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 19,
-   "channels": 19,
-   "vph_sum": 247087,
+   "videos": 16,
+   "channels": 16,
+   "vph_sum": 200326,
    "top": {
     "id": "6alwkx0Zm9c",
     "title": "Spiderman Funny Moments 49",
-    "vph": 51058.6
+    "vph": 49533.9
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 9,
-   "channels": 8,
-   "vph_sum": 134410,
+   "videos": 8,
+   "channels": 7,
+   "vph_sum": 102643,
    "top": {
     "id": "6alwkx0Zm9c",
     "title": "Spiderman Funny Moments 49",
-    "vph": 51058.6
+    "vph": 49533.9
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 9,
-   "channels": 8,
-   "vph_sum": 72947,
+   "videos": 6,
+   "channels": 5,
+   "vph_sum": 61261,
    "top": {
     "id": "6alwkx0Zm9c",
     "title": "Spiderman Funny Moments 49",
-    "vph": 51058.6
-   }
-  },
-  {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 49953,
-   "top": {
-    "id": "YHCrRW3k9ws",
-    "title": "How to Let the Cops Rob Places for You in GTA 6",
-    "vph": 21594.6
+    "vph": 49533.9
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 26624,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 29157,
    "top": {
     "id": "TXY5apnK4dg",
     "title": "Got My PS5 Ready for GTA 6 After Saving $600 😂🔥 shorts funny",
-    "vph": 24116.1
+    "vph": 21470.1
    }
   }
  ],
@@ -85,93 +74,93 @@
   {
    "id": "MjAScDRVceQ",
    "title": "Tell me what you see below gta gta6 shorts",
-   "views": 33279130,
-   "likes": 119019,
-   "comments": 48,
-   "hours": 16.5,
-   "vph": 2018434.3,
+   "views": 34697193,
+   "likes": 123971,
+   "comments": 49,
+   "hours": 19.5,
+   "vph": 1778862.1,
    "themes": []
   },
   {
    "id": "NAMMbFbjSyQ",
    "title": "Having the family together is peace of mind gta gta6 shorts kpop",
-   "views": 3558120,
-   "likes": 26364,
-   "comments": 5,
-   "hours": 14.0,
-   "vph": 254407.1,
-   "themes": []
-  },
-  {
-   "id": "Q9Y6rqdT8rM",
-   "title": "Every BMW My Brother Finds in GTA 6, I Give Him a Real BMW 😱",
-   "views": 3720027,
-   "likes": 153425,
-   "comments": 2858,
-   "hours": 19.0,
-   "vph": 195953.2,
+   "views": 4234418,
+   "likes": 32764,
+   "comments": 6,
+   "hours": 17.0,
+   "vph": 249030.6,
    "themes": []
   },
   {
    "id": "JK8mLgO_Xb8",
    "title": "gta gta6 shorts",
-   "views": 925810,
-   "likes": 5125,
+   "views": 1706968,
+   "likes": 8425,
    "comments": 3,
-   "hours": 5.5,
-   "vph": 168726.7,
+   "hours": 8.5,
+   "vph": 200708.3,
+   "themes": []
+  },
+  {
+   "id": "Q9Y6rqdT8rM",
+   "title": "Every BMW My Brother Finds in GTA 6, I Give Him a Real BMW 😱",
+   "views": 4224730,
+   "likes": 173185,
+   "comments": 3023,
+   "hours": 22.0,
+   "vph": 192016.2,
    "themes": []
   },
   {
    "id": "f5o-T80lqcs",
    "title": "Just be cute, we’ll protect you gta gta6 shorts",
-   "views": 3093146,
-   "likes": 8424,
+   "views": 3474120,
+   "likes": 9695,
    "comments": 4,
-   "hours": 18.5,
-   "vph": 167344.5,
+   "hours": 21.5,
+   "vph": 161576.6,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   21
-  ],
-  [
-   "city",
-   17
-  ],
-  [
-   "vice",
-   17
-  ],
-  [
-   "gangnam",
    16
   ],
   [
-   "style",
-   12
+   "vice",
+   14
   ],
   [
-   "trend",
-   12
+   "city",
+   14
   ],
   [
-   "moments",
-   9
+   "gangnam",
+   12
   ],
   [
    "gtavi",
+   10
+  ],
+  [
+   "trend",
+   9
+  ],
+  [
+   "style",
    8
   ],
   [
-   "styletrend",
-   5
+   "moments",
+   8
   ],
   [
-   "spiderman",
+   "ranking",
+   6
+  ],
+  [
+   "gaming",
    5
   ]
  ],
@@ -179,107 +168,107 @@
   {
    "id": "MjAScDRVceQ",
    "title": "Tell me what you see below gta gta6 shorts",
-   "views": 33279130,
-   "likes": 119019,
-   "comments": 48,
-   "hours": 16.5,
-   "vph": 2018434.3,
+   "views": 34697193,
+   "likes": 123971,
+   "comments": 49,
+   "hours": 19.5,
+   "vph": 1778862.1,
    "themes": []
   },
   {
    "id": "NAMMbFbjSyQ",
    "title": "Having the family together is peace of mind gta gta6 shorts kpop",
-   "views": 3558120,
-   "likes": 26364,
-   "comments": 5,
-   "hours": 14.0,
-   "vph": 254407.1,
-   "themes": []
-  },
-  {
-   "id": "Q9Y6rqdT8rM",
-   "title": "Every BMW My Brother Finds in GTA 6, I Give Him a Real BMW 😱",
-   "views": 3720027,
-   "likes": 153425,
-   "comments": 2858,
-   "hours": 19.0,
-   "vph": 195953.2,
+   "views": 4234418,
+   "likes": 32764,
+   "comments": 6,
+   "hours": 17.0,
+   "vph": 249030.6,
    "themes": []
   },
   {
    "id": "u6nDxtxO5kg",
    "title": "GTA 6 Lucia Hates Getting Typecast!",
-   "views": 1751598,
-   "likes": 28993,
-   "comments": 589,
-   "hours": 9.2,
-   "vph": 190821.2,
+   "views": 2706717,
+   "likes": 38668,
+   "comments": 675,
+   "hours": 12.2,
+   "vph": 221917.7,
    "themes": [
     "🧑 Jason & Lucia"
    ]
   },
   {
-   "id": "Hyp0Vnwrn6M",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 3108827,
-   "likes": 0,
-   "comments": 0,
-   "hours": 18.0,
-   "vph": 172882.4,
+   "id": "B0MIwcbYc68",
+   "title": "Sheru Bhai bhi lucia lover hai😭🫶🏻 funny comedy gta6 sheru shorts kous…",
+   "views": 4700260,
+   "likes": 63373,
+   "comments": 99,
+   "hours": 23.0,
+   "vph": 204366.6,
    "themes": [
-    "🌴 Vice City & Leonida"
+    "🧑 Jason & Lucia"
    ]
   },
   {
    "id": "JK8mLgO_Xb8",
    "title": "gta gta6 shorts",
-   "views": 925810,
-   "likes": 5125,
+   "views": 1706968,
+   "likes": 8425,
    "comments": 3,
-   "hours": 5.5,
-   "vph": 168726.7,
+   "hours": 8.5,
+   "vph": 200708.3,
    "themes": []
+  },
+  {
+   "id": "Q9Y6rqdT8rM",
+   "title": "Every BMW My Brother Finds in GTA 6, I Give Him a Real BMW 😱",
+   "views": 4224730,
+   "likes": 173185,
+   "comments": 3023,
+   "hours": 22.0,
+   "vph": 192016.2,
+   "themes": []
+  },
+  {
+   "id": "Hyp0Vnwrn6M",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 3585477,
+   "likes": 0,
+   "comments": 0,
+   "hours": 21.0,
+   "vph": 170737.0,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   },
   {
    "id": "f5o-T80lqcs",
    "title": "Just be cute, we’ll protect you gta gta6 shorts",
-   "views": 3093146,
-   "likes": 8424,
+   "views": 3474120,
+   "likes": 9695,
    "comments": 4,
-   "hours": 18.5,
-   "vph": 167344.5,
+   "hours": 21.5,
+   "vph": 161576.6,
    "themes": []
-  },
-  {
-   "id": "B0MIwcbYc68",
-   "title": "Sheru Bhai bhi lucia lover hai😭🫶🏻 funny comedy gta6 sheru shorts kous…",
-   "views": 3172173,
-   "likes": 39410,
-   "comments": 74,
-   "hours": 20.0,
-   "vph": 158755.6,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
   },
   {
    "id": "0nwUYIPAYzw",
    "title": "This GTA 6 Character Design Looks Insane 🤯 gta gta6 grandtheftauto6 s…",
-   "views": 2698327,
-   "likes": 28563,
-   "comments": 1303,
-   "hours": 20.1,
-   "vph": 134370.8,
+   "views": 3693111,
+   "likes": 35786,
+   "comments": 1449,
+   "hours": 23.1,
+   "vph": 159882.6,
    "themes": []
   },
   {
-   "id": "hvhVxLGkj8w",
-   "title": "Watched this holding my breath gta gta6 shorts",
-   "views": 1620789,
-   "likes": 6158,
-   "comments": 1,
-   "hours": 14.0,
-   "vph": 115887.1,
+   "id": "JQA4q6R-lis",
+   "title": "Tell me what you see below gta gta6 shorts",
+   "views": 1733112,
+   "likes": 7892,
+   "comments": 9,
+   "hours": 15.5,
+   "vph": 111757.6,
    "themes": []
   }
  ],
