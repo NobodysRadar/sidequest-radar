@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-08T19:15:13Z",
- "gesichtet": 161,
- "median_vph": 9461.0,
+ "stand_utc": "2026-12-08T22:07:55Z",
+ "gesichtet": 159,
+ "median_vph": 9665.1,
  "trends": [
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 28,
+   "videos": 27,
    "channels": 27,
-   "vph_sum": 261114,
+   "vph_sum": 293454,
    "top": {
     "id": "h__AQU3AXUA",
     "title": "Can GTA 6 Thieves Steal My Expensive Supercar 😱",
-    "vph": 89642.2
+    "vph": 74545.2
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 16,
-   "channels": 14,
-   "vph_sum": 198503,
+   "videos": 17,
+   "channels": 17,
+   "vph_sum": 254633,
    "top": {
     "id": "HF2Sayvgkgs",
     "title": "Tu Madre No te deja Jugar GTA 6😡⚠️ comedia",
-    "vph": 91323.8
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 13,
-   "channels": 12,
-   "vph_sum": 84227,
-   "top": {
-    "id": "YlQkUtRVc6E",
-    "title": "Spiderman Funny Moments 50",
-    "vph": 24310.0
+    "vph": 117721.5
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 8,
-   "channels": 7,
-   "vph_sum": 64336,
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 103968,
    "top": {
-    "id": "6VQMlDFL6Dw",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 24610.6
+    "id": "i1JEP8OM5Mc",
+    "title": "Map of all GTA 6 Players🌎🎮",
+    "vph": 29653.5
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 87282,
+   "top": {
+    "id": "i1JEP8OM5Mc",
+    "title": "Map of all GTA 6 Players🌎🎮",
+    "vph": 29653.5
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 44745,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 44655,
    "top": {
-    "id": "RMq4u2KgSOY",
-    "title": "Why The Relationship In GTA 6 Feels Real",
-    "vph": 16110.4
+    "id": "scicdosIi-I",
+    "title": "macaco + david jones + gta vi",
+    "vph": 22113.8
+   }
+  },
+  {
+   "theme": "🐊 Tiere & Natur",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 36503,
+   "top": {
+    "id": "i1JEP8OM5Mc",
+    "title": "Map of all GTA 6 Players🌎🎮",
+    "vph": 29653.5
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 6,
-   "channels": 5,
-   "vph_sum": 32300,
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 8425,
    "top": {
-    "id": "YlQkUtRVc6E",
-    "title": "Spiderman Funny Moments 50",
-    "vph": 24310.0
+    "id": "rcg07Y_GxZw",
+    "title": "GTA 6 FUNNY MOMENTS AND FAILS gta gta6 funny shorts",
+    "vph": 5465.5
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 10,
-   "channels": 9,
-   "vph_sum": 28629,
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 5756,
    "top": {
-    "id": "Mb1T2HBwNQU",
-    "title": "O detalhe absurdo dos 33 mil NPCs únicos no GTA 6",
-    "vph": 6360.9
+    "id": "9rPa9tTiaoc",
+    "title": "He did that, NOT ME! (GTA VI)",
+    "vph": 2739.4
    }
   }
  ],
@@ -85,195 +96,197 @@
   {
    "id": "pQ1pNLaHT0k",
    "title": "一起来跳舞吧 gta gta6 shorts",
-   "views": 23619935,
-   "likes": 83086,
-   "comments": 12,
-   "hours": 8.2,
-   "vph": 2864722.9,
+   "views": 27145307,
+   "likes": 91364,
+   "comments": 16,
+   "hours": 11.1,
+   "vph": 2440375.3,
    "themes": []
   },
   {
    "id": "c7_js59e9f8",
    "title": "gta gta6 shorts",
-   "views": 6152258,
-   "likes": 42687,
-   "comments": 11,
-   "hours": 6.2,
-   "vph": 984607.7,
+   "views": 8839993,
+   "likes": 53141,
+   "comments": 13,
+   "hours": 9.1,
+   "vph": 968580.8,
+   "themes": []
+  },
+  {
+   "id": "B3bw1g1Mgqc",
+   "title": "再怎么你也逃不出我的手掌心 gta gta6 shorts",
+   "views": 3334772,
+   "likes": 11857,
+   "comments": 3,
+   "hours": 16.6,
+   "vph": 200573.4,
    "themes": []
   },
   {
    "id": "oQ4bKR1b2R4",
    "title": "爱就是要亲亲 gta gta6 shorts",
-   "views": 2361926,
-   "likes": 8231,
+   "views": 2503010,
+   "likes": 8732,
    "comments": 2,
-   "hours": 11.7,
-   "vph": 201094.0,
+   "hours": 14.6,
+   "vph": 171161.3,
    "themes": []
   },
   {
    "id": "7kTDWvQOiUc",
    "title": "一起来舞蹈吧 gta gta6 shorts",
-   "views": 1993848,
-   "likes": 10128,
+   "views": 2324222,
+   "likes": 10817,
    "comments": 4,
-   "hours": 11.7,
-   "vph": 169772.0,
-   "themes": []
-  },
-  {
-   "id": "ZB-C7SN02Oc",
-   "title": "露西亚再找什么东西呢 gta gta6 shorts kpop",
-   "views": 1560294,
-   "likes": 10349,
-   "comments": 4,
-   "hours": 9.8,
-   "vph": 159996.6,
+   "hours": 14.6,
+   "vph": 158947.4,
    "themes": []
   }
  ],
  "woerter": [
   [
    "comedy",
-   9
+   12
+  ],
+  [
+   "viral",
+   10
   ],
   [
    "gaming",
-   9
+   6
   ],
   [
-   "spiderman",
+   "style",
+   6
+  ],
+  [
+   "city",
+   5
+  ],
+  [
+   "vice",
+   5
+  ],
+  [
+   "gtavi",
    5
   ],
   [
    "trending",
+   5
+  ],
+  [
+   "complete",
    4
   ],
   [
-   "animation",
+   "spiderman",
    4
-  ],
-  [
-   "youtubeshorts",
-   3
-  ],
-  [
-   "humor",
-   3
-  ],
-  [
-   "jugar",
-   3
-  ],
-  [
-   "cuando",
-   3
-  ],
-  [
-   "part",
-   3
   ]
  ],
  "top10": [
   {
    "id": "pQ1pNLaHT0k",
    "title": "一起来跳舞吧 gta gta6 shorts",
-   "views": 23619935,
-   "likes": 83086,
-   "comments": 12,
-   "hours": 8.2,
-   "vph": 2864722.9,
+   "views": 27145307,
+   "likes": 91364,
+   "comments": 16,
+   "hours": 11.1,
+   "vph": 2440375.3,
    "themes": []
   },
   {
    "id": "c7_js59e9f8",
    "title": "gta gta6 shorts",
-   "views": 6152258,
-   "likes": 42687,
-   "comments": 11,
-   "hours": 6.2,
-   "vph": 984607.7,
+   "views": 8839993,
+   "likes": 53141,
+   "comments": 13,
+   "hours": 9.1,
+   "vph": 968580.8,
+   "themes": []
+  },
+  {
+   "id": "B3bw1g1Mgqc",
+   "title": "再怎么你也逃不出我的手掌心 gta gta6 shorts",
+   "views": 3334772,
+   "likes": 11857,
+   "comments": 3,
+   "hours": 16.6,
+   "vph": 200573.4,
    "themes": []
   },
   {
    "id": "oQ4bKR1b2R4",
    "title": "爱就是要亲亲 gta gta6 shorts",
-   "views": 2361926,
-   "likes": 8231,
+   "views": 2503010,
+   "likes": 8732,
    "comments": 2,
-   "hours": 11.7,
-   "vph": 201094.0,
+   "hours": 14.6,
+   "vph": 171161.3,
    "themes": []
   },
   {
    "id": "7kTDWvQOiUc",
    "title": "一起来舞蹈吧 gta gta6 shorts",
-   "views": 1993848,
-   "likes": 10128,
+   "views": 2324222,
+   "likes": 10817,
    "comments": 4,
-   "hours": 11.7,
-   "vph": 169772.0,
+   "hours": 14.6,
+   "vph": 158947.4,
    "themes": []
   },
   {
    "id": "ZB-C7SN02Oc",
    "title": "露西亚再找什么东西呢 gta gta6 shorts kpop",
-   "views": 1560294,
-   "likes": 10349,
+   "views": 1891887,
+   "likes": 11819,
    "comments": 4,
-   "hours": 9.8,
-   "vph": 159996.6,
-   "themes": []
-  },
-  {
-   "id": "sHjPZ-7SSeE",
-   "title": "GTA 6 as Lipsticks?Which Color Would You Dare to Wear? 💚💄 gta6 shorts",
-   "views": 3534474,
-   "likes": 13675,
-   "comments": 28,
-   "hours": 23.2,
-   "vph": 152068.8,
-   "themes": []
-  },
-  {
-   "id": "FfeyzKEmKIA",
-   "title": "Spiderman GTA VI comedy funny cutebaby shortsfeed viralvideo",
-   "views": 2342978,
-   "likes": 6968,
-   "comments": 13,
-   "hours": 18.7,
-   "vph": 124961.8,
-   "themes": []
-  },
-  {
-   "id": "Zh00mNuHiN0",
-   "title": "gta6 avengers shorts",
-   "views": 2751701,
-   "likes": 10175,
-   "comments": 4,
-   "hours": 22.2,
-   "vph": 123683.7,
-   "themes": []
-  },
-  {
-   "id": "XK1MvUWh664",
-   "title": "gta gta6 shorts",
-   "views": 2618636,
-   "likes": 14781,
-   "comments": 2,
-   "hours": 22.2,
-   "vph": 117711.5,
+   "hours": 12.6,
+   "vph": 149788.9,
    "themes": []
   },
   {
    "id": "2wi5wp83rdg",
    "title": "他们究竟在害怕什么 gta gta6 shorts",
-   "views": 1837572,
-   "likes": 13544,
-   "comments": 5,
-   "hours": 16.2,
-   "vph": 113119.3,
+   "views": 2251926,
+   "likes": 15868,
+   "comments": 7,
+   "hours": 19.1,
+   "vph": 117760.9,
+   "themes": []
+  },
+  {
+   "id": "HF2Sayvgkgs",
+   "title": "Tu Madre No te deja Jugar GTA 6😡⚠️ comedia",
+   "views": 702709,
+   "likes": 11366,
+   "comments": 94,
+   "hours": 6.0,
+   "vph": 117721.5,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
+  },
+  {
+   "id": "moeRux_ETjE",
+   "title": "🔴🎥GTA 6 BUT IT'S EXTREME DIFFICULTY 😱🔥",
+   "views": 561165,
+   "likes": 608,
+   "comments": 0,
+   "hours": 4.9,
+   "vph": 115049.8,
+   "themes": []
+  },
+  {
+   "id": "FfeyzKEmKIA",
+   "title": "Spiderman GTA VI comedy funny cutebaby shortsfeed viralvideo",
+   "views": 2465700,
+   "likes": 7317,
+   "comments": 13,
+   "hours": 21.6,
+   "vph": 114005.7,
    "themes": []
   }
  ],
