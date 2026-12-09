@@ -1,94 +1,127 @@
 {
- "stand_utc": "2026-12-09T13:55:01Z",
- "gesichtet": 149,
- "median_vph": 6832.2,
+ "stand_utc": "2026-12-09T16:55:16Z",
+ "gesichtet": 150,
+ "median_vph": 8440.400000000001,
  "trends": [
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 24,
-   "channels": 23,
-   "vph_sum": 434731,
-   "top": {
-    "id": "-rD3OffklMA",
-    "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-    "vph": 90214.7
-   }
-  },
-  {
    "theme": "🚗 Autos & Crashs",
-   "videos": 29,
-   "channels": 29,
-   "vph_sum": 298988,
+   "videos": 34,
+   "channels": 34,
+   "vph_sum": 635347,
    "top": {
-    "id": "-rD3OffklMA",
-    "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-    "vph": 90214.7
+    "id": "L6FnR4DXabQ",
+    "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
+    "vph": 187977.2
    }
   },
   {
-   "theme": "🐊 Tiere & Natur",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 70484,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 23,
+   "channels": 22,
+   "vph_sum": 425058,
    "top": {
-    "id": "wI2EJpcYpX4",
-    "title": "Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts",
-    "vph": 41563.9
+    "id": "-rD3OffklMA",
+    "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
+    "vph": 91990.4
+   }
+  },
+  {
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 290713,
+   "top": {
+    "id": "L6FnR4DXabQ",
+    "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
+    "vph": 187977.2
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 66530,
-   "top": {
-    "id": "PvUG5g70NFk",
-    "title": "Jason Found His Old Photos 🥶🔥 Army Days gta6 shorts",
-    "vph": 22787.0
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
    "videos": 10,
    "channels": 10,
-   "vph_sum": 47395,
+   "vph_sum": 123816,
    "top": {
-    "id": "1Z12KZ3nwYs",
-    "title": "GTA Truck Tire Physics Evolved 🛞 Watch the Rubber gta shortsfeed gta6",
-    "vph": 22769.8
-   }
-  },
-  {
-   "theme": "🎱 Aktivitäten & Alltag",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 34754,
-   "top": {
-    "id": "h7P-96LMj1I",
-    "title": "Choose correct! GTA 6 Lucia x Ronaldo CR7 Tattoo ❤️ vs 👍 shorts gta6 …",
-    "vph": 20270.1
+    "id": "7nGuomiOhiM",
+    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
+    "vph": 26403.9
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
    "videos": 6,
    "channels": 6,
-   "vph_sum": 30380,
+   "vph_sum": 88784,
    "top": {
     "id": "oPyrEtVYAL0",
     "title": "Jason Forgot How to Eat in GTA 6 💀",
-    "vph": 10938.1
+    "vph": 38576.1
+   }
+  },
+  {
+   "theme": "🐊 Tiere & Natur",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 69611,
+   "top": {
+    "id": "wI2EJpcYpX4",
+    "title": "Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts",
+    "vph": 44027.0
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 58656,
+   "top": {
+    "id": "7nGuomiOhiM",
+    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
+    "vph": 26403.9
+   }
+  },
+  {
+   "theme": "🎱 Aktivitäten & Alltag",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 48546,
+   "top": {
+    "id": "oPyrEtVYAL0",
+    "title": "Jason Forgot How to Eat in GTA 6 💀",
+    "vph": 38576.1
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 25665,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 48216,
    "top": {
     "id": "1K7onvS8fA8",
     "title": "This is Why GTA 6 Has a $2 Billion Budget 🤯",
-    "vph": 13959.7
+    "vph": 15577.2
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 30986,
+   "top": {
+    "id": "7nGuomiOhiM",
+    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
+    "vph": 26403.9
+   }
+  },
+  {
+   "theme": "🚁 Flugzeuge & Helis",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 30689,
+   "top": {
+    "id": "brU27hajpRw",
+    "title": "Aaj GTA 6 mein Airport bhi Chura Lunga 🛑",
+    "vph": 27340.9
    }
   }
  ],
@@ -96,93 +129,93 @@
   {
    "id": "GZSyxyEMrLM",
    "title": "一起跳舞！ gta gta6 shorts",
-   "views": 3576807,
-   "likes": 16982,
-   "comments": 4,
-   "hours": 3.9,
-   "vph": 914499.3,
+   "views": 5565379,
+   "likes": 21216,
+   "comments": 7,
+   "hours": 6.9,
+   "vph": 804792.6,
    "themes": []
   },
   {
    "id": "UTgbdUq6ymI",
    "title": "gta6 avengers shorts",
-   "views": 5493089,
-   "likes": 42182,
-   "comments": 11,
-   "hours": 17.9,
-   "vph": 306655.7,
+   "views": 7122408,
+   "likes": 50044,
+   "comments": 12,
+   "hours": 20.9,
+   "vph": 340508.7,
+   "themes": []
+  },
+  {
+   "id": "YM3mILEJzeY",
+   "title": "尼克狐终于躲过了一劫 gta gta6 shorts",
+   "views": 1269181,
+   "likes": 10136,
+   "comments": 3,
+   "hours": 3.9,
+   "vph": 323769.2,
    "themes": []
   },
   {
    "id": "aX4jCE7w5Jc",
    "title": "他们逃在了哪里 gta gta6 shorts",
-   "views": 2478086,
-   "likes": 22287,
-   "comments": 7,
+   "views": 4503390,
+   "likes": 37255,
+   "comments": 8,
+   "hours": 14.4,
+   "vph": 312325.3,
+   "themes": []
+  },
+  {
+   "id": "Uwe1CT--5uk",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 1623906,
+   "likes": 11485,
+   "comments": 3,
    "hours": 11.4,
-   "vph": 217093.6,
-   "themes": []
-  },
-  {
-   "id": "YsAQjzOXhVM",
-   "title": "China Wants Rockstar to Fix GTA 6 Because Of This",
-   "views": 2730861,
-   "likes": 56545,
-   "comments": 2031,
-   "hours": 23.9,
-   "vph": 114211.0,
-   "themes": []
-  },
-  {
-   "id": "5MmMVD1FOAE",
-   "title": "倒霉的鲁米 gta gta6 shorts kpop",
-   "views": 328964,
-   "likes": 2539,
-   "comments": 1,
-   "hours": 3.4,
-   "vph": 96318.3,
+   "vph": 142263.9,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gtavi",
-   10
+   "gaming",
+   11
   ],
   [
-   "gaming",
+   "gtavi",
    9
   ],
   [
-   "moments",
+   "comedy",
    7
   ],
   [
-   "viral",
+   "moments",
    6
   ],
   [
-   "ranking",
-   5
+   "spiderman",
+   4
   ],
   [
-   "money",
+   "viral",
+   4
+  ],
+  [
+   "spider",
    3
   ],
   [
-   "rock",
+   "grandtheftauto",
    3
   ],
   [
-   "gtaonline",
+   "ananta",
    3
   ],
   [
-   "after",
-   3
-  ],
-  [
-   "games",
+   "hulk",
    3
   ]
  ],
@@ -190,108 +223,107 @@
   {
    "id": "GZSyxyEMrLM",
    "title": "一起跳舞！ gta gta6 shorts",
-   "views": 3576807,
-   "likes": 16982,
-   "comments": 4,
-   "hours": 3.9,
-   "vph": 914499.3,
+   "views": 5565379,
+   "likes": 21216,
+   "comments": 7,
+   "hours": 6.9,
+   "vph": 804792.6,
    "themes": []
   },
   {
    "id": "UTgbdUq6ymI",
    "title": "gta6 avengers shorts",
-   "views": 5493089,
-   "likes": 42182,
-   "comments": 11,
-   "hours": 17.9,
-   "vph": 306655.7,
+   "views": 7122408,
+   "likes": 50044,
+   "comments": 12,
+   "hours": 20.9,
+   "vph": 340508.7,
+   "themes": []
+  },
+  {
+   "id": "YM3mILEJzeY",
+   "title": "尼克狐终于躲过了一劫 gta gta6 shorts",
+   "views": 1269181,
+   "likes": 10136,
+   "comments": 3,
+   "hours": 3.9,
+   "vph": 323769.2,
    "themes": []
   },
   {
    "id": "aX4jCE7w5Jc",
    "title": "他们逃在了哪里 gta gta6 shorts",
-   "views": 2478086,
-   "likes": 22287,
-   "comments": 7,
+   "views": 4503390,
+   "likes": 37255,
+   "comments": 8,
+   "hours": 14.4,
+   "vph": 312325.3,
+   "themes": []
+  },
+  {
+   "id": "L6FnR4DXabQ",
+   "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
+   "views": 1957055,
+   "likes": 62060,
+   "comments": 1223,
+   "hours": 10.4,
+   "vph": 187977.2,
+   "themes": [
+    "🚗 Autos & Crashs",
+    "🔫 Waffen & Überfälle"
+   ]
+  },
+  {
+   "id": "Uwe1CT--5uk",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 1623906,
+   "likes": 11485,
+   "comments": 3,
    "hours": 11.4,
-   "vph": 217093.6,
+   "vph": 142263.9,
    "themes": []
   },
   {
-   "id": "YsAQjzOXhVM",
-   "title": "China Wants Rockstar to Fix GTA 6 Because Of This",
-   "views": 2730861,
-   "likes": 56545,
-   "comments": 2031,
-   "hours": 23.9,
-   "vph": 114211.0,
-   "themes": []
-  },
-  {
-   "id": "5MmMVD1FOAE",
-   "title": "倒霉的鲁米 gta gta6 shorts kpop",
-   "views": 328964,
-   "likes": 2539,
-   "comments": 1,
-   "hours": 3.4,
-   "vph": 96318.3,
+   "id": "sBBhkA3Dzqs",
+   "title": "gta gta6 shorts",
+   "views": 1879543,
+   "likes": 9404,
+   "comments": 7,
+   "hours": 19.9,
+   "vph": 94397.9,
    "themes": []
   },
   {
    "id": "-rD3OffklMA",
    "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-   "views": 1718950,
-   "likes": 42014,
-   "comments": 540,
-   "hours": 19.1,
-   "vph": 90214.7,
+   "views": 2029132,
+   "likes": 50130,
+   "comments": 618,
+   "hours": 22.1,
+   "vph": 91990.4,
    "themes": [
     "🚗 Autos & Crashs",
     "🧑 Jason & Lucia"
    ]
   },
   {
-   "id": "sBBhkA3Dzqs",
-   "title": "gta gta6 shorts",
-   "views": 1318124,
-   "likes": 7266,
+   "id": "0Z3DcpXTJrY",
+   "title": "想方设法过火海 gta gta6 shorts",
+   "views": 529498,
+   "likes": 7147,
    "comments": 4,
-   "hours": 16.9,
-   "vph": 77964.3,
+   "hours": 5.9,
+   "vph": 89551.2,
    "themes": []
   },
   {
-   "id": "CumS-z56Wa0",
-   "title": "Cuando Amas a GTA 6",
-   "views": 1431357,
-   "likes": 9165,
-   "comments": 103,
-   "hours": 18.9,
-   "vph": 75677.1,
-   "themes": [
-    "🔫 Waffen & Überfälle"
-   ]
-  },
-  {
-   "id": "EBkZUQG4DIg",
-   "title": "Choose correct! in GTA 6 Lucia x Jason Duval x giant rock gta6 shorts",
-   "views": 1704674,
-   "likes": 15827,
-   "comments": 234,
-   "hours": 23.9,
-   "vph": 71332.4,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "xIIlgJBkwWc",
-   "title": "gta gta6 shorts",
-   "views": 1227861,
-   "likes": 5281,
-   "comments": 1,
-   "hours": 17.9,
-   "vph": 68560.1,
+   "id": "5MmMVD1FOAE",
+   "title": "倒霉的鲁米 gta gta6 shorts kpop",
+   "views": 567084,
+   "likes": 4161,
+   "comments": 2,
+   "hours": 6.4,
+   "vph": 88338.2,
    "themes": []
   }
  ],
