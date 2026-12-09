@@ -1,127 +1,83 @@
 {
- "stand_utc": "2026-12-09T16:55:16Z",
- "gesichtet": 150,
- "median_vph": 8440.400000000001,
+ "stand_utc": "2026-12-09T19:18:52Z",
+ "gesichtet": 157,
+ "median_vph": 10068.3,
  "trends": [
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 34,
-   "channels": 34,
-   "vph_sum": 635347,
+   "videos": 20,
+   "channels": 20,
+   "vph_sum": 392477,
    "top": {
     "id": "L6FnR4DXabQ",
     "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
-    "vph": 187977.2
-   }
-  },
-  {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 23,
-   "channels": 22,
-   "vph_sum": 425058,
-   "top": {
-    "id": "-rD3OffklMA",
-    "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-    "vph": 91990.4
-   }
-  },
-  {
-   "theme": "🔫 Waffen & Überfälle",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 290713,
-   "top": {
-    "id": "L6FnR4DXabQ",
-    "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
-    "vph": 187977.2
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 10,
-   "channels": 10,
-   "vph_sum": 123816,
-   "top": {
-    "id": "7nGuomiOhiM",
-    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
-    "vph": 26403.9
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 88784,
-   "top": {
-    "id": "oPyrEtVYAL0",
-    "title": "Jason Forgot How to Eat in GTA 6 💀",
-    "vph": 38576.1
-   }
-  },
-  {
-   "theme": "🐊 Tiere & Natur",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 69611,
-   "top": {
-    "id": "wI2EJpcYpX4",
-    "title": "Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts",
-    "vph": 44027.0
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 58656,
-   "top": {
-    "id": "7nGuomiOhiM",
-    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
-    "vph": 26403.9
-   }
-  },
-  {
-   "theme": "🎱 Aktivitäten & Alltag",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 48546,
-   "top": {
-    "id": "oPyrEtVYAL0",
-    "title": "Jason Forgot How to Eat in GTA 6 💀",
-    "vph": 38576.1
+    "vph": 173701.0
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 48216,
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 322208,
    "top": {
-    "id": "1K7onvS8fA8",
-    "title": "This is Why GTA 6 Has a $2 Billion Budget 🤯",
-    "vph": 15577.2
+    "id": "5UPRy4u77Wk",
+    "title": "😛😛Gangnam style😘 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 273917.0
+   }
+  },
+  {
+   "theme": "🧑 Jason & Lucia",
+   "videos": 12,
+   "channels": 12,
+   "vph_sum": 204858,
+   "top": {
+    "id": "oPyrEtVYAL0",
+    "title": "Jason Forgot How to Eat in GTA 6 💀",
+    "vph": 86473.3
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 120240,
+   "top": {
+    "id": "oPyrEtVYAL0",
+    "title": "Jason Forgot How to Eat in GTA 6 💀",
+    "vph": 86473.3
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 30986,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 110100,
    "top": {
-    "id": "7nGuomiOhiM",
-    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
-    "vph": 26403.9
+    "id": "bfsJury64xM",
+    "title": "GTA 6 VS ROBLOX: A DIFERENÇA DE GRÁFICOS É ABSURDA! 🤯🐎🔥 gta klebiinh0…",
+    "vph": 72518.3
    }
   },
   {
-   "theme": "🚁 Flugzeuge & Helis",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 30689,
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 61484,
    "top": {
-    "id": "brU27hajpRw",
-    "title": "Aaj GTA 6 mein Airport bhi Chura Lunga 🛑",
-    "vph": 27340.9
+    "id": "7nGuomiOhiM",
+    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
+    "vph": 24860.3
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 44901,
+   "top": {
+    "id": "7nGuomiOhiM",
+    "title": "ANANTA SAINGAN BERAT GTA 6🤔 ananta gta6 grandtheftauto ps5 games gta …",
+    "vph": 24860.3
    }
   }
  ],
@@ -129,201 +85,200 @@
   {
    "id": "GZSyxyEMrLM",
    "title": "一起跳舞！ gta gta6 shorts",
-   "views": 5565379,
-   "likes": 21216,
+   "views": 6193962,
+   "likes": 21919,
    "comments": 7,
-   "hours": 6.9,
-   "vph": 804792.6,
-   "themes": []
-  },
-  {
-   "id": "UTgbdUq6ymI",
-   "title": "gta6 avengers shorts",
-   "views": 7122408,
-   "likes": 50044,
-   "comments": 12,
-   "hours": 20.9,
-   "vph": 340508.7,
+   "hours": 9.3,
+   "vph": 665400.4,
    "themes": []
   },
   {
    "id": "YM3mILEJzeY",
    "title": "尼克狐终于躲过了一劫 gta gta6 shorts",
-   "views": 1269181,
-   "likes": 10136,
-   "comments": 3,
-   "hours": 3.9,
-   "vph": 323769.2,
+   "views": 2507288,
+   "likes": 12477,
+   "comments": 7,
+   "hours": 6.3,
+   "vph": 397140.9,
    "themes": []
   },
   {
    "id": "aX4jCE7w5Jc",
    "title": "他们逃在了哪里 gta gta6 shorts",
-   "views": 4503390,
-   "likes": 37255,
-   "comments": 8,
-   "hours": 14.4,
-   "vph": 312325.3,
+   "views": 6242320,
+   "likes": 45449,
+   "comments": 9,
+   "hours": 16.8,
+   "vph": 371296.3,
    "themes": []
   },
   {
-   "id": "Uwe1CT--5uk",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1623906,
-   "likes": 11485,
-   "comments": 3,
-   "hours": 11.4,
-   "vph": 142263.9,
+   "id": "UTgbdUq6ymI",
+   "title": "gta6 avengers shorts",
+   "views": 7921369,
+   "likes": 52940,
+   "comments": 14,
+   "hours": 23.3,
+   "vph": 339822.8,
+   "themes": []
+  },
+  {
+   "id": "OeGtVBATDGY",
+   "title": "gta gta6 shorts",
+   "views": 894525,
+   "likes": 4449,
+   "comments": 2,
+   "hours": 4.3,
+   "vph": 207572.6,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gaming",
-   11
+   "viral",
+   8
   ],
   [
-   "gtavi",
-   9
+   "gaming",
+   8
+  ],
+  [
+   "after",
+   6
   ],
   [
    "comedy",
-   7
+   6
   ],
   [
-   "moments",
-   6
+   "style",
+   4
+  ],
+  [
+   "gtavi",
+   4
   ],
   [
    "spiderman",
    4
   ],
   [
-   "viral",
+   "money",
    4
   ],
   [
-   "spider",
-   3
+   "patch",
+   4
   ],
   [
-   "grandtheftauto",
-   3
-  ],
-  [
-   "ananta",
-   3
-  ],
-  [
-   "hulk",
-   3
+   "ranking",
+   4
   ]
  ],
  "top10": [
   {
    "id": "GZSyxyEMrLM",
    "title": "一起跳舞！ gta gta6 shorts",
-   "views": 5565379,
-   "likes": 21216,
+   "views": 6193962,
+   "likes": 21919,
    "comments": 7,
-   "hours": 6.9,
-   "vph": 804792.6,
-   "themes": []
-  },
-  {
-   "id": "UTgbdUq6ymI",
-   "title": "gta6 avengers shorts",
-   "views": 7122408,
-   "likes": 50044,
-   "comments": 12,
-   "hours": 20.9,
-   "vph": 340508.7,
+   "hours": 9.3,
+   "vph": 665400.4,
    "themes": []
   },
   {
    "id": "YM3mILEJzeY",
    "title": "尼克狐终于躲过了一劫 gta gta6 shorts",
-   "views": 1269181,
-   "likes": 10136,
-   "comments": 3,
-   "hours": 3.9,
-   "vph": 323769.2,
+   "views": 2507288,
+   "likes": 12477,
+   "comments": 7,
+   "hours": 6.3,
+   "vph": 397140.9,
    "themes": []
   },
   {
    "id": "aX4jCE7w5Jc",
    "title": "他们逃在了哪里 gta gta6 shorts",
-   "views": 4503390,
-   "likes": 37255,
-   "comments": 8,
-   "hours": 14.4,
-   "vph": 312325.3,
+   "views": 6242320,
+   "likes": 45449,
+   "comments": 9,
+   "hours": 16.8,
+   "vph": 371296.3,
+   "themes": []
+  },
+  {
+   "id": "UTgbdUq6ymI",
+   "title": "gta6 avengers shorts",
+   "views": 7921369,
+   "likes": 52940,
+   "comments": 14,
+   "hours": 23.3,
+   "vph": 339822.8,
+   "themes": []
+  },
+  {
+   "id": "5UPRy4u77Wk",
+   "title": "😛😛Gangnam style😘 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 3667600,
+   "likes": 20235,
+   "comments": 636,
+   "hours": 13.4,
+   "vph": 273917.0,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "OeGtVBATDGY",
+   "title": "gta gta6 shorts",
+   "views": 894525,
+   "likes": 4449,
+   "comments": 2,
+   "hours": 4.3,
+   "vph": 207572.6,
    "themes": []
   },
   {
    "id": "L6FnR4DXabQ",
    "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
-   "views": 1957055,
-   "likes": 62060,
-   "comments": 1223,
-   "hours": 10.4,
-   "vph": 187977.2,
+   "views": 2224147,
+   "likes": 63744,
+   "comments": 1254,
+   "hours": 12.8,
+   "vph": 173701.0,
    "themes": [
     "🚗 Autos & Crashs",
     "🔫 Waffen & Überfälle"
    ]
   },
   {
+   "id": "0Z3DcpXTJrY",
+   "title": "想方设法过火海 gta gta6 shorts",
+   "views": 1252264,
+   "likes": 10810,
+   "comments": 6,
+   "hours": 8.3,
+   "vph": 150764.0,
+   "themes": []
+  },
+  {
    "id": "Uwe1CT--5uk",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1623906,
-   "likes": 11485,
-   "comments": 3,
-   "hours": 11.4,
-   "vph": 142263.9,
+   "views": 1952761,
+   "likes": 12270,
+   "comments": 4,
+   "hours": 13.8,
+   "vph": 141421.7,
    "themes": []
   },
   {
    "id": "sBBhkA3Dzqs",
    "title": "gta gta6 shorts",
-   "views": 1879543,
-   "likes": 9404,
+   "views": 2188889,
+   "likes": 10257,
    "comments": 7,
-   "hours": 19.9,
-   "vph": 94397.9,
-   "themes": []
-  },
-  {
-   "id": "-rD3OffklMA",
-   "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-   "views": 2029132,
-   "likes": 50130,
-   "comments": 618,
-   "hours": 22.1,
-   "vph": 91990.4,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "0Z3DcpXTJrY",
-   "title": "想方设法过火海 gta gta6 shorts",
-   "views": 529498,
-   "likes": 7147,
-   "comments": 4,
-   "hours": 5.9,
-   "vph": 89551.2,
-   "themes": []
-  },
-  {
-   "id": "5MmMVD1FOAE",
-   "title": "倒霉的鲁米 gta gta6 shorts kpop",
-   "views": 567084,
-   "likes": 4161,
-   "comments": 2,
-   "hours": 6.4,
-   "vph": 88338.2,
+   "hours": 22.3,
+   "vph": 98138.1,
    "themes": []
   }
  ],
