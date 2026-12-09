@@ -1,45 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 08.12.2026, 23:07 Uhr
+# 🎮 Sidequest-Radar – Stand 09.12.2026, 02:33 Uhr
 
-Gesichtet: **159 GTA-6-Shorts** der letzten 24 Std. · Median 9.665 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **144 GTA-6-Shorts** der letzten 24 Std. · Median 11.167 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🚗 Autos & Crashs | 27 | 27 | 293.454 | Can GTA 6 Thieves Steal My Expensive Supercar 😱 (74.545) | `h__AQU3AXUA` |
-| 2 | 🧑 Jason & Lucia | 17 | 17 | 254.633 | Tu Madre No te deja Jugar GTA 6😡⚠️ comedia (117.722) | `HF2Sayvgkgs` |
-| 3 | 🌴 Vice City & Leonida | 9 | 9 | 103.968 | Map of all GTA 6 Players🌎🎮 (29.654) | `i1JEP8OM5Mc` |
-| 4 | 🗺️ Orte & Geheimnisse | 10 | 10 | 87.282 | Map of all GTA 6 Players🌎🎮 (29.654) | `i1JEP8OM5Mc` |
-| 5 | 📱 Handy & Social Media | 4 | 4 | 44.655 | macaco + david jones + gta vi (22.114) | `scicdosIi-I` |
-| 6 | 🐊 Tiere & Natur | 3 | 3 | 36.503 | Map of all GTA 6 Players🌎🎮 (29.654) | `i1JEP8OM5Mc` |
-| 7 | 💥 Physik & Glitches | 3 | 3 | 8.425 | GTA 6 FUNNY MOMENTS AND FAILS gta gta6 funny shorts (5.466) | `rcg07Y_GxZw` |
-| 8 | 🧍 NPC-Reaktionen | 3 | 3 | 5.756 | He did that, NOT ME! (GTA VI) (2.739) | `9rPa9tTiaoc` |
+| 1 | 🚗 Autos & Crashs | 22 | 21 | 300.278 | Can GTA 6 Thieves Steal My Expensive Supercar 😱 (61.390) | `h__AQU3AXUA` |
+| 2 | 🧑 Jason & Lucia | 9 | 9 | 209.068 | Tu Madre No te deja Jugar GTA 6😡⚠️ comedia (112.720) | `HF2Sayvgkgs` |
+| 3 | 🗺️ Orte & Geheimnisse | 9 | 9 | 72.224 | Spiderman Funny Moments 50 (16.883) | `YlQkUtRVc6E` |
+| 4 | 🌴 Vice City & Leonida | 7 | 7 | 61.421 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (19.444) | `nIMWEVCZFnk` |
+| 5 | 💥 Physik & Glitches | 5 | 5 | 27.693 | Spiderman Funny Moments 50 (16.883) | `YlQkUtRVc6E` |
+| 6 | 📱 Handy & Social Media | 3 | 3 | 18.714 | Why The Relationship In GTA 6 Feels Real (14.523) | `RMq4u2KgSOY` |
+| 7 | 🧍 NPC-Reaktionen | 4 | 4 | 9.475 | 🚗 GTA 6'DA ÇEKİCİNİN ÜZERİNDEKİ ARABALARI ÇALABİLİR MİYİZ? 🤯 shorts (5.334) | `sTfHKU8Y1uE` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 一起来跳舞吧 gta gta6 shorts | 2.440.375 | 11.1 | `pQ1pNLaHT0k` |
-| gta gta6 shorts | 968.581 | 9.1 | `c7_js59e9f8` |
-| 再怎么你也逃不出我的手掌心 gta gta6 shorts | 200.573 | 16.6 | `B3bw1g1Mgqc` |
-| 爱就是要亲亲 gta gta6 shorts | 171.161 | 14.6 | `oQ4bKR1b2R4` |
-| 一起来舞蹈吧 gta gta6 shorts | 158.947 | 14.6 | `7kTDWvQOiUc` |
+| 一起来跳舞吧 gta gta6 shorts | 2.062.726 | 14.5 | `pQ1pNLaHT0k` |
+| gta gta6 shorts | 816.470 | 12.6 | `c7_js59e9f8` |
+| GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 357.554 | 15.0 | `6V69SQAOT7w` |
+| 再怎么你也逃不出我的手掌心 gta gta6 shorts | 168.748 | 20.1 | `B3bw1g1Mgqc` |
+| 爱就是要亲亲 gta gta6 shorts | 145.360 | 18.0 | `oQ4bKR1b2R4` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-comedy (12) · viral (10) · gaming (6) · style (6) · city (5) · vice (5) · gtavi (5) · trending (5) · complete (4) · spiderman (4)
+gaming (8) · comedy (6) · gtavi (6) · viral (6) · moments (6) · spiderman (5) · city (4) · style (4) · vice (4) · gtav (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 一起来跳舞吧 gta gta6 shorts | 27.145.307 | 11.1 | 2.440.375 | `pQ1pNLaHT0k` |
-| 2 | gta gta6 shorts | 8.839.993 | 9.1 | 968.581 | `c7_js59e9f8` |
-| 3 | 再怎么你也逃不出我的手掌心 gta gta6 shorts | 3.334.772 | 16.6 | 200.573 | `B3bw1g1Mgqc` |
-| 4 | 爱就是要亲亲 gta gta6 shorts | 2.503.010 | 14.6 | 171.161 | `oQ4bKR1b2R4` |
-| 5 | 一起来舞蹈吧 gta gta6 shorts | 2.324.222 | 14.6 | 158.947 | `7kTDWvQOiUc` |
-| 6 | 露西亚再找什么东西呢 gta gta6 shorts kpop | 1.891.887 | 12.6 | 149.789 | `ZB-C7SN02Oc` |
-| 7 | 他们究竟在害怕什么 gta gta6 shorts | 2.251.926 | 19.1 | 117.761 | `2wi5wp83rdg` |
-| 8 | Tu Madre No te deja Jugar GTA 6😡⚠️ comedia | 702.709 | 6.0 | 117.722 | `HF2Sayvgkgs` |
-| 9 | 🔴🎥GTA 6 BUT IT'S EXTREME DIFFICULTY 😱🔥 | 561.165 | 4.9 | 115.050 | `moeRux_ETjE` |
-| 10 | Spiderman GTA VI comedy funny cutebaby shortsfeed viralvideo | 2.465.700 | 21.6 | 114.006 | `FfeyzKEmKIA` |
+| 1 | 一起来跳舞吧 gta gta6 shorts | 30.011.294 | 14.5 | 2.062.726 | `pQ1pNLaHT0k` |
+| 2 | gta gta6 shorts | 10.248.872 | 12.6 | 816.470 | `c7_js59e9f8` |
+| 3 | GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 5.375.989 | 15.0 | 357.554 | `6V69SQAOT7w` |
+| 4 | 再怎么你也逃不出我的手掌心 gta gta6 shorts | 3.383.748 | 20.1 | 168.748 | `B3bw1g1Mgqc` |
+| 5 | 爱就是要亲亲 gta gta6 shorts | 2.623.688 | 18.0 | 145.360 | `oQ4bKR1b2R4` |
+| 6 | Papa Hide and Seek 2 ! tf2 funny 3danimation gta6 | 1.999.617 | 14.8 | 135.130 | `vdAXNsgBu-E` |
+| 7 | 一起来舞蹈吧 gta gta6 shorts | 2.412.657 | 18.0 | 133.676 | `7kTDWvQOiUc` |
+| 8 | 露西亚再找什么东西呢 gta gta6 shorts kpop | 2.137.567 | 16.1 | 133.130 | `ZB-C7SN02Oc` |
+| 9 | 他们究竟在害怕什么 gta gta6 shorts | 2.638.415 | 22.5 | 117.009 | `2wi5wp83rdg` |
+| 10 | Tu Madre No te deja Jugar GTA 6😡⚠️ comedia | 1.059.025 | 9.4 | 112.720 | `HF2Sayvgkgs` |
