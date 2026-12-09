@@ -1,46 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 09.12.2026, 11:58 Uhr
+# 🎮 Sidequest-Radar – Stand 09.12.2026, 14:55 Uhr
 
-Gesichtet: **145 GTA-6-Shorts** der letzten 24 Std. · Median 9.866 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **149 GTA-6-Shorts** der letzten 24 Std. · Median 6.832 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🚗 Autos & Crashs | 27 | 26 | 470.808 | Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp… (179.656) | `L6FnR4DXabQ` |
-| 2 | 🧑 Jason & Lucia | 16 | 15 | 362.935 | „Hey papi” was all I needed🤪 gta gaming gta6 gtavi (94.237) | `-rD3OffklMA` |
-| 3 | 🔫 Waffen & Überfälle | 3 | 3 | 276.862 | Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp… (179.656) | `L6FnR4DXabQ` |
-| 4 | 🌴 Vice City & Leonida | 8 | 8 | 183.689 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (100.340) | `24JY1rEfk78` |
-| 5 | 🗺️ Orte & Geheimnisse | 10 | 10 | 79.998 | Jason Found His Old Photos 🥶🔥 Army Days gta6 shorts (22.079) | `PvUG5g70NFk` |
-| 6 | 🐊 Tiere & Natur | 3 | 3 | 63.545 | Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts (33.404) | `wI2EJpcYpX4` |
-| 7 | 💥 Physik & Glitches | 11 | 11 | 59.828 | GTA 6 vs The Last of Us Part 2 – Sand Physics Comparison 💀 gta6 thela… (26.771) | `I99ZjgUzIuc` |
-| 8 | ✈️ Kampfjets & Militär | 3 | 3 | 59.401 | Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts (33.404) | `wI2EJpcYpX4` |
-| 9 | 🧍 NPC-Reaktionen | 4 | 4 | 28.011 | CADERE sugli NPC dal CIELO su OGNI GTA gtavi gta6 gta (15.525) | `lIIFzvgSeTA` |
+| 1 | 🧑 Jason & Lucia | 24 | 23 | 434.731 | „Hey papi” was all I needed🤪 gta gaming gta6 gtavi (90.215) | `-rD3OffklMA` |
+| 2 | 🚗 Autos & Crashs | 29 | 29 | 298.988 | „Hey papi” was all I needed🤪 gta gaming gta6 gtavi (90.215) | `-rD3OffklMA` |
+| 3 | 🐊 Tiere & Natur | 3 | 3 | 70.484 | Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts (41.564) | `wI2EJpcYpX4` |
+| 4 | 🗺️ Orte & Geheimnisse | 7 | 7 | 66.530 | Jason Found His Old Photos 🥶🔥 Army Days gta6 shorts (22.787) | `PvUG5g70NFk` |
+| 5 | 💥 Physik & Glitches | 10 | 10 | 47.395 | GTA Truck Tire Physics Evolved 🛞 Watch the Rubber gta shortsfeed gta6 (22.770) | `1Z12KZ3nwYs` |
+| 6 | 🎱 Aktivitäten & Alltag | 4 | 4 | 34.754 | Choose correct! GTA 6 Lucia x Ronaldo CR7 Tattoo ❤️ vs 👍 shorts gta6 … (20.270) | `h7P-96LMj1I` |
+| 7 | 🧍 NPC-Reaktionen | 6 | 6 | 30.380 | Jason Forgot How to Eat in GTA 6 💀 (10.938) | `oPyrEtVYAL0` |
+| 8 | 🌴 Vice City & Leonida | 5 | 5 | 25.665 | This is Why GTA 6 Has a $2 Billion Budget 🤯 (13.960) | `1K7onvS8fA8` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 一起来跳舞吧 gta gta6 shorts | 2.170.541 | 24.0 | `pQ1pNLaHT0k` |
-| gta gta6 shorts | 847.483 | 22.0 | `c7_js59e9f8` |
-| gta6 avengers shorts | 271.367 | 15.0 | `UTgbdUq6ymI` |
-| 他们逃在了哪里 gta gta6 shorts | 199.279 | 8.5 | `aX4jCE7w5Jc` |
-| 一起来模仿吧 gta gta6 shorts | 126.700 | 22.0 | `D3KzcJgFfQE` |
+| 一起跳舞！ gta gta6 shorts | 914.499 | 3.9 | `GZSyxyEMrLM` |
+| gta6 avengers shorts | 306.656 | 17.9 | `UTgbdUq6ymI` |
+| 他们逃在了哪里 gta gta6 shorts | 217.094 | 11.4 | `aX4jCE7w5Jc` |
+| China Wants Rockstar to Fix GTA 6 Because Of This | 114.211 | 23.9 | `YsAQjzOXhVM` |
+| 倒霉的鲁米 gta gta6 shorts kpop | 96.318 | 3.4 | `5MmMVD1FOAE` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (9) · viral (8) · moments (7) · vice (6) · gangnam (6) · city (6) · style (5) · play (5) · ranking (5) · comedy (5)
+gtavi (10) · gaming (9) · moments (7) · viral (6) · ranking (5) · money (3) · rock (3) · gtaonline (3) · after (3) · games (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 一起来跳舞吧 gta gta6 shorts | 52.002.673 | 24.0 | 2.170.541 | `pQ1pNLaHT0k` |
-| 2 | gta gta6 shorts | 18.612.186 | 22.0 | 847.483 | `c7_js59e9f8` |
-| 3 | gta6 avengers shorts | 4.060.423 | 15.0 | 271.367 | `UTgbdUq6ymI` |
-| 4 | 他们逃在了哪里 gta gta6 shorts | 1.686.854 | 8.5 | 199.279 | `aX4jCE7w5Jc` |
-| 5 | Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp… | 800.727 | 4.5 | 179.656 | `L6FnR4DXabQ` |
-| 6 | 一起来模仿吧 gta gta6 shorts | 2.782.243 | 22.0 | 126.700 | `D3KzcJgFfQE` |
-| 7 | I Played Draw Bridge Gamein GTA 6 Gameplay DrawBridgeChallenge crazyg… | 2.857.425 | 23.8 | 120.076 | `FkowOv55pxk` |
-| 8 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 549.633 | 5.5 | 100.654 | `Uwe1CT--5uk` |
-| 9 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 2.403.818 | 24.0 | 100.340 | `24JY1rEfk78` |
-| 10 | „Hey papi” was all I needed🤪 gta gaming gta6 gtavi | 1.517.583 | 16.1 | 94.237 | `-rD3OffklMA` |
+| 1 | 一起跳舞！ gta gta6 shorts | 3.576.807 | 3.9 | 914.499 | `GZSyxyEMrLM` |
+| 2 | gta6 avengers shorts | 5.493.089 | 17.9 | 306.656 | `UTgbdUq6ymI` |
+| 3 | 他们逃在了哪里 gta gta6 shorts | 2.478.086 | 11.4 | 217.094 | `aX4jCE7w5Jc` |
+| 4 | China Wants Rockstar to Fix GTA 6 Because Of This | 2.730.861 | 23.9 | 114.211 | `YsAQjzOXhVM` |
+| 5 | 倒霉的鲁米 gta gta6 shorts kpop | 328.964 | 3.4 | 96.318 | `5MmMVD1FOAE` |
+| 6 | „Hey papi” was all I needed🤪 gta gaming gta6 gtavi | 1.718.950 | 19.1 | 90.215 | `-rD3OffklMA` |
+| 7 | gta gta6 shorts | 1.318.124 | 16.9 | 77.964 | `sBBhkA3Dzqs` |
+| 8 | Cuando Amas a GTA 6 | 1.431.357 | 18.9 | 75.677 | `CumS-z56Wa0` |
+| 9 | Choose correct! in GTA 6 Lucia x Jason Duval x giant rock gta6 shorts | 1.704.674 | 23.9 | 71.332 | `EBkZUQG4DIg` |
+| 10 | gta gta6 shorts | 1.227.861 | 17.9 | 68.560 | `xIIlgJBkwWc` |
