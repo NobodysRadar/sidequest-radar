@@ -1,94 +1,105 @@
 {
- "stand_utc": "2026-12-09T08:02:07Z",
- "gesichtet": 149,
- "median_vph": 8433.9,
+ "stand_utc": "2026-12-09T10:58:01Z",
+ "gesichtet": 145,
+ "median_vph": 9865.8,
  "trends": [
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 22,
-   "channels": 21,
-   "vph_sum": 281657,
+   "videos": 27,
+   "channels": 26,
+   "vph_sum": 470808,
    "top": {
-    "id": "-rD3OffklMA",
-    "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-    "vph": 95731.3
+    "id": "L6FnR4DXabQ",
+    "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
+    "vph": 179656.0
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 11,
-   "channels": 11,
-   "vph_sum": 262552,
+   "videos": 16,
+   "channels": 15,
+   "vph_sum": 362935,
    "top": {
     "id": "-rD3OffklMA",
     "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-    "vph": 95731.3
+    "vph": 94236.7
+   }
+  },
+  {
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 276862,
+   "top": {
+    "id": "L6FnR4DXabQ",
+    "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
+    "vph": 179656.0
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 64928,
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 183689,
    "top": {
-    "id": "a7sFK6B8eyc",
-    "title": "Gangnam style VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 22603.0
+    "id": "24JY1rEfk78",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 100340.0
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 49155,
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 79998,
    "top": {
-    "id": "d1K6y3f1tl4",
-    "title": "Rankeando a lealdade dos protagonistas de GTA 📉🔥 gta6 gtavi",
-    "vph": 15874.9
+    "id": "PvUG5g70NFk",
+    "title": "Jason Found His Old Photos 🥶🔥 Army Days gta6 shorts",
+    "vph": 22079.4
    }
   },
   {
    "theme": "🐊 Tiere & Natur",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 42950,
+   "vph_sum": 63545,
    "top": {
-    "id": "GqQMhioLKCw",
-    "title": "GTA VI The Shark not want to SLEEP ! gta",
-    "vph": 22454.2
+    "id": "wI2EJpcYpX4",
+    "title": "Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts",
+    "vph": 33403.9
    }
   },
   {
-   "theme": "📱 Handy & Social Media",
+   "theme": "💥 Physik & Glitches",
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 59828,
+   "top": {
+    "id": "I99ZjgUzIuc",
+    "title": "GTA 6 vs The Last of Us Part 2 – Sand Physics Comparison 💀 gta6 thela…",
+    "vph": 26771.0
+   }
+  },
+  {
+   "theme": "✈️ Kampfjets & Militär",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 30975,
+   "vph_sum": 59401,
    "top": {
-    "id": "0EysYT1Znqs",
-    "title": "🔴Robbing BANK and GANGS in GTA 6",
-    "vph": 16777.1
+    "id": "wI2EJpcYpX4",
+    "title": "Who Escapes the SHARK TANK?! 🦈 Jason vs Lucia vs BJ gta6 shorts",
+    "vph": 33403.9
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 15783,
+   "vph_sum": 28011,
    "top": {
-    "id": "W4mQ9GXsTXo",
-    "title": "What Happens If You Stalk NPCs in GTA 6?",
-    "vph": 6464.9
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 14639,
-   "top": {
-    "id": "rcg07Y_GxZw",
-    "title": "GTA 6 FUNNY MOMENTS AND FAILS gta gta6 funny shorts",
-    "vph": 5523.4
+    "id": "lIIFzvgSeTA",
+    "title": "CADERE sugli NPC dal CIELO su OGNI GTA gtavi gta6 gta",
+    "vph": 15524.8
    }
   }
  ],
@@ -96,51 +107,51 @@
   {
    "id": "pQ1pNLaHT0k",
    "title": "一起来跳舞吧 gta gta6 shorts",
-   "views": 44090860,
-   "likes": 156147,
-   "comments": 35,
-   "hours": 21.0,
-   "vph": 2096896.6,
+   "views": 52002673,
+   "likes": 175228,
+   "comments": 39,
+   "hours": 24.0,
+   "vph": 2170541.3,
    "themes": []
   },
   {
    "id": "c7_js59e9f8",
    "title": "gta gta6 shorts",
-   "views": 15628233,
-   "likes": 88241,
-   "comments": 19,
-   "hours": 19.0,
-   "vph": 821239.5,
-   "themes": []
-  },
-  {
-   "id": "6V69SQAOT7w",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 6937881,
-   "likes": 35289,
-   "comments": 17,
-   "hours": 21.5,
-   "vph": 322499.7,
+   "views": 18612186,
+   "likes": 101126,
+   "comments": 18,
+   "hours": 22.0,
+   "vph": 847483.0,
    "themes": []
   },
   {
    "id": "UTgbdUq6ymI",
    "title": "gta6 avengers shorts",
-   "views": 2935108,
-   "likes": 23264,
-   "comments": 9,
-   "hours": 12.0,
-   "vph": 243958.7,
+   "views": 4060423,
+   "likes": 30898,
+   "comments": 11,
+   "hours": 15.0,
+   "vph": 271367.2,
    "themes": []
   },
   {
-   "id": "ZB-C7SN02Oc",
-   "title": "露西亚再找什么东西呢 gta gta6 shorts kpop",
-   "views": 3633559,
-   "likes": 23842,
-   "comments": 6,
-   "hours": 22.5,
-   "vph": 161250.2,
+   "id": "aX4jCE7w5Jc",
+   "title": "他们逃在了哪里 gta gta6 shorts",
+   "views": 1686854,
+   "likes": 12469,
+   "comments": 5,
+   "hours": 8.5,
+   "vph": 199279.2,
+   "themes": []
+  },
+  {
+   "id": "D3KzcJgFfQE",
+   "title": "一起来模仿吧 gta gta6 shorts",
+   "views": 2782243,
+   "likes": 11847,
+   "comments": 7,
+   "hours": 22.0,
+   "vph": 126700.4,
    "themes": []
   }
  ],
@@ -150,145 +161,148 @@
    9
   ],
   [
-   "gaming",
-   7
-  ],
-  [
    "viral",
-   6
-  ],
-  [
-   "games",
-   5
+   8
   ],
   [
    "moments",
-   5
-  ],
-  [
-   "hulk",
-   4
+   7
   ],
   [
    "vice",
-   4
-  ],
-  [
-   "city",
-   4
-  ],
-  [
-   "style",
-   4
+   6
   ],
   [
    "gangnam",
-   4
+   6
+  ],
+  [
+   "city",
+   6
+  ],
+  [
+   "style",
+   5
+  ],
+  [
+   "play",
+   5
+  ],
+  [
+   "ranking",
+   5
+  ],
+  [
+   "comedy",
+   5
   ]
  ],
  "top10": [
   {
    "id": "pQ1pNLaHT0k",
    "title": "一起来跳舞吧 gta gta6 shorts",
-   "views": 44090860,
-   "likes": 156147,
-   "comments": 35,
-   "hours": 21.0,
-   "vph": 2096896.6,
+   "views": 52002673,
+   "likes": 175228,
+   "comments": 39,
+   "hours": 24.0,
+   "vph": 2170541.3,
    "themes": []
   },
   {
    "id": "c7_js59e9f8",
    "title": "gta gta6 shorts",
-   "views": 15628233,
-   "likes": 88241,
-   "comments": 19,
-   "hours": 19.0,
-   "vph": 821239.5,
-   "themes": []
-  },
-  {
-   "id": "6V69SQAOT7w",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 6937881,
-   "likes": 35289,
-   "comments": 17,
-   "hours": 21.5,
-   "vph": 322499.7,
+   "views": 18612186,
+   "likes": 101126,
+   "comments": 18,
+   "hours": 22.0,
+   "vph": 847483.0,
    "themes": []
   },
   {
    "id": "UTgbdUq6ymI",
    "title": "gta6 avengers shorts",
-   "views": 2935108,
-   "likes": 23264,
-   "comments": 9,
-   "hours": 12.0,
-   "vph": 243958.7,
-   "themes": []
-  },
-  {
-   "id": "ZB-C7SN02Oc",
-   "title": "露西亚再找什么东西呢 gta gta6 shorts kpop",
-   "views": 3633559,
-   "likes": 23842,
-   "comments": 6,
-   "hours": 22.5,
-   "vph": 161250.2,
+   "views": 4060423,
+   "likes": 30898,
+   "comments": 11,
+   "hours": 15.0,
+   "vph": 271367.2,
    "themes": []
   },
   {
    "id": "aX4jCE7w5Jc",
    "title": "他们逃在了哪里 gta gta6 shorts",
-   "views": 799342,
-   "likes": 8253,
-   "comments": 3,
-   "hours": 5.5,
-   "vph": 144465.2,
+   "views": 1686854,
+   "likes": 12469,
+   "comments": 5,
+   "hours": 8.5,
+   "vph": 199279.2,
    "themes": []
+  },
+  {
+   "id": "L6FnR4DXabQ",
+   "title": "Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Exp…",
+   "views": 800727,
+   "likes": 35158,
+   "comments": 825,
+   "hours": 4.5,
+   "vph": 179656.0,
+   "themes": [
+    "🚗 Autos & Crashs",
+    "🔫 Waffen & Überfälle"
+   ]
   },
   {
    "id": "D3KzcJgFfQE",
    "title": "一起来模仿吧 gta gta6 shorts",
-   "views": 2284889,
-   "likes": 10005,
-   "comments": 5,
-   "hours": 19.0,
-   "vph": 120083.2,
+   "views": 2782243,
+   "likes": 11847,
+   "comments": 7,
+   "hours": 22.0,
+   "vph": 126700.4,
    "themes": []
   },
   {
-   "id": "vdAXNsgBu-E",
-   "title": "Papa Hide and Seek 2 ! tf2 funny 3danimation gta6",
-   "views": 2373362,
-   "likes": 8166,
-   "comments": 2,
-   "hours": 21.3,
-   "vph": 111556.1,
+   "id": "FkowOv55pxk",
+   "title": "I Played Draw Bridge Gamein GTA 6 Gameplay DrawBridgeChallenge crazyg…",
+   "views": 2857425,
+   "likes": 0,
+   "comments": 11,
+   "hours": 23.8,
+   "vph": 120076.4,
    "themes": []
+  },
+  {
+   "id": "Uwe1CT--5uk",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 549633,
+   "likes": 5146,
+   "comments": 1,
+   "hours": 5.5,
+   "vph": 100654.1,
+   "themes": []
+  },
+  {
+   "id": "24JY1rEfk78",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 2403818,
+   "likes": 11734,
+   "comments": 37,
+   "hours": 24.0,
+   "vph": 100340.0,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   },
   {
    "id": "-rD3OffklMA",
    "title": "„Hey papi” was all I needed🤪 gta gaming gta6 gtavi",
-   "views": 1260999,
-   "likes": 32190,
-   "comments": 450,
-   "hours": 13.2,
-   "vph": 95731.3,
+   "views": 1517583,
+   "likes": 35400,
+   "comments": 484,
+   "hours": 16.1,
+   "vph": 94236.7,
    "themes": [
     "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "HF2Sayvgkgs",
-   "title": "Tu Madre No te deja Jugar GTA 6😡⚠️ comedia",
-   "views": 1381220,
-   "likes": 17040,
-   "comments": 130,
-   "hours": 15.9,
-   "vph": 87019.4,
-   "themes": [
     "🧑 Jason & Lucia"
    ]
   }
