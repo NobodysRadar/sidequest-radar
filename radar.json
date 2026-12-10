@@ -1,94 +1,83 @@
 {
- "stand_utc": "2026-12-10T14:02:17Z",
- "gesichtet": 147,
- "median_vph": 8914.0,
+ "stand_utc": "2026-12-10T16:49:07Z",
+ "gesichtet": 157,
+ "median_vph": 8904.4,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 19,
-   "channels": 18,
-   "vph_sum": 295864,
+   "videos": 24,
+   "channels": 24,
+   "vph_sum": 420164,
    "top": {
-    "id": "SKGzwSSbsQ0",
-    "title": "13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts",
-    "vph": 95332.5
+    "id": "S6-EcOoz0fk",
+    "title": "GTA VI JASON LUCIA MANDY ROMANCE SCENE PART 49 NO COMMENTRY PS5 LIVE …",
+    "vph": 123343.1
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 233989,
+   "videos": 19,
+   "channels": 19,
+   "vph_sum": 265019,
    "top": {
     "id": "SKGzwSSbsQ0",
     "title": "13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts",
-    "vph": 95332.5
+    "vph": 105810.3
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 212189,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 207375,
    "top": {
     "id": "SKGzwSSbsQ0",
     "title": "13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts",
-    "vph": 95332.5
+    "vph": 105810.3
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 103084,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 133005,
    "top": {
     "id": "SKGzwSSbsQ0",
     "title": "13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts",
-    "vph": 95332.5
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 50404,
-   "top": {
-    "id": "lpE9XDUbLck",
-    "title": "I Found Michael's House in GTA 6!",
-    "vph": 19917.8
+    "vph": 105810.3
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 37728,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 79582,
    "top": {
     "id": "L9_NZB__tU4",
     "title": "BROKE YOUR MOBILE PHONE FOR GTA VI💸😱 shorts ytshorts",
-    "vph": 27884.3
+    "vph": 53268.5
    }
   },
   {
-   "theme": "🎱 Aktivitäten & Alltag",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 19209,
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 54924,
    "top": {
-    "id": "9YCtEIHLQx4",
-    "title": "POV: You get caught at the GTA 6 \"Club\"...",
-    "vph": 9335.1
+    "id": "epUyTUkmT88",
+    "title": "ANANTA NYINDIR KULKAS GTA 6😹 ananta gta6 grandtheftauto ps5 games gta…",
+    "vph": 14466.4
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 9534,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 31300,
    "top": {
-    "id": "Pp7OvjYPZqI",
-    "title": "A COBRA MISTERIOSA DO GTA 6...",
-    "vph": 6906.2
+    "id": "epUyTUkmT88",
+    "title": "ANANTA NYINDIR KULKAS GTA 6😹 ananta gta6 grandtheftauto ps5 games gta…",
+    "vph": 14466.4
    }
   }
  ],
@@ -96,77 +85,75 @@
   {
    "id": "qdkGAOjVbjM",
    "title": "鲁米好害怕 gta gta6 shorts kpop",
-   "views": 2073877,
-   "likes": 20492,
-   "comments": 5,
-   "hours": 3.0,
-   "vph": 684774.5,
+   "views": 4857281,
+   "likes": 35540,
+   "comments": 10,
+   "hours": 5.8,
+   "vph": 836161.0,
    "themes": []
   },
   {
    "id": "s8vk9pnj0ME",
    "title": "一起蹦蹦跳跳 gta gta6 shorts",
-   "views": 1145637,
-   "likes": 6604,
+   "views": 1823956,
+   "likes": 7849,
    "comments": 4,
-   "hours": 7.0,
-   "vph": 162868.8,
+   "hours": 9.8,
+   "vph": 185841.4,
    "themes": []
+  },
+  {
+   "id": "xeXHf9k6yQk",
+   "title": "来和小青蛙大兔子一起跳舞吧 gta gta6 shorts",
+   "views": 623865,
+   "likes": 5486,
+   "comments": 3,
+   "hours": 3.8,
+   "vph": 163666.6,
+   "themes": []
+  },
+  {
+   "id": "60swZbVHUIk",
+   "title": "Special gift for the police station 😭 - GTA 6",
+   "views": 3071212,
+   "likes": 133858,
+   "comments": 1777,
+   "hours": 23.5,
+   "vph": 130681.4,
+   "themes": [
+    "🚓 Polizei & Verfolgung"
+   ]
   },
   {
    "id": "nP9KYcHRx1c",
    "title": "gta6 avengers shorts",
-   "views": 2221107,
-   "likes": 7319,
+   "views": 2409515,
+   "likes": 7825,
    "comments": 3,
-   "hours": 17.0,
-   "vph": 130398.1,
-   "themes": []
-  },
-  {
-   "id": "B6Hpc3SInL0",
-   "title": "我们来一起跳一个可爱的舞 gta gta6 shorts",
-   "views": 1119320,
-   "likes": 4709,
-   "comments": 3,
-   "hours": 9.0,
-   "vph": 123853.6,
-   "themes": []
-  },
-  {
-   "id": "Uot8RlLJBcU",
-   "title": "GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo",
-   "views": 2371968,
-   "likes": 7666,
-   "comments": 8,
-   "hours": 23.9,
-   "vph": 99052.3,
+   "hours": 19.8,
+   "vph": 121608.2,
    "themes": []
   }
  ],
  "woerter": [
   [
    "gtavi",
-   10
+   9
   ],
   [
    "gaming",
-   8
-  ],
-  [
-   "viral",
-   5
+   7
   ],
   [
    "moments",
-   5
-  ],
-  [
-   "which",
-   4
+   7
   ],
   [
    "memes",
+   5
+  ],
+  [
+   "comedy",
    4
   ],
   [
@@ -174,15 +161,19 @@
    3
   ],
   [
-   "city",
+   "viral",
    3
   ],
   [
-   "style",
+   "mais",
    3
   ],
   [
-   "trend",
+   "rockstar",
+   3
+  ],
+  [
+   "couple",
    3
   ]
  ],
@@ -190,71 +181,75 @@
   {
    "id": "qdkGAOjVbjM",
    "title": "鲁米好害怕 gta gta6 shorts kpop",
-   "views": 2073877,
-   "likes": 20492,
-   "comments": 5,
-   "hours": 3.0,
-   "vph": 684774.5,
+   "views": 4857281,
+   "likes": 35540,
+   "comments": 10,
+   "hours": 5.8,
+   "vph": 836161.0,
    "themes": []
   },
   {
    "id": "s8vk9pnj0ME",
    "title": "一起蹦蹦跳跳 gta gta6 shorts",
-   "views": 1145637,
-   "likes": 6604,
+   "views": 1823956,
+   "likes": 7849,
    "comments": 4,
-   "hours": 7.0,
-   "vph": 162868.8,
+   "hours": 9.8,
+   "vph": 185841.4,
    "themes": []
+  },
+  {
+   "id": "xeXHf9k6yQk",
+   "title": "来和小青蛙大兔子一起跳舞吧 gta gta6 shorts",
+   "views": 623865,
+   "likes": 5486,
+   "comments": 3,
+   "hours": 3.8,
+   "vph": 163666.6,
+   "themes": []
+  },
+  {
+   "id": "60swZbVHUIk",
+   "title": "Special gift for the police station 😭 - GTA 6",
+   "views": 3071212,
+   "likes": 133858,
+   "comments": 1777,
+   "hours": 23.5,
+   "vph": 130681.4,
+   "themes": [
+    "🚓 Polizei & Verfolgung"
+   ]
+  },
+  {
+   "id": "S6-EcOoz0fk",
+   "title": "GTA VI JASON LUCIA MANDY ROMANCE SCENE PART 49 NO COMMENTRY PS5 LIVE …",
+   "views": 486160,
+   "likes": 1279,
+   "comments": 0,
+   "hours": 3.9,
+   "vph": 123343.1,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
   },
   {
    "id": "nP9KYcHRx1c",
    "title": "gta6 avengers shorts",
-   "views": 2221107,
-   "likes": 7319,
+   "views": 2409515,
+   "likes": 7825,
    "comments": 3,
-   "hours": 17.0,
-   "vph": 130398.1,
-   "themes": []
-  },
-  {
-   "id": "B6Hpc3SInL0",
-   "title": "我们来一起跳一个可爱的舞 gta gta6 shorts",
-   "views": 1119320,
-   "likes": 4709,
-   "comments": 3,
-   "hours": 9.0,
-   "vph": 123853.6,
-   "themes": []
-  },
-  {
-   "id": "Uot8RlLJBcU",
-   "title": "GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo",
-   "views": 2371968,
-   "likes": 7666,
-   "comments": 8,
-   "hours": 23.9,
-   "vph": 99052.3,
-   "themes": []
-  },
-  {
-   "id": "og-AsAQlo6w",
-   "title": "一个一个跳出最美的舞蹈 gta gta6 shorts",
-   "views": 575263,
-   "likes": 7237,
-   "comments": 2,
-   "hours": 6.0,
-   "vph": 95396.7,
+   "hours": 19.8,
+   "vph": 121608.2,
    "themes": []
   },
   {
    "id": "SKGzwSSbsQ0",
    "title": "13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts",
-   "views": 1433028,
-   "likes": 27122,
-   "comments": 1565,
-   "hours": 15.0,
-   "vph": 95332.5,
+   "views": 1884731,
+   "likes": 32827,
+   "comments": 1988,
+   "hours": 17.8,
+   "vph": 105810.3,
    "themes": [
     "🧍 NPC-Reaktionen",
     "🚗 Autos & Crashs",
@@ -263,33 +258,33 @@
    ]
   },
   {
-   "id": "OeGtVBATDGY",
-   "title": "gta gta6 shorts",
-   "views": 2140769,
-   "likes": 7840,
-   "comments": 2,
-   "hours": 23.0,
-   "vph": 92942.4,
-   "themes": []
-  },
-  {
-   "id": "A1Hq5I2cJlE",
-   "title": "他们又唱又跳好生厉害 gta gta6 shorts",
-   "views": 811554,
-   "likes": 3296,
-   "comments": 1,
-   "hours": 9.0,
-   "vph": 89826.7,
+   "id": "B6Hpc3SInL0",
+   "title": "我们来一起跳一个可爱的舞 gta gta6 shorts",
+   "views": 1208783,
+   "likes": 4927,
+   "comments": 3,
+   "hours": 11.8,
+   "vph": 102283.9,
    "themes": []
   },
   {
    "id": "RRZXu2dXmp8",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 451789,
-   "likes": 3703,
+   "views": 784103,
+   "likes": 5006,
    "comments": 3,
-   "hours": 5.0,
-   "vph": 89760.4,
+   "hours": 7.8,
+   "vph": 100349.1,
+   "themes": []
+  },
+  {
+   "id": "A1Hq5I2cJlE",
+   "title": "他们又唱又跳好生厉害 gta gta6 shorts",
+   "views": 1060021,
+   "likes": 3751,
+   "comments": 1,
+   "hours": 11.8,
+   "vph": 89717.2,
    "themes": []
   }
  ],
