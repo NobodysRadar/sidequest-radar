@@ -1,45 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 10.12.2026, 11:53 Uhr
+# 🎮 Sidequest-Radar – Stand 10.12.2026, 15:02 Uhr
 
-Gesichtet: **140 GTA-6-Shorts** der letzten 24 Std. · Median 10.012 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **147 GTA-6-Shorts** der letzten 24 Std. · Median 8.914 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 15 | 14 | 366.400 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts (87.700) | `SKGzwSSbsQ0` |
-| 2 | 🌴 Vice City & Leonida | 11 | 9 | 277.474 | 😱Gangnam style🦶🏻 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral (88.848) | `KsLMozW4N4s` |
-| 3 | 🚗 Autos & Crashs | 14 | 13 | 274.682 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts (87.700) | `SKGzwSSbsQ0` |
-| 4 | 🧍 NPC-Reaktionen | 5 | 5 | 97.135 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts (87.700) | `SKGzwSSbsQ0` |
-| 5 | 🗺️ Orte & Geheimnisse | 8 | 8 | 48.501 | Which GTA 6 Picture Is Hidden? 😱 shorts gta6 gaming (13.173) | `nnWplkb98TY` |
-| 6 | 🔫 Waffen & Überfälle | 3 | 3 | 40.532 | Padre Aparece en GTA 6 (32.156) | `5ivUR4fiFts` |
-| 7 | 🚁 Flugzeuge & Helis | 4 | 4 | 25.654 | PLAYER HIT BY A PLANE LOGIC: GTA 6 vs. GTA 5! gta gta6 gta5 gaming gt… (9.680) | `hnrKkQzllwE` |
-| 8 | 🎱 Aktivitäten & Alltag | 5 | 5 | 25.066 | POV: You get caught at the GTA 6 "Club"... (10.074) | `9YCtEIHLQx4` |
+| 1 | 🧑 Jason & Lucia | 19 | 18 | 295.864 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts (95.332) | `SKGzwSSbsQ0` |
+| 2 | 🚗 Autos & Crashs | 14 | 14 | 233.989 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts (95.332) | `SKGzwSSbsQ0` |
+| 3 | 🌴 Vice City & Leonida | 8 | 8 | 212.189 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts (95.332) | `SKGzwSSbsQ0` |
+| 4 | 🧍 NPC-Reaktionen | 6 | 6 | 103.084 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts (95.332) | `SKGzwSSbsQ0` |
+| 5 | 🗺️ Orte & Geheimnisse | 6 | 6 | 50.404 | I Found Michael's House in GTA 6! (19.918) | `lpE9XDUbLck` |
+| 6 | 📱 Handy & Social Media | 5 | 5 | 37.728 | BROKE YOUR MOBILE PHONE FOR GTA VI💸😱 shorts ytshorts (27.884) | `L9_NZB__tU4` |
+| 7 | 🎱 Aktivitäten & Alltag | 3 | 3 | 19.209 | POV: You get caught at the GTA 6 "Club"... (9.335) | `9YCtEIHLQx4` |
+| 8 | 💥 Physik & Glitches | 3 | 3 | 9.534 | A COBRA MISTERIOSA DO GTA 6... (6.906) | `Pp7OvjYPZqI` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 尼克狐终于躲过了一劫 gta gta6 shorts | 261.276 | 21.9 | `YM3mILEJzeY` |
-| 我们来一起跳一个可爱的舞 gta gta6 shorts | 142.459 | 5.9 | `B6Hpc3SInL0` |
-| gta6 avengers shorts | 141.928 | 13.9 | `nP9KYcHRx1c` |
-| 想方设法过火海 gta gta6 shorts | 139.359 | 23.9 | `0Z3DcpXTJrY` |
-| gta gta6 shorts | 100.567 | 19.9 | `OeGtVBATDGY` |
+| 鲁米好害怕 gta gta6 shorts kpop | 684.774 | 3.0 | `qdkGAOjVbjM` |
+| 一起蹦蹦跳跳 gta gta6 shorts | 162.869 | 7.0 | `s8vk9pnj0ME` |
+| gta6 avengers shorts | 130.398 | 17.0 | `nP9KYcHRx1c` |
+| 我们来一起跳一个可爱的舞 gta gta6 shorts | 123.854 | 9.0 | `B6Hpc3SInL0` |
+| GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo | 99.052 | 23.9 | `Uot8RlLJBcU` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (10) · gaming (8) · trending (7) · viral (7) · vice (5) · city (5) · trend (4) · comedia (3) · style (3) · cuando (3)
+gtavi (10) · gaming (8) · viral (5) · moments (5) · which (4) · memes (4) · comedia (3) · city (3) · style (3) · trend (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 尼克狐终于躲过了一劫 gta gta6 shorts | 5.720.752 | 21.9 | 261.276 | `YM3mILEJzeY` |
-| 2 | 我们来一起跳一个可爱的舞 gta gta6 shorts | 839.901 | 5.9 | 142.459 | `B6Hpc3SInL0` |
-| 3 | gta6 avengers shorts | 1.971.596 | 13.9 | 141.928 | `nP9KYcHRx1c` |
-| 4 | 想方设法过火海 gta gta6 shorts | 3.329.045 | 23.9 | 139.359 | `0Z3DcpXTJrY` |
-| 5 | gta gta6 shorts | 2.000.429 | 19.9 | 100.567 | `OeGtVBATDGY` |
-| 6 | 😱Gangnam style🦶🏻 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.893.429 | 21.3 | 88.848 | `KsLMozW4N4s` |
-| 7 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts | 1.042.770 | 11.9 | 87.700 | `SKGzwSSbsQ0` |
-| 8 | gta6 avengers shorts | 1.216.526 | 14.9 | 81.677 | `WS8coo2a-X8` |
-| 9 | 好吓人的蓝房间 gta gta6 shorts | 637.295 | 7.9 | 80.808 | `-HfdlCLeoMI` |
-| 10 | Se va la luz jugando GTA 6🤣⚠️ comedia | 966.960 | 12.8 | 75.644 | `LqCGzQdA_t4` |
+| 1 | 鲁米好害怕 gta gta6 shorts kpop | 2.073.877 | 3.0 | 684.774 | `qdkGAOjVbjM` |
+| 2 | 一起蹦蹦跳跳 gta gta6 shorts | 1.145.637 | 7.0 | 162.869 | `s8vk9pnj0ME` |
+| 3 | gta6 avengers shorts | 2.221.107 | 17.0 | 130.398 | `nP9KYcHRx1c` |
+| 4 | 我们来一起跳一个可爱的舞 gta gta6 shorts | 1.119.320 | 9.0 | 123.854 | `B6Hpc3SInL0` |
+| 5 | GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo | 2.371.968 | 23.9 | 99.052 | `Uot8RlLJBcU` |
+| 6 | 一个一个跳出最美的舞蹈 gta gta6 shorts | 575.263 | 6.0 | 95.397 | `og-AsAQlo6w` |
+| 7 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 shorts | 1.433.028 | 15.0 | 95.332 | `SKGzwSSbsQ0` |
+| 8 | gta gta6 shorts | 2.140.769 | 23.0 | 92.942 | `OeGtVBATDGY` |
+| 9 | 他们又唱又跳好生厉害 gta gta6 shorts | 811.554 | 9.0 | 89.827 | `A1Hq5I2cJlE` |
+| 10 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 451.789 | 5.0 | 89.760 | `RRZXu2dXmp8` |
