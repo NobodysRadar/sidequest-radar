@@ -1,124 +1,135 @@
 {
- "stand_utc": "2026-12-11T08:02:15Z",
- "gesichtet": 149,
- "median_vph": 12562.9,
+ "stand_utc": "2026-12-11T10:52:11Z",
+ "gesichtet": 152,
+ "median_vph": 10283.55,
  "trends": [
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 21,
-   "channels": 21,
-   "vph_sum": 443439,
+   "theme": "🚗 Autos & Crashs",
+   "videos": 28,
+   "channels": 27,
+   "vph_sum": 388455,
    "top": {
-    "id": "JUGG-CtMa3Y",
-    "title": "Jugar GTA 6 o Tu NOVIA?🤣 comedia",
-    "vph": 109890.9
+    "id": "JGWXfyWvvdc",
+    "title": "【GTA6】善良な市民 ヒカキンのグラセフ6実況生配信 【Day6】〜手配度6を成し遂げる〜",
+    "vph": 43811.9
    }
   },
   {
-   "theme": "🚗 Autos & Crashs",
-   "videos": 20,
-   "channels": 19,
-   "vph_sum": 337999,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 15,
+   "channels": 15,
+   "vph_sum": 373617,
    "top": {
-    "id": "udHlax5W7JE",
-    "title": "Beer is All You Need to Rob a Store in GTA 6",
-    "vph": 105839.7
+    "id": "JUGG-CtMa3Y",
+    "title": "Jugar GTA 6 o Tu NOVIA?🤣 comedia",
+    "vph": 96019.1
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 14,
-   "channels": 13,
-   "vph_sum": 157895,
+   "videos": 12,
+   "channels": 11,
+   "vph_sum": 192421,
    "top": {
     "id": "v79JBNJzEz4",
     "title": "Gangnam style VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 45616.4
+    "vph": 49703.1
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 75318,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 70694,
    "top": {
     "id": "oemS1qeWLWg",
     "title": "GTA 6: Guess the Hidden Picture! 👀 Jason vs Lucia 💰 shorts gta6 gaming",
-    "vph": 50344.6
+    "vph": 52125.6
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 32117,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 32119,
    "top": {
     "id": "tAxbZbNBwn8",
     "title": "Rarely Seen Fail Cutscene In GTA 6 gta6 gtavi gtaonline",
-    "vph": 17483.7
+    "vph": 17234.3
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 30626,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 21701,
    "top": {
-    "id": "PkFwqC0t35E",
-    "title": "Ele tentou deixar a Lucia com ciúmes no GTA 6… e deu certo demais!",
-    "vph": 8455.5
+    "id": "qBqVz1bPZSU",
+    "title": "A Lucia arrumando confusão com a blogueira na academia do GTA 6 kkkkk…",
+    "vph": 7788.9
+   }
+  },
+  {
+   "theme": "🎱 Aktivitäten & Alltag",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 18260,
+   "top": {
+    "id": "cECD87asNEo",
+    "title": "Justice - Party Down From GTAVI: Original Score",
+    "vph": 7519.6
    }
   }
  ],
  "geruechte": [
   {
-   "id": "NFJV4jDU21I",
-   "title": "浴缸一起玩 gta gta6 shorts",
-   "views": 27658314,
-   "likes": 112534,
-   "comments": 12,
-   "hours": 23.5,
-   "vph": 1175457.5,
-   "themes": []
-  },
-  {
    "id": "SpWXHbbmehU",
    "title": "一起舞蹈没有烦恼 gta gta6 shorts",
-   "views": 2445735,
-   "likes": 15300,
-   "comments": 7,
-   "hours": 3.0,
-   "vph": 806331.4,
-   "themes": []
-  },
-  {
-   "id": "qdkGAOjVbjM",
-   "title": "鲁米好害怕 gta gta6 shorts kpop",
-   "views": 7711326,
-   "likes": 49371,
-   "comments": 14,
-   "hours": 21.0,
-   "vph": 366719.0,
+   "views": 6366420,
+   "likes": 24978,
+   "comments": 5,
+   "hours": 5.9,
+   "vph": 1085421.6,
    "themes": []
   },
   {
    "id": "62OD7z_2ryg",
    "title": "gta gta6 shorts",
-   "views": 3952679,
-   "likes": 17562,
-   "comments": 5,
-   "hours": 11.0,
-   "vph": 358263.4,
+   "views": 5364289,
+   "likes": 21758,
+   "comments": 7,
+   "hours": 13.9,
+   "vph": 386891.2,
    "themes": []
   },
   {
    "id": "Kt9KUrGEMIc",
    "title": "gta gta6 shorts",
-   "views": 4498526,
-   "likes": 19539,
-   "comments": 3,
-   "hours": 13.0,
-   "vph": 345321.9,
+   "views": 5713357,
+   "likes": 22329,
+   "comments": 4,
+   "hours": 15.9,
+   "vph": 360253.3,
+   "themes": []
+  },
+  {
+   "id": "qdkGAOjVbjM",
+   "title": "鲁米好害怕 gta gta6 shorts kpop",
+   "views": 7924610,
+   "likes": 50795,
+   "comments": 14,
+   "hours": 23.9,
+   "vph": 332128.0,
+   "themes": []
+  },
+  {
+   "id": "VlWLlnhauAo",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 2516177,
+   "likes": 17117,
+   "comments": 5,
+   "hours": 9.4,
+   "vph": 268739.4,
    "themes": []
   }
  ],
@@ -128,144 +139,144 @@
    11
   ],
   [
+   "moments",
+   10
+  ],
+  [
+   "ranking",
+   10
+  ],
+  [
    "gtavi",
    9
   ],
   [
-   "moments",
-   9
+   "part",
+   6
+  ],
+  [
+   "funniest",
+   6
   ],
   [
    "viral",
-   8
+   5
   ],
   [
-   "ranking",
-   7
+   "vice",
+   5
   ],
   [
-   "part",
+   "city",
    5
   ],
   [
    "comedy",
    5
-  ],
-  [
-   "city",
-   4
-  ],
-  [
-   "vice",
-   4
-  ],
-  [
-   "hulk",
-   4
   ]
  ],
  "top10": [
   {
-   "id": "NFJV4jDU21I",
-   "title": "浴缸一起玩 gta gta6 shorts",
-   "views": 27658314,
-   "likes": 112534,
-   "comments": 12,
-   "hours": 23.5,
-   "vph": 1175457.5,
-   "themes": []
-  },
-  {
    "id": "SpWXHbbmehU",
    "title": "一起舞蹈没有烦恼 gta gta6 shorts",
-   "views": 2445735,
-   "likes": 15300,
-   "comments": 7,
-   "hours": 3.0,
-   "vph": 806331.4,
-   "themes": []
-  },
-  {
-   "id": "qdkGAOjVbjM",
-   "title": "鲁米好害怕 gta gta6 shorts kpop",
-   "views": 7711326,
-   "likes": 49371,
-   "comments": 14,
-   "hours": 21.0,
-   "vph": 366719.0,
+   "views": 6366420,
+   "likes": 24978,
+   "comments": 5,
+   "hours": 5.9,
+   "vph": 1085421.6,
    "themes": []
   },
   {
    "id": "62OD7z_2ryg",
    "title": "gta gta6 shorts",
-   "views": 3952679,
-   "likes": 17562,
-   "comments": 5,
-   "hours": 11.0,
-   "vph": 358263.4,
+   "views": 5364289,
+   "likes": 21758,
+   "comments": 7,
+   "hours": 13.9,
+   "vph": 386891.2,
    "themes": []
   },
   {
    "id": "Kt9KUrGEMIc",
    "title": "gta gta6 shorts",
-   "views": 4498526,
-   "likes": 19539,
-   "comments": 3,
-   "hours": 13.0,
-   "vph": 345321.9,
+   "views": 5713357,
+   "likes": 22329,
+   "comments": 4,
+   "hours": 15.9,
+   "vph": 360253.3,
    "themes": []
   },
   {
-   "id": "PUWDMos4VAc",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 5110620,
-   "likes": 24422,
+   "id": "qdkGAOjVbjM",
+   "title": "鲁米好害怕 gta gta6 shorts kpop",
+   "views": 7924610,
+   "likes": 50795,
    "comments": 14,
-   "hours": 21.5,
-   "vph": 237585.4,
-   "themes": []
-  },
-  {
-   "id": "xeXHf9k6yQk",
-   "title": "来和小青蛙大兔子一起跳舞吧 gta gta6 shorts",
-   "views": 4349083,
-   "likes": 15421,
-   "comments": 5,
-   "hours": 19.0,
-   "vph": 228530.3,
+   "hours": 23.9,
+   "vph": 332128.0,
    "themes": []
   },
   {
    "id": "VlWLlnhauAo",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1395178,
-   "likes": 10813,
-   "comments": 3,
-   "hours": 6.5,
-   "vph": 213635.0,
+   "views": 2516177,
+   "likes": 17117,
+   "comments": 5,
+   "hours": 9.4,
+   "vph": 268739.4,
    "themes": []
   },
   {
-   "id": "RRZXu2dXmp8",
+   "id": "bU2PkNYrGdA",
+   "title": "gta gta6 shorts",
+   "views": 2078503,
+   "likes": 12780,
+   "comments": 6,
+   "hours": 18.9,
+   "vph": 110165.7,
+   "themes": []
+  },
+  {
+   "id": "cYuikfRDiPE",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 2727420,
-   "likes": 16920,
-   "comments": 12,
-   "hours": 23.0,
-   "vph": 118415.6,
+   "views": 522577,
+   "likes": 2575,
+   "comments": 2,
+   "hours": 5.4,
+   "vph": 97367.5,
    "themes": []
   },
   {
    "id": "JUGG-CtMa3Y",
    "title": "Jugar GTA 6 o Tu NOVIA?🤣 comedia",
-   "views": 1886594,
-   "likes": 22484,
-   "comments": 118,
-   "hours": 17.2,
-   "vph": 109890.9,
+   "views": 1920392,
+   "likes": 22636,
+   "comments": 119,
+   "hours": 20.0,
+   "vph": 96019.1,
    "themes": [
     "🧑 Jason & Lucia"
    ]
+  },
+  {
+   "id": "pWuIYM4DLII",
+   "title": "调皮的露西亚 gta gta6 shorts",
+   "views": 2171466,
+   "likes": 8349,
+   "comments": 3,
+   "hours": 23.9,
+   "vph": 90995.5,
+   "themes": []
+  },
+  {
+   "id": "OP1DAChfZ3o",
+   "title": "为什么要一直追她呀？ gta gta6 shorts",
+   "views": 667500,
+   "likes": 3333,
+   "comments": 7,
+   "hours": 7.4,
+   "vph": 90643.7,
+   "themes": []
   }
  ],
  "stoerungen": []

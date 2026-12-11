@@ -1,43 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 11.12.2026, 09:02 Uhr
+# 🎮 Sidequest-Radar – Stand 11.12.2026, 11:52 Uhr
 
-Gesichtet: **149 GTA-6-Shorts** der letzten 24 Std. · Median 12.563 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **152 GTA-6-Shorts** der letzten 24 Std. · Median 10.284 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 21 | 21 | 443.439 | Jugar GTA 6 o Tu NOVIA?🤣 comedia (109.891) | `JUGG-CtMa3Y` |
-| 2 | 🚗 Autos & Crashs | 20 | 19 | 337.999 | Beer is All You Need to Rob a Store in GTA 6 (105.840) | `udHlax5W7JE` |
-| 3 | 🌴 Vice City & Leonida | 14 | 13 | 157.895 | Gangnam style VICE CITY GTA 6 GAMEPLAY shorts viral (45.616) | `v79JBNJzEz4` |
-| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 75.318 | GTA 6: Guess the Hidden Picture! 👀 Jason vs Lucia 💰 shorts gta6 gaming (50.345) | `oemS1qeWLWg` |
-| 5 | 💥 Physik & Glitches | 4 | 4 | 32.117 | Rarely Seen Fail Cutscene In GTA 6 gta6 gtavi gtaonline (17.484) | `tAxbZbNBwn8` |
-| 6 | 🧍 NPC-Reaktionen | 5 | 5 | 30.626 | Ele tentou deixar a Lucia com ciúmes no GTA 6… e deu certo demais! (8.456) | `PkFwqC0t35E` |
+| 1 | 🚗 Autos & Crashs | 28 | 27 | 388.455 | 【GTA6】善良な市民 ヒカキンのグラセフ6実況生配信 【Day6】〜手配度6を成し遂げる〜 (43.812) | `JGWXfyWvvdc` |
+| 2 | 🧑 Jason & Lucia | 15 | 15 | 373.617 | Jugar GTA 6 o Tu NOVIA?🤣 comedia (96.019) | `JUGG-CtMa3Y` |
+| 3 | 🌴 Vice City & Leonida | 12 | 11 | 192.421 | Gangnam style VICE CITY GTA 6 GAMEPLAY shorts viral (49.703) | `v79JBNJzEz4` |
+| 4 | 🗺️ Orte & Geheimnisse | 6 | 6 | 70.694 | GTA 6: Guess the Hidden Picture! 👀 Jason vs Lucia 💰 shorts gta6 gaming (52.126) | `oemS1qeWLWg` |
+| 5 | 💥 Physik & Glitches | 5 | 5 | 32.119 | Rarely Seen Fail Cutscene In GTA 6 gta6 gtavi gtaonline (17.234) | `tAxbZbNBwn8` |
+| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 21.701 | A Lucia arrumando confusão com a blogueira na academia do GTA 6 kkkkk… (7.789) | `qBqVz1bPZSU` |
+| 7 | 🎱 Aktivitäten & Alltag | 4 | 4 | 18.260 | Justice - Party Down From GTAVI: Original Score (7.520) | `cECD87asNEo` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 浴缸一起玩 gta gta6 shorts | 1.175.458 | 23.5 | `NFJV4jDU21I` |
-| 一起舞蹈没有烦恼 gta gta6 shorts | 806.331 | 3.0 | `SpWXHbbmehU` |
-| 鲁米好害怕 gta gta6 shorts kpop | 366.719 | 21.0 | `qdkGAOjVbjM` |
-| gta gta6 shorts | 358.263 | 11.0 | `62OD7z_2ryg` |
-| gta gta6 shorts | 345.322 | 13.0 | `Kt9KUrGEMIc` |
+| 一起舞蹈没有烦恼 gta gta6 shorts | 1.085.422 | 5.9 | `SpWXHbbmehU` |
+| gta gta6 shorts | 386.891 | 13.9 | `62OD7z_2ryg` |
+| gta gta6 shorts | 360.253 | 15.9 | `Kt9KUrGEMIc` |
+| 鲁米好害怕 gta gta6 shorts kpop | 332.128 | 23.9 | `qdkGAOjVbjM` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 268.739 | 9.4 | `VlWLlnhauAo` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gaming (11) · gtavi (9) · moments (9) · viral (8) · ranking (7) · part (5) · comedy (5) · city (4) · vice (4) · hulk (4)
+gaming (11) · moments (10) · ranking (10) · gtavi (9) · part (6) · funniest (6) · viral (5) · vice (5) · city (5) · comedy (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 浴缸一起玩 gta gta6 shorts | 27.658.314 | 23.5 | 1.175.458 | `NFJV4jDU21I` |
-| 2 | 一起舞蹈没有烦恼 gta gta6 shorts | 2.445.735 | 3.0 | 806.331 | `SpWXHbbmehU` |
-| 3 | 鲁米好害怕 gta gta6 shorts kpop | 7.711.326 | 21.0 | 366.719 | `qdkGAOjVbjM` |
-| 4 | gta gta6 shorts | 3.952.679 | 11.0 | 358.263 | `62OD7z_2ryg` |
-| 5 | gta gta6 shorts | 4.498.526 | 13.0 | 345.322 | `Kt9KUrGEMIc` |
-| 6 | GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 5.110.620 | 21.5 | 237.585 | `PUWDMos4VAc` |
-| 7 | 来和小青蛙大兔子一起跳舞吧 gta gta6 shorts | 4.349.083 | 19.0 | 228.530 | `xeXHf9k6yQk` |
-| 8 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.395.178 | 6.5 | 213.635 | `VlWLlnhauAo` |
-| 9 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.727.420 | 23.0 | 118.416 | `RRZXu2dXmp8` |
-| 10 | Jugar GTA 6 o Tu NOVIA?🤣 comedia | 1.886.594 | 17.2 | 109.891 | `JUGG-CtMa3Y` |
+| 1 | 一起舞蹈没有烦恼 gta gta6 shorts | 6.366.420 | 5.9 | 1.085.422 | `SpWXHbbmehU` |
+| 2 | gta gta6 shorts | 5.364.289 | 13.9 | 386.891 | `62OD7z_2ryg` |
+| 3 | gta gta6 shorts | 5.713.357 | 15.9 | 360.253 | `Kt9KUrGEMIc` |
+| 4 | 鲁米好害怕 gta gta6 shorts kpop | 7.924.610 | 23.9 | 332.128 | `qdkGAOjVbjM` |
+| 5 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.516.177 | 9.4 | 268.739 | `VlWLlnhauAo` |
+| 6 | gta gta6 shorts | 2.078.503 | 18.9 | 110.166 | `bU2PkNYrGdA` |
+| 7 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 522.577 | 5.4 | 97.368 | `cYuikfRDiPE` |
+| 8 | Jugar GTA 6 o Tu NOVIA?🤣 comedia | 1.920.392 | 20.0 | 96.019 | `JUGG-CtMa3Y` |
+| 9 | 调皮的露西亚 gta gta6 shorts | 2.171.466 | 23.9 | 90.996 | `pWuIYM4DLII` |
+| 10 | 为什么要一直追她呀？ gta gta6 shorts | 667.500 | 7.4 | 90.644 | `OP1DAChfZ3o` |
