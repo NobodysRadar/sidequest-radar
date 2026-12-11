@@ -1,94 +1,72 @@
 {
- "stand_utc": "2026-12-11T04:51:06Z",
- "gesichtet": 154,
- "median_vph": 11642.3,
+ "stand_utc": "2026-12-11T08:02:15Z",
+ "gesichtet": 149,
+ "median_vph": 12562.9,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 16,
-   "channels": 16,
-   "vph_sum": 378455,
+   "videos": 21,
+   "channels": 21,
+   "vph_sum": 443439,
    "top": {
     "id": "JUGG-CtMa3Y",
     "title": "Jugar GTA 6 o Tu NOVIA?🤣 comedia",
-    "vph": 124471.2
+    "vph": 109890.9
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 25,
-   "channels": 24,
-   "vph_sum": 340984,
+   "videos": 20,
+   "channels": 19,
+   "vph_sum": 337999,
    "top": {
     "id": "udHlax5W7JE",
     "title": "Beer is All You Need to Rob a Store in GTA 6",
-    "vph": 97082.2
+    "vph": 105839.7
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 95099,
+   "videos": 14,
+   "channels": 13,
+   "vph_sum": 157895,
    "top": {
-    "id": "v8T4AaH-GD0",
-    "title": "Gangnam style🦶🏻Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 34868.4
+    "id": "v79JBNJzEz4",
+    "title": "Gangnam style VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 45616.4
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 9,
+   "videos": 8,
    "channels": 8,
-   "vph_sum": 65439,
+   "vph_sum": 75318,
    "top": {
     "id": "oemS1qeWLWg",
     "title": "GTA 6: Guess the Hidden Picture! 👀 Jason vs Lucia 💰 shorts gta6 gaming",
-    "vph": 41418.3
-   }
-  },
-  {
-   "theme": "🐊 Tiere & Natur",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 48143,
-   "top": {
-    "id": "MRQRWZc0q2Q",
-    "title": "Kegunaan Uang di GTA San Andreas vs GTA 5 vs GTA 6 🤣",
-    "vph": 36187.2
-   }
-  },
-  {
-   "theme": "📱 Handy & Social Media",
-   "videos": 4,
-   "channels": 3,
-   "vph_sum": 44440,
-   "top": {
-    "id": "L9_NZB__tU4",
-    "title": "BROKE YOUR MOBILE PHONE FOR GTA VI💸😱 shorts ytshorts",
-    "vph": 28723.5
+    "vph": 50344.6
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 7,
-   "channels": 6,
-   "vph_sum": 34994,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 32117,
    "top": {
     "id": "tAxbZbNBwn8",
     "title": "Rarely Seen Fail Cutscene In GTA 6 gta6 gtavi gtaonline",
-    "vph": 18551.9
+    "vph": 17483.7
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 19226,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 30626,
    "top": {
     "id": "PkFwqC0t35E",
     "title": "Ele tentou deixar a Lucia com ciúmes no GTA 6… e deu certo demais!",
-    "vph": 8840.7
+    "vph": 8455.5
    }
   }
  ],
@@ -96,93 +74,93 @@
   {
    "id": "NFJV4jDU21I",
    "title": "浴缸一起玩 gta gta6 shorts",
-   "views": 24056823,
-   "likes": 99690,
-   "comments": 10,
-   "hours": 20.3,
-   "vph": 1182499.2,
+   "views": 27658314,
+   "likes": 112534,
+   "comments": 12,
+   "hours": 23.5,
+   "vph": 1175457.5,
+   "themes": []
+  },
+  {
+   "id": "SpWXHbbmehU",
+   "title": "一起舞蹈没有烦恼 gta gta6 shorts",
+   "views": 2445735,
+   "likes": 15300,
+   "comments": 7,
+   "hours": 3.0,
+   "vph": 806331.4,
    "themes": []
   },
   {
    "id": "qdkGAOjVbjM",
    "title": "鲁米好害怕 gta gta6 shorts kpop",
-   "views": 7390666,
-   "likes": 48131,
+   "views": 7711326,
+   "likes": 49371,
    "comments": 14,
-   "hours": 17.8,
-   "vph": 414226.1,
-   "themes": []
-  },
-  {
-   "id": "PUWDMos4VAc",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 4522985,
-   "likes": 22094,
-   "comments": 14,
-   "hours": 18.3,
-   "vph": 246822.0,
-   "themes": []
-  },
-  {
-   "id": "Kt9KUrGEMIc",
-   "title": "gta gta6 shorts",
-   "views": 2291998,
-   "likes": 14125,
-   "comments": 3,
-   "hours": 9.8,
-   "vph": 232896.5,
+   "hours": 21.0,
+   "vph": 366719.0,
    "themes": []
   },
   {
    "id": "62OD7z_2ryg",
    "title": "gta gta6 shorts",
-   "views": 1733030,
-   "likes": 11924,
+   "views": 3952679,
+   "likes": 17562,
    "comments": 5,
-   "hours": 7.8,
-   "vph": 220849.6,
+   "hours": 11.0,
+   "vph": 358263.4,
+   "themes": []
+  },
+  {
+   "id": "Kt9KUrGEMIc",
+   "title": "gta gta6 shorts",
+   "views": 4498526,
+   "likes": 19539,
+   "comments": 3,
+   "hours": 13.0,
+   "vph": 345321.9,
    "themes": []
   }
  ],
  "woerter": [
   [
    "gaming",
-   9
-  ],
-  [
-   "comedy",
-   8
+   11
   ],
   [
    "gtavi",
-   7
-  ],
-  [
-   "spiderman",
-   6
+   9
   ],
   [
    "moments",
-   6
+   9
   ],
   [
    "viral",
+   8
+  ],
+  [
+   "ranking",
+   7
+  ],
+  [
+   "part",
    5
   ],
   [
-   "trending",
+   "comedy",
+   5
+  ],
+  [
+   "city",
    4
   ],
   [
-   "grandtheftauto",
+   "vice",
    4
   ],
   [
-   "shortsfeed",
-   4
-  ],
-  [
-   "free",
+   "hulk",
    4
   ]
  ],
@@ -190,104 +168,104 @@
   {
    "id": "NFJV4jDU21I",
    "title": "浴缸一起玩 gta gta6 shorts",
-   "views": 24056823,
-   "likes": 99690,
-   "comments": 10,
-   "hours": 20.3,
-   "vph": 1182499.2,
+   "views": 27658314,
+   "likes": 112534,
+   "comments": 12,
+   "hours": 23.5,
+   "vph": 1175457.5,
+   "themes": []
+  },
+  {
+   "id": "SpWXHbbmehU",
+   "title": "一起舞蹈没有烦恼 gta gta6 shorts",
+   "views": 2445735,
+   "likes": 15300,
+   "comments": 7,
+   "hours": 3.0,
+   "vph": 806331.4,
    "themes": []
   },
   {
    "id": "qdkGAOjVbjM",
    "title": "鲁米好害怕 gta gta6 shorts kpop",
-   "views": 7390666,
-   "likes": 48131,
+   "views": 7711326,
+   "likes": 49371,
    "comments": 14,
-   "hours": 17.8,
-   "vph": 414226.1,
-   "themes": []
-  },
-  {
-   "id": "PUWDMos4VAc",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 4522985,
-   "likes": 22094,
-   "comments": 14,
-   "hours": 18.3,
-   "vph": 246822.0,
-   "themes": []
-  },
-  {
-   "id": "Kt9KUrGEMIc",
-   "title": "gta gta6 shorts",
-   "views": 2291998,
-   "likes": 14125,
-   "comments": 3,
-   "hours": 9.8,
-   "vph": 232896.5,
+   "hours": 21.0,
+   "vph": 366719.0,
    "themes": []
   },
   {
    "id": "62OD7z_2ryg",
    "title": "gta gta6 shorts",
-   "views": 1733030,
-   "likes": 11924,
+   "views": 3952679,
+   "likes": 17562,
    "comments": 5,
-   "hours": 7.8,
-   "vph": 220849.6,
+   "hours": 11.0,
+   "vph": 358263.4,
    "themes": []
   },
   {
-   "id": "og-AsAQlo6w",
-   "title": "一个一个跳出最美的舞蹈 gta gta6 shorts",
-   "views": 4552797,
-   "likes": 22022,
-   "comments": 6,
-   "hours": 20.8,
-   "vph": 218424.8,
+   "id": "Kt9KUrGEMIc",
+   "title": "gta gta6 shorts",
+   "views": 4498526,
+   "likes": 19539,
+   "comments": 3,
+   "hours": 13.0,
+   "vph": 345321.9,
+   "themes": []
+  },
+  {
+   "id": "PUWDMos4VAc",
+   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
+   "views": 5110620,
+   "likes": 24422,
+   "comments": 14,
+   "hours": 21.5,
+   "vph": 237585.4,
    "themes": []
   },
   {
    "id": "xeXHf9k6yQk",
    "title": "来和小青蛙大兔子一起跳舞吧 gta gta6 shorts",
-   "views": 3386944,
-   "likes": 13251,
-   "comments": 4,
-   "hours": 15.8,
-   "vph": 213756.3,
+   "views": 4349083,
+   "likes": 15421,
+   "comments": 5,
+   "hours": 19.0,
+   "vph": 228530.3,
+   "themes": []
+  },
+  {
+   "id": "VlWLlnhauAo",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 1395178,
+   "likes": 10813,
+   "comments": 3,
+   "hours": 6.5,
+   "vph": 213635.0,
+   "themes": []
+  },
+  {
+   "id": "RRZXu2dXmp8",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 2727420,
+   "likes": 16920,
+   "comments": 12,
+   "hours": 23.0,
+   "vph": 118415.6,
    "themes": []
   },
   {
    "id": "JUGG-CtMa3Y",
    "title": "Jugar GTA 6 o Tu NOVIA?🤣 comedia",
-   "views": 1740369,
-   "likes": 21963,
-   "comments": 116,
-   "hours": 14.0,
-   "vph": 124471.2,
+   "views": 1886594,
+   "likes": 22484,
+   "comments": 118,
+   "hours": 17.2,
+   "vph": 109890.9,
    "themes": [
     "🧑 Jason & Lucia"
    ]
-  },
-  {
-   "id": "bU2PkNYrGdA",
-   "title": "gta gta6 shorts",
-   "views": 1408883,
-   "likes": 9049,
-   "comments": 4,
-   "hours": 12.8,
-   "vph": 109648.8,
-   "themes": []
-  },
-  {
-   "id": "s8vk9pnj0ME",
-   "title": "一起蹦蹦跳跳 gta gta6 shorts",
-   "views": 2381761,
-   "likes": 10227,
-   "comments": 4,
-   "hours": 21.8,
-   "vph": 109016.7,
-   "themes": []
   }
  ],
  "stoerungen": []
