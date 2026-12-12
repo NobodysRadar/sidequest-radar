@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-11T22:17:49Z",
- "gesichtet": 144,
- "median_vph": 15739.2,
+ "stand_utc": "2026-12-12T01:52:44Z",
+ "gesichtet": 137,
+ "median_vph": 17714.6,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
    "videos": 20,
    "channels": 20,
-   "vph_sum": 531728,
+   "vph_sum": 549920,
    "top": {
     "id": "Mho12G7uIs0",
     "title": "Cuando Tú Primo Juega GTA 6🤣 comedia",
-    "vph": 91976.9
+    "vph": 103755.1
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 24,
-   "channels": 22,
-   "vph_sum": 457441,
+   "videos": 21,
+   "channels": 20,
+   "vph_sum": 357372,
    "top": {
     "id": "2LW9sd644d0",
     "title": "GTA 6 vs GTA 5 😱 Who Wins This Crazy Challenge?",
-    "vph": 106054.8
+    "vph": 90259.5
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 14,
-   "channels": 13,
-   "vph_sum": 322142,
+   "videos": 16,
+   "channels": 16,
+   "vph_sum": 322754,
    "top": {
     "id": "H2dCt11_3e8",
     "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 44101.3
+    "vph": 40554.3
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 94728,
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 114819,
    "top": {
     "id": "JzPIwTpxoaw",
     "title": "EL NUEVO NPC DEL GTA VI 😂 barcelona realmadrid argentina bocajuniors …",
-    "vph": 66527.9
+    "vph": 88658.8
    }
   },
   {
    "theme": "🎱 Aktivitäten & Alltag",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 72279,
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 72357,
    "top": {
     "id": "Bf9fLmnpA8w",
     "title": "Choose correct! in GTA 6 Lucia x Jason Duval gym gta6 shorts",
-    "vph": 45260.1
-   }
-  },
-  {
-   "theme": "🚤 Boote & Wasser",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 62087,
-   "top": {
-    "id": "3CbNSH_SBO8",
-    "title": "GTA 6 – Lucia Actress Manni L. Perez WINS Best Performance! (The Game…",
-    "vph": 33987.6
+    "vph": 49893.9
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 48624,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 58899,
    "top": {
-    "id": "06-Gb26K6kk",
-    "title": "Hulk Vs Flash 🔥 Epic Battle gta gta6 gtav shorts",
-    "vph": 21501.9
+    "id": "EYzGg86siyE",
+    "title": "3 Weird Ways to Get Secret Rewards in GTA 6 gta gta6 gtavi",
+    "vph": 29219.7
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 45296,
+   "top": {
+    "id": "3CbNSH_SBO8",
+    "title": "GTA 6 – Lucia Actress Manni L. Perez WINS Best Performance! (The Game…",
+    "vph": 36320.7
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 11534,
+   "top": {
+    "id": "AkE69Z03_0E",
+    "title": "Táta vs. policejní Lambo z GTA 6: zapadlo v závěji… a Škodovka ho vyt…",
+    "vph": 3520.9
    }
   }
  ],
@@ -85,90 +96,90 @@
   {
    "id": "GiNAq2i68ZI",
    "title": "gta gta6 shorts",
-   "views": 4704489,
-   "likes": 19192,
+   "views": 5170797,
+   "likes": 20635,
    "comments": 10,
-   "hours": 8.3,
-   "vph": 567426.3,
+   "hours": 11.9,
+   "vph": 435510.2,
    "themes": []
   },
   {
    "id": "SpWXHbbmehU",
    "title": "一起舞蹈没有烦恼 gta gta6 shorts",
-   "views": 8333304,
-   "likes": 29896,
-   "comments": 7,
-   "hours": 17.3,
-   "vph": 481900.2,
+   "views": 8463444,
+   "likes": 30439,
+   "comments": 8,
+   "hours": 20.9,
+   "vph": 405441.6,
    "themes": []
   },
   {
    "id": "9qtPwxENJRw",
    "title": "变身美人鱼 gta gta6 shorts",
-   "views": 4841371,
-   "likes": 35806,
-   "comments": 10,
-   "hours": 15.3,
-   "vph": 316548.3,
-   "themes": []
-  },
-  {
-   "id": "VlWLlnhauAo",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 5815307,
-   "likes": 34836,
-   "comments": 6,
-   "hours": 20.8,
-   "vph": 279715.3,
+   "views": 5603377,
+   "likes": 45399,
+   "comments": 12,
+   "hours": 18.9,
+   "vph": 296847.3,
    "themes": []
   },
   {
    "id": "FhpIRngD3jo",
    "title": "gta gta6 shorts",
-   "views": 2086671,
-   "likes": 6795,
-   "comments": 1,
-   "hours": 9.3,
-   "vph": 224612.5,
+   "views": 2168139,
+   "likes": 7010,
+   "comments": 2,
+   "hours": 12.9,
+   "vph": 168436.7,
+   "themes": []
+  },
+  {
+   "id": "KcpcEN735S4",
+   "title": "Coolest ending in gta 6!❤️‍🩹😭 shorts gta5 gta gta6",
+   "views": 1838487,
+   "likes": 0,
+   "comments": 206,
+   "hours": 14.9,
+   "vph": 123723.6,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "wins",
-   8
-  ],
-  [
-   "gaming",
-   8
-  ],
-  [
-   "comedy",
-   8
-  ],
-  [
-   "performance",
-   7
-  ],
-  [
    "viral",
-   7
-  ],
-  [
-   "spiderman",
-   6
+   10
   ],
   [
    "style",
+   8
+  ],
+  [
+   "city",
+   7
+  ],
+  [
+   "gangnam",
+   7
+  ],
+  [
+   "vice",
+   7
+  ],
+  [
+   "comedy",
+   7
+  ],
+  [
+   "wins",
    6
   ],
   [
-   "perez",
-   5
+   "trend",
+   6
   ],
   [
-   "manni",
-   5
+   "gaming",
+   6
   ],
   [
    "gtavi",
@@ -179,105 +190,107 @@
   {
    "id": "GiNAq2i68ZI",
    "title": "gta gta6 shorts",
-   "views": 4704489,
-   "likes": 19192,
+   "views": 5170797,
+   "likes": 20635,
    "comments": 10,
-   "hours": 8.3,
-   "vph": 567426.3,
+   "hours": 11.9,
+   "vph": 435510.2,
    "themes": []
   },
   {
    "id": "SpWXHbbmehU",
    "title": "一起舞蹈没有烦恼 gta gta6 shorts",
-   "views": 8333304,
-   "likes": 29896,
-   "comments": 7,
-   "hours": 17.3,
-   "vph": 481900.2,
+   "views": 8463444,
+   "likes": 30439,
+   "comments": 8,
+   "hours": 20.9,
+   "vph": 405441.6,
    "themes": []
   },
   {
    "id": "9qtPwxENJRw",
    "title": "变身美人鱼 gta gta6 shorts",
-   "views": 4841371,
-   "likes": 35806,
-   "comments": 10,
-   "hours": 15.3,
-   "vph": 316548.3,
-   "themes": []
-  },
-  {
-   "id": "VlWLlnhauAo",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 5815307,
-   "likes": 34836,
-   "comments": 6,
-   "hours": 20.8,
-   "vph": 279715.3,
+   "views": 5603377,
+   "likes": 45399,
+   "comments": 12,
+   "hours": 18.9,
+   "vph": 296847.3,
    "themes": []
   },
   {
    "id": "FhpIRngD3jo",
    "title": "gta gta6 shorts",
-   "views": 2086671,
-   "likes": 6795,
-   "comments": 1,
-   "hours": 9.3,
-   "vph": 224612.5,
+   "views": 2168139,
+   "likes": 7010,
+   "comments": 2,
+   "hours": 12.9,
+   "vph": 168436.7,
    "themes": []
   },
   {
    "id": "KcpcEN735S4",
    "title": "Coolest ending in gta 6!❤️‍🩹😭 shorts gta5 gta gta6",
-   "views": 1332886,
+   "views": 1838487,
    "likes": 0,
-   "comments": 143,
-   "hours": 11.3,
-   "vph": 118188.9,
+   "comments": 206,
+   "hours": 14.9,
+   "vph": 123723.6,
    "themes": []
-  },
-  {
-   "id": "hVn4olq_BUE",
-   "title": "到处找什么呢？ gta gta6 shorts kpop",
-   "views": 1391814,
-   "likes": 8339,
-   "comments": 4,
-   "hours": 11.8,
-   "vph": 118002.2,
-   "themes": []
-  },
-  {
-   "id": "2LW9sd644d0",
-   "title": "GTA 6 vs GTA 5 😱 Who Wins This Crazy Challenge?",
-   "views": 1720277,
-   "likes": 5211,
-   "comments": 12,
-   "hours": 16.2,
-   "vph": 106054.8,
-   "themes": [
-    "🚗 Autos & Crashs"
-   ]
   },
   {
    "id": "Mho12G7uIs0",
    "title": "Cuando Tú Primo Juega GTA 6🤣 comedia",
-   "views": 454272,
-   "likes": 9734,
-   "comments": 48,
-   "hours": 4.9,
-   "vph": 91976.9,
+   "views": 884099,
+   "likes": 16336,
+   "comments": 74,
+   "hours": 8.5,
+   "vph": 103755.1,
    "themes": [
     "🧑 Jason & Lucia"
    ]
   },
   {
-   "id": "Pgy7ox-B7Og",
-   "title": "Big Smouk Hurry up! Please! Animation Funny gta6 shorts funny animati…",
-   "views": 1059573,
-   "likes": 2922,
-   "comments": 1,
-   "hours": 11.5,
-   "vph": 91803.4,
+   "id": "hVn4olq_BUE",
+   "title": "到处找什么呢？ gta gta6 shorts kpop",
+   "views": 1477879,
+   "likes": 9038,
+   "comments": 4,
+   "hours": 15.4,
+   "vph": 96110.6,
+   "themes": []
+  },
+  {
+   "id": "2LW9sd644d0",
+   "title": "GTA 6 vs GTA 5 😱 Who Wins This Crazy Challenge?",
+   "views": 1787380,
+   "likes": 5405,
+   "comments": 12,
+   "hours": 19.8,
+   "vph": 90259.5,
+   "themes": [
+    "🚗 Autos & Crashs"
+   ]
+  },
+  {
+   "id": "JzPIwTpxoaw",
+   "title": "EL NUEVO NPC DEL GTA VI 😂 barcelona realmadrid argentina bocajuniors …",
+   "views": 1126303,
+   "likes": 25686,
+   "comments": 439,
+   "hours": 12.7,
+   "vph": 88658.8,
+   "themes": [
+    "🧍 NPC-Reaktionen"
+   ]
+  },
+  {
+   "id": "XLljF8nu-Ag",
+   "title": "gta gta6 shorts",
+   "views": 585230,
+   "likes": 2967,
+   "comments": 2,
+   "hours": 6.9,
+   "vph": 85146.1,
    "themes": []
   }
  ],
