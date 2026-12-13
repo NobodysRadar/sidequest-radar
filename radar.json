@@ -1,94 +1,105 @@
 {
- "stand_utc": "2026-12-13T05:02:43Z",
- "gesichtet": 144,
- "median_vph": 11449.55,
+ "stand_utc": "2026-12-13T08:12:18Z",
+ "gesichtet": 138,
+ "median_vph": 13432.75,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 21,
-   "channels": 19,
-   "vph_sum": 1298433,
+   "videos": 19,
+   "channels": 16,
+   "vph_sum": 1575018,
    "top": {
     "id": "TjY5HC52pBU",
     "title": "Choose correct! Orange or Blue? GTA 6 Jason X Lucia 🧡💙 gta6 shorts gta",
-    "vph": 724444.8
+    "vph": 971029.2
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 20,
-   "channels": 19,
-   "vph_sum": 564008,
+   "videos": 13,
+   "channels": 13,
+   "vph_sum": 452177,
    "top": {
     "id": "29NtfHstYlM",
     "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 115244.3
+    "vph": 113886.7
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 151863,
+   "videos": 16,
+   "channels": 16,
+   "vph_sum": 311077,
    "top": {
-    "id": "Vm9cqmiJOk8",
-    "title": "GTA 4 e GTA 5 Humilhando GTA 6 ao mesmo tempo...🤯🔥 gta gta5 gta6",
-    "vph": 50674.0
+    "id": "5wYV1aAnQo0",
+    "title": "This Glitch Lets You Own Any Vehicle in GTA 6 gta6 gtavi gaming shorts",
+    "vph": 64367.8
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 118122,
+   "top": {
+    "id": "5wYV1aAnQo0",
+    "title": "This Glitch Lets You Own Any Vehicle in GTA 6 gta6 gtavi gaming shorts",
+    "vph": 64367.8
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 114172,
+   "top": {
+    "id": "lJ6c0fjqFuo",
+    "title": "Trevor’s Reaction to Everyone Leaving GTA 5 for GTA 6 😭💔 shorts",
+    "vph": 40510.0
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 11,
-   "channels": 9,
-   "vph_sum": 92590,
+   "videos": 10,
+   "channels": 8,
+   "vph_sum": 94464,
    "top": {
-    "id": "h7cU8Chk_Mg",
-    "title": "Sonny Forelli's Grave in GTA 6? - GTA VI Easter Eggs",
-    "vph": 18578.8
+    "id": "jCw0CPBnlJE",
+    "title": "Jason found Tommy's coffin in GTA VI",
+    "vph": 19517.3
    }
   },
   {
    "theme": "🔫 Waffen & Überfälle",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 61581,
+   "vph_sum": 91687,
    "top": {
     "id": "fKLGFkgO8ZA",
     "title": "Beer is All You Need to Rob a Store in GTA 6",
-    "vph": 42490.4
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 47457,
-   "top": {
-    "id": "Tsb4qhhUvpw",
-    "title": "Coitados Dos NPCs Do GTA 6",
-    "vph": 12225.4
-   }
-  },
-  {
-   "theme": "📱 Handy & Social Media",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 40178,
-   "top": {
-    "id": "nHJKxC5AC2w",
-    "title": "FANS ZELDA NGAMUK KE GTA 6😹 gta6 gameoftheyear ps5 games gta gtavi th…",
-    "vph": 12060.1
+    "vph": 44895.5
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 8,
-   "channels": 7,
-   "vph_sum": 26771,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 84025,
    "top": {
-    "id": "nHJKxC5AC2w",
-    "title": "FANS ZELDA NGAMUK KE GTA 6😹 gta6 gameoftheyear ps5 games gta gtavi th…",
-    "vph": 12060.1
+    "id": "5wYV1aAnQo0",
+    "title": "This Glitch Lets You Own Any Vehicle in GTA 6 gta6 gtavi gaming shorts",
+    "vph": 64367.8
+   }
+  },
+  {
+   "theme": "🐊 Tiere & Natur",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 33448,
+   "top": {
+    "id": "hURMWeCYm68",
+    "title": "Garasi di GTA San Andreas vs GTA 5 vs GTA 6 🤣",
+    "vph": 19807.7
    }
   }
  ],
@@ -96,179 +107,187 @@
   {
    "id": "H1upiqRme6w",
    "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 16979982,
-   "likes": 82200,
-   "comments": 36,
-   "hours": 18.5,
-   "vph": 916838.2,
+   "views": 18991866,
+   "likes": 89125,
+   "comments": 40,
+   "hours": 21.7,
+   "vph": 876012.2,
    "themes": []
   },
   {
    "id": "W1RBpMIMHhY",
    "title": "不如跳舞 gta gta6 shorts",
-   "views": 12519515,
-   "likes": 43832,
-   "comments": 17,
-   "hours": 20.0,
-   "vph": 624834.2,
+   "views": 13180649,
+   "likes": 45524,
+   "comments": 19,
+   "hours": 23.2,
+   "vph": 568222.1,
    "themes": []
   },
   {
    "id": "E_gbT9Hv6BQ",
    "title": "鲁米太害怕了 gta gta6 shorts kpop",
-   "views": 3742326,
-   "likes": 25465,
-   "comments": 16,
-   "hours": 18.0,
-   "vph": 207418.7,
+   "views": 4741628,
+   "likes": 30652,
+   "comments": 17,
+   "hours": 21.2,
+   "vph": 223639.2,
+   "themes": []
+  },
+  {
+   "id": "jAl2y04UP_4",
+   "title": "危险危险，远离危险 gta gta6 shorts",
+   "views": 1012982,
+   "likes": 6813,
+   "comments": 1,
+   "hours": 5.2,
+   "vph": 194734.8,
    "themes": []
   },
   {
    "id": "8pQlpek5fwc",
    "title": "gta gta6 shorts",
-   "views": 2377711,
-   "likes": 9916,
+   "views": 2655346,
+   "likes": 10725,
    "comments": 2,
-   "hours": 15.0,
-   "vph": 158061.7,
-   "themes": []
-  },
-  {
-   "id": "KawA2qogX64",
-   "title": "模仿大赛 gta gta6 shorts",
-   "views": 2177887,
-   "likes": 9603,
-   "comments": 1,
-   "hours": 17.0,
-   "vph": 127790.4,
+   "hours": 18.2,
+   "vph": 145876.6,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "viral",
-   14
-  ],
-  [
    "vice",
-   14
-  ],
-  [
-   "city",
-   13
-  ],
-  [
-   "gangnam",
-   11
-  ],
-  [
-   "trend",
-   10
-  ],
-  [
-   "gtavi",
    9
   ],
   [
-   "style",
+   "city",
    8
+  ],
+  [
+   "viral",
+   8
+  ],
+  [
+   "gtavi",
+   8
+  ],
+  [
+   "gaming",
+   6
   ],
   [
    "moments",
    6
   ],
   [
-   "funniest",
-   6
+   "gangnam",
+   5
+  ],
+  [
+   "trend",
+   5
   ],
   [
    "ranking",
    5
+  ],
+  [
+   "ending",
+   4
   ]
  ],
  "top10": [
   {
-   "id": "H1upiqRme6w",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 16979982,
-   "likes": 82200,
-   "comments": 36,
-   "hours": 18.5,
-   "vph": 916838.2,
-   "themes": []
-  },
-  {
    "id": "TjY5HC52pBU",
    "title": "Choose correct! Orange or Blue? GTA 6 Jason X Lucia 🧡💙 gta6 shorts gta",
-   "views": 10893748,
-   "likes": 119935,
-   "comments": 15743,
-   "hours": 15.0,
-   "vph": 724444.8,
+   "views": 17669946,
+   "likes": 173352,
+   "comments": 22273,
+   "hours": 18.2,
+   "vph": 971029.2,
    "themes": [
     "🧑 Jason & Lucia"
    ]
   },
   {
+   "id": "H1upiqRme6w",
+   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
+   "views": 18991866,
+   "likes": 89125,
+   "comments": 40,
+   "hours": 21.7,
+   "vph": 876012.2,
+   "themes": []
+  },
+  {
    "id": "W1RBpMIMHhY",
    "title": "不如跳舞 gta gta6 shorts",
-   "views": 12519515,
-   "likes": 43832,
-   "comments": 17,
-   "hours": 20.0,
-   "vph": 624834.2,
+   "views": 13180649,
+   "likes": 45524,
+   "comments": 19,
+   "hours": 23.2,
+   "vph": 568222.1,
    "themes": []
   },
   {
    "id": "E_gbT9Hv6BQ",
    "title": "鲁米太害怕了 gta gta6 shorts kpop",
-   "views": 3742326,
-   "likes": 25465,
-   "comments": 16,
-   "hours": 18.0,
-   "vph": 207418.7,
+   "views": 4741628,
+   "likes": 30652,
+   "comments": 17,
+   "hours": 21.2,
+   "vph": 223639.2,
+   "themes": []
+  },
+  {
+   "id": "jAl2y04UP_4",
+   "title": "危险危险，远离危险 gta gta6 shorts",
+   "views": 1012982,
+   "likes": 6813,
+   "comments": 1,
+   "hours": 5.2,
+   "vph": 194734.8,
    "themes": []
   },
   {
    "id": "8pQlpek5fwc",
    "title": "gta gta6 shorts",
-   "views": 2377711,
-   "likes": 9916,
+   "views": 2655346,
+   "likes": 10725,
    "comments": 2,
-   "hours": 15.0,
-   "vph": 158061.7,
+   "hours": 18.2,
+   "vph": 145876.6,
+   "themes": []
+  },
+  {
+   "id": "-TZaRaVSv8Q",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 565406,
+   "likes": 2949,
+   "comments": 1,
+   "hours": 4.7,
+   "vph": 120358.4,
    "themes": []
   },
   {
    "id": "KawA2qogX64",
    "title": "模仿大赛 gta gta6 shorts",
-   "views": 2177887,
-   "likes": 9603,
+   "views": 2360570,
+   "likes": 10347,
    "comments": 1,
-   "hours": 17.0,
-   "vph": 127790.4,
+   "hours": 20.2,
+   "vph": 116846.0,
    "themes": []
-  },
-  {
-   "id": "bbbC0XZN_8M",
-   "title": "Tu Abuelo Va al TACÓN de GTA 6👠😳 comedia",
-   "views": 1292155,
-   "likes": 18796,
-   "comments": 118,
-   "hours": 10.4,
-   "vph": 124386.7,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
   },
   {
    "id": "29NtfHstYlM",
    "title": "Gangnam styleTrend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2280831,
-   "likes": 10915,
-   "comments": 34,
-   "hours": 19.8,
-   "vph": 115244.3,
+   "views": 2613817,
+   "likes": 11590,
+   "comments": 35,
+   "hours": 23.0,
+   "vph": 113886.7,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
@@ -276,24 +295,14 @@
   {
    "id": "07DfMhUi4tY",
    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2047003,
+   "views": 2354623,
    "likes": 0,
    "comments": 12,
-   "hours": 18.5,
-   "vph": 110764.3,
+   "hours": 21.6,
+   "vph": 108806.5,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
-  },
-  {
-   "id": "e4zCMzZxO-M",
-   "title": "不如跳舞 gta gta6 shorts",
-   "views": 1655341,
-   "likes": 6146,
-   "comments": 9,
-   "hours": 16.0,
-   "vph": 103167.7,
-   "themes": []
   }
  ],
  "stoerungen": []
