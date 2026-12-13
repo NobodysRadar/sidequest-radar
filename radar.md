@@ -1,47 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 13.12.2026, 20:25 Uhr
+# 🎮 Sidequest-Radar – Stand 13.12.2026, 23:23 Uhr
 
-Gesichtet: **152 GTA-6-Shorts** der letzten 24 Std. · Median 8.244 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **150 GTA-6-Shorts** der letzten 24 Std. · Median 10.378 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 25 | 24 | 308.017 | GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 58 NO COMMENTRY PS5 LIVE G… (87.143) | `o6DrXk-UbEo` |
-| 2 | 🚗 Autos & Crashs | 19 | 19 | 219.816 | GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 58 NO COMMENTRY PS5 LIVE G… (87.143) | `o6DrXk-UbEo` |
-| 3 | 🗺️ Orte & Geheimnisse | 14 | 13 | 101.900 | Which GTA 6 Picture Is Hiding? 👀 Only Sharp Eyes Can Guess! shorts gt… (21.097) | `EqkNYrlrNdk` |
-| 4 | 🌴 Vice City & Leonida | 8 | 8 | 67.380 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (28.108) | `LcONGQlcNNw` |
-| 5 | 🚁 Flugzeuge & Helis | 3 | 3 | 45.712 | Where Do All Planes Go in GTA 6 ? (38.699) | `81-FMs0pH_g` |
-| 6 | 🎱 Aktivitäten & Alltag | 4 | 4 | 31.025 | Which GTA 6 Picture Is Hiding? 👀 Only Sharp Eyes Can Guess! shorts gt… (21.097) | `EqkNYrlrNdk` |
-| 7 | 📱 Handy & Social Media | 6 | 6 | 21.729 | 當《GTA 6》Jason和Lucia上Caleb的理財節目💀 (7.391) | `5Ih90G30CEI` |
-| 8 | 💥 Physik & Glitches | 6 | 6 | 15.746 | GTA 6 glitch na znikające szorty Lucii po łatce gta6 gtavi (6.415) | `uSBBm8iX0D4` |
-| 9 | 🧍 NPC-Reaktionen | 3 | 3 | 11.812 | 當《GTA 6》Jason和Lucia上Caleb的理財節目💀 (7.391) | `5Ih90G30CEI` |
-| 10 | 🚓 Polizei & Verfolgung | 3 | 3 | 5.602 | GTA 6 LIVE 🔴 BANK ROBBERY, STEALING SUPERCARS & CRAZY POLICE CHASES! … (2.456) | `TUh59B7I5SU` |
+| 1 | 🧑 Jason & Lucia | 22 | 21 | 307.070 | La Policía en GTA 6🤣⚠️ comedia (57.945) | `9nq07CRNd8Q` |
+| 2 | 🗺️ Orte & Geheimnisse | 14 | 12 | 165.818 | Hidden Secrets Found On GTA 6 Part 11 (30.326) | `1rohUPTqLYY` |
+| 3 | 🚗 Autos & Crashs | 13 | 12 | 128.770 | Which GTA 6 Picture Is Hiding? 👀 Only Sharp Eyes Can Guess! shorts gt… (27.414) | `EqkNYrlrNdk` |
+| 4 | 🌴 Vice City & Leonida | 8 | 8 | 56.238 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (24.816) | `LcONGQlcNNw` |
+| 5 | 💥 Physik & Glitches | 4 | 4 | 38.483 | How to get INFINITE Money in GTA 6 (NEW) gta6 moneyglitch (19.782) | `hyLRnefxQek` |
+| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 37.311 | GTA 6'DA İTFAİYEYLE BOŞ HAVUZU DOLDURABİLİR MİYİZ? 🤯 shorts (17.936) | `DE-2lxUTI88` |
+| 7 | 📱 Handy & Social Media | 3 | 3 | 13.130 | 當《GTA 6》Jason和Lucia上Caleb的理財節目💀 (6.750) | `5Ih90G30CEI` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 受伤需要包扎 gta gta6 shorts | 885.512 | 15.4 | `RWMWlSbuqUI` |
-| 小青啊哦 GTA GTA6 shorts | 398.295 | 8.4 | `RH7G5TIKvKk` |
-| 想跳就跳 gta gta6 shorts | 154.316 | 10.4 | `HeYojlGMgxw` |
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 149.387 | 11.9 | `4D-MqHFJtJs` |
-| Me in GTA 5 vs My Brother in GTA 6: Find Superbikes to Win Real Ones 😱 | 122.134 | 12.9 | `XBomXFY9ndw` |
+| 受伤需要包扎 gta gta6 shorts | 820.758 | 18.4 | `RWMWlSbuqUI` |
+| 小青啊哦 GTA GTA6 shorts | 335.562 | 11.4 | `RH7G5TIKvKk` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 142.720 | 14.9 | `4D-MqHFJtJs` |
+| GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo | 138.997 | 11.9 | `Fb005YxsHuE` |
+| 想跳就跳 gta gta6 shorts | 124.591 | 13.4 | `HeYojlGMgxw` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (9) · viral (9) · moments (4) · detalhes (3) · life (3) · mandy (3) · part (3) · edit (3) · city (3) · memes (3)
+gtavi (9) · spiderman (6) · gaming (6) · comedy (6) · viral (5) · trending (4) · love (3) · city (3) · vice (3) · which (3)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 受伤需要包扎 gta gta6 shorts | 13.665.724 | 15.4 | 885.512 | `RWMWlSbuqUI` |
-| 2 | 小青啊哦 GTA GTA6 shorts | 3.356.327 | 8.4 | 398.295 | `RH7G5TIKvKk` |
-| 3 | 想跳就跳 gta gta6 shorts | 1.609.351 | 10.4 | 154.316 | `HeYojlGMgxw` |
-| 4 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.781.614 | 11.9 | 149.387 | `4D-MqHFJtJs` |
-| 5 | Me in GTA 5 vs My Brother in GTA 6: Find Superbikes to Win Real Ones 😱 | 1.578.462 | 12.9 | 122.134 | `XBomXFY9ndw` |
-| 6 | There’s only 1 solution fellas 🥹 Shorts Gta6 | 2.177.555 | 20.9 | 104.063 | `P6CrgyisUMo` |
-| 7 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.562.049 | 15.9 | 98.087 | `-TZaRaVSv8Q` |
-| 8 | 危险危险，远离危险 gta gta6 shorts | 1.559.736 | 16.4 | 94.937 | `jAl2y04UP_4` |
-| 9 | 想跳就跳 gta gta6 shorts | 578.910 | 6.4 | 90.000 | `cK3ysB6LJHQ` |
-| 10 | GTAVI JASON LUCIA MANDY ROMANCE SCENE PART 58 NO COMMENTRY PS5 LIVE G… | 433.931 | 5.0 | 87.143 | `o6DrXk-UbEo` |
+| 1 | 受伤需要包扎 gta gta6 shorts | 15.091.324 | 18.4 | 820.758 | `RWMWlSbuqUI` |
+| 2 | 小青啊哦 GTA GTA6 shorts | 3.819.101 | 11.4 | 335.562 | `RH7G5TIKvKk` |
+| 3 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.123.760 | 14.9 | 142.720 | `4D-MqHFJtJs` |
+| 4 | GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo | 1.648.631 | 11.9 | 138.997 | `Fb005YxsHuE` |
+| 5 | 想跳就跳 gta gta6 shorts | 1.667.460 | 13.4 | 124.591 | `HeYojlGMgxw` |
+| 6 | Me in GTA 5 vs My Brother in GTA 6: Find Superbikes to Win Real Ones 😱 | 1.640.265 | 15.9 | 103.301 | `XBomXFY9ndw` |
+| 7 | There’s only 1 solution fellas 🥹 Shorts Gta6 | 2.440.140 | 23.9 | 102.184 | `P6CrgyisUMo` |
+| 8 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.765.571 | 18.9 | 93.518 | `-TZaRaVSv8Q` |
+| 9 | gta gta6 shorts | 728.407 | 8.4 | 86.918 | `sehXQUKqiSQ` |
+| 10 | 危险危险，远离危险 gta gta6 shorts | 1.605.003 | 19.4 | 82.802 | `jAl2y04UP_4` |
