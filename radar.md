@@ -1,43 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 14.12.2026, 02:56 Uhr
+# 🎮 Sidequest-Radar – Stand 14.12.2026, 05:59 Uhr
 
-Gesichtet: **152 GTA-6-Shorts** der letzten 24 Std. · Median 10.785 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **150 GTA-6-Shorts** der letzten 24 Std. · Median 9.988 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 17 | 17 | 336.044 | NPC Aura Farming 😭 (101.890) | `3cabKjTfOBg` |
-| 2 | 🚗 Autos & Crashs | 15 | 15 | 309.122 | NPC Aura Farming 😭 (101.890) | `3cabKjTfOBg` |
-| 3 | 🌴 Vice City & Leonida | 8 | 8 | 129.452 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (67.514) | `fcZLy45XhBI` |
-| 4 | 🗺️ Orte & Geheimnisse | 11 | 11 | 124.468 | Hidden Secrets Found On GTA 6 Part 11 (41.986) | `1rohUPTqLYY` |
-| 5 | 🧍 NPC-Reaktionen | 3 | 3 | 123.656 | NPC Aura Farming 😭 (101.890) | `3cabKjTfOBg` |
-| 6 | 💥 Physik & Glitches | 4 | 4 | 24.872 | GTA 6 glitch na znikające szorty Lucii po łatce gta6 gtavi (10.761) | `uSBBm8iX0D4` |
+| 1 | 🚗 Autos & Crashs | 16 | 15 | 329.886 | Cuando vas al TACÓN de GTA 6👠🔥 comedia (91.464) | `fvCN7aZeFZk` |
+| 2 | 🧑 Jason & Lucia | 19 | 19 | 269.491 | La Policía en GTA 6🤣⚠️ comedia (52.214) | `9nq07CRNd8Q` |
+| 3 | 🌴 Vice City & Leonida | 10 | 10 | 170.506 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (112.720) | `fcZLy45XhBI` |
+| 4 | 🗺️ Orte & Geheimnisse | 14 | 13 | 143.693 | How to get the 9.9 Speed Car in GTA 6! 🤯 gta6 gta gaming (43.046) | `t-fZLfT91oc` |
+| 5 | 💥 Physik & Glitches | 3 | 3 | 33.478 | How to get INFINITE Money in GTA 6 (NEW) gta6 moneyglitch (22.366) | `hyLRnefxQek` |
+| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 19.748 | GTA 6'DA İTFAİYEYLE BOŞ HAVUZU DOLDURABİLİR MİYİZ? 🤯 shorts (11.820) | `DE-2lxUTI88` |
+| 7 | 🔫 Waffen & Überfälle | 3 | 3 | 11.955 | Here's how to ROB the LARGEST BANKS in GTA 6! gta6 gta gaming gtavi g… (8.155) | `mqnybbaoLnM` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 受伤需要包扎 gta gta6 shorts | 728.845 | 21.9 | `RWMWlSbuqUI` |
-| 小青啊哦 GTA GTA6 shorts | 270.313 | 14.9 | `RH7G5TIKvKk` |
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 127.935 | 18.4 | `4D-MqHFJtJs` |
-| Travesseiro do GTA 6 🤯 shorts | 115.573 | 4.9 | `YPdiSGgW21w` |
-| GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo | 110.544 | 15.4 | `Fb005YxsHuE` |
+| 小青啊哦 GTA GTA6 shorts | 232.118 | 18.0 | `RH7G5TIKvKk` |
+| Travesseiro do GTA 6 🤯 shorts | 128.570 | 8.0 | `YPdiSGgW21w` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 116.820 | 21.5 | `4D-MqHFJtJs` |
+| sí nos bajamos del edificio con copiloto en gta6 | 100.136 | 9.6 | `dsZQCHnuSwg` |
+| GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo | 95.091 | 18.5 | `Fb005YxsHuE` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (13) · viral (7) · city (6) · vice (6) · gaming (5) · mandy (3) · love (3) · spiderman (3) · trend (3) · gangnam (3)
+gtavi (11) · gaming (5) · spiderman (5) · vice (5) · viral (5) · city (5) · moments (5) · style (4) · trend (4) · comedy (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 受伤需要包扎 gta gta6 shorts | 15.991.224 | 21.9 | 728.845 | `RWMWlSbuqUI` |
-| 2 | 小青啊哦 GTA GTA6 shorts | 4.037.031 | 14.9 | 270.313 | `RH7G5TIKvKk` |
-| 3 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.358.360 | 18.4 | 127.935 | `4D-MqHFJtJs` |
-| 4 | Travesseiro do GTA 6 🤯 shorts | 569.931 | 4.9 | 115.573 | `YPdiSGgW21w` |
-| 5 | GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo | 1.703.962 | 15.4 | 110.544 | `Fb005YxsHuE` |
-| 6 | NPC Aura Farming 😭 | 2.388.119 | 23.4 | 101.890 | `3cabKjTfOBg` |
-| 7 | 想跳就跳 gta gta6 shorts | 1.699.726 | 16.9 | 100.356 | `HeYojlGMgxw` |
-| 8 | Cuando vas al TACÓN de GTA 6👠🔥 comedia | 550.630 | 5.5 | 99.703 | `fvCN7aZeFZk` |
-| 9 | sí nos bajamos del edificio con copiloto en gta6 | 594.735 | 6.6 | 90.150 | `dsZQCHnuSwg` |
-| 10 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.952.730 | 22.4 | 87.047 | `-TZaRaVSv8Q` |
+| 1 | 小青啊哦 GTA GTA6 shorts | 4.174.188 | 18.0 | 232.118 | `RH7G5TIKvKk` |
+| 2 | Travesseiro do GTA 6 🤯 shorts | 1.025.950 | 8.0 | 128.570 | `YPdiSGgW21w` |
+| 3 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.509.595 | 21.5 | 116.820 | `4D-MqHFJtJs` |
+| 4 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.914.673 | 17.0 | 112.720 | `fcZLy45XhBI` |
+| 5 | sí nos bajamos del edificio con copiloto en gta6 | 965.868 | 9.6 | 100.136 | `dsZQCHnuSwg` |
+| 6 | GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo | 1.755.650 | 18.5 | 95.091 | `Fb005YxsHuE` |
+| 7 | Cuando vas al TACÓN de GTA 6👠🔥 comedia | 783.947 | 8.6 | 91.464 | `fvCN7aZeFZk` |
+| 8 | 想跳就跳 gta gta6 shorts | 1.727.880 | 20.0 | 86.458 | `HeYojlGMgxw` |
+| 9 | Me in GTA 5 vs My Brother in GTA 6: Find Superbikes to Win Real Ones 😱 | 1.835.713 | 22.5 | 81.659 | `XBomXFY9ndw` |
+| 10 | Mais de uma década para isso...🤯 gta6 gta gta5 | 1.024.916 | 13.0 | 78.949 | `Sxmgp2cstdI` |

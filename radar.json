@@ -1,275 +1,286 @@
 {
- "stand_utc": "2026-12-14T01:56:25Z",
- "gesichtet": 152,
- "median_vph": 10785.2,
+ "stand_utc": "2026-12-14T04:59:19Z",
+ "gesichtet": 150,
+ "median_vph": 9987.8,
  "trends": [
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 17,
-   "channels": 17,
-   "vph_sum": 336044,
+   "theme": "🚗 Autos & Crashs",
+   "videos": 16,
+   "channels": 15,
+   "vph_sum": 329886,
    "top": {
-    "id": "3cabKjTfOBg",
-    "title": "NPC Aura Farming 😭",
-    "vph": 101889.7
+    "id": "fvCN7aZeFZk",
+    "title": "Cuando vas al TACÓN de GTA 6👠🔥 comedia",
+    "vph": 91464.0
    }
   },
   {
-   "theme": "🚗 Autos & Crashs",
-   "videos": 15,
-   "channels": 15,
-   "vph_sum": 309122,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 19,
+   "channels": 19,
+   "vph_sum": 269491,
    "top": {
-    "id": "3cabKjTfOBg",
-    "title": "NPC Aura Farming 😭",
-    "vph": 101889.7
+    "id": "9nq07CRNd8Q",
+    "title": "La Policía en GTA 6🤣⚠️ comedia",
+    "vph": 52214.0
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 129452,
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 170506,
    "top": {
     "id": "fcZLy45XhBI",
     "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 67514.3
+    "vph": 112720.0
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 11,
-   "channels": 11,
-   "vph_sum": 124468,
+   "videos": 14,
+   "channels": 13,
+   "vph_sum": 143693,
    "top": {
-    "id": "1rohUPTqLYY",
-    "title": "Hidden Secrets Found On GTA 6 Part 11",
-    "vph": 41985.6
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 123656,
-   "top": {
-    "id": "3cabKjTfOBg",
-    "title": "NPC Aura Farming 😭",
-    "vph": 101889.7
+    "id": "t-fZLfT91oc",
+    "title": "How to get the 9.9 Speed Car in GTA 6! 🤯 gta6 gta gaming",
+    "vph": 43045.8
    }
   },
   {
    "theme": "💥 Physik & Glitches",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 33478,
+   "top": {
+    "id": "hyLRnefxQek",
+    "title": "How to get INFINITE Money in GTA 6 (NEW) gta6 moneyglitch",
+    "vph": 22365.7
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 24872,
+   "vph_sum": 19748,
    "top": {
-    "id": "uSBBm8iX0D4",
-    "title": "GTA 6 glitch na znikające szorty Lucii po łatce gta6 gtavi",
-    "vph": 10760.9
+    "id": "DE-2lxUTI88",
+    "title": "GTA 6'DA İTFAİYEYLE BOŞ HAVUZU DOLDURABİLİR MİYİZ? 🤯 shorts",
+    "vph": 11820.4
+   }
+  },
+  {
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 11955,
+   "top": {
+    "id": "mqnybbaoLnM",
+    "title": "Here's how to ROB the LARGEST BANKS in GTA 6! gta6 gta gaming gtavi g…",
+    "vph": 8155.1
    }
   }
  ],
  "geruechte": [
   {
-   "id": "RWMWlSbuqUI",
-   "title": "受伤需要包扎 gta gta6 shorts",
-   "views": 15991224,
-   "likes": 65178,
-   "comments": 16,
-   "hours": 21.9,
-   "vph": 728845.0,
-   "themes": []
-  },
-  {
    "id": "RH7G5TIKvKk",
    "title": "小青啊哦 GTA GTA6 shorts",
-   "views": 4037031,
-   "likes": 18661,
+   "views": 4174188,
+   "likes": 19372,
    "comments": 11,
-   "hours": 14.9,
-   "vph": 270312.7,
-   "themes": []
-  },
-  {
-   "id": "4D-MqHFJtJs",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 2358360,
-   "likes": 9430,
-   "comments": 10,
-   "hours": 18.4,
-   "vph": 127934.6,
+   "hours": 18.0,
+   "vph": 232118.0,
    "themes": []
   },
   {
    "id": "YPdiSGgW21w",
    "title": "Travesseiro do GTA 6 🤯 shorts",
-   "views": 569931,
-   "likes": 10148,
-   "comments": 77,
-   "hours": 4.9,
-   "vph": 115573.4,
+   "views": 1025950,
+   "likes": 11200,
+   "comments": 92,
+   "hours": 8.0,
+   "vph": 128569.8,
+   "themes": []
+  },
+  {
+   "id": "4D-MqHFJtJs",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 2509595,
+   "likes": 9954,
+   "comments": 10,
+   "hours": 21.5,
+   "vph": 116820.5,
+   "themes": []
+  },
+  {
+   "id": "dsZQCHnuSwg",
+   "title": "sí nos bajamos del edificio con copiloto en gta6",
+   "views": 965868,
+   "likes": 21695,
+   "comments": 142,
+   "hours": 9.6,
+   "vph": 100136.2,
    "themes": []
   },
   {
    "id": "Fb005YxsHuE",
    "title": "GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo",
-   "views": 1703962,
-   "likes": 8451,
+   "views": 1755650,
+   "likes": 8750,
    "comments": 4,
-   "hours": 15.4,
-   "vph": 110543.6,
+   "hours": 18.5,
+   "vph": 95091.4,
    "themes": []
   }
  ],
  "woerter": [
   [
    "gtavi",
-   13
-  ],
-  [
-   "viral",
-   7
-  ],
-  [
-   "city",
-   6
-  ],
-  [
-   "vice",
-   6
+   11
   ],
   [
    "gaming",
    5
   ],
   [
-   "mandy",
-   3
-  ],
-  [
-   "love",
-   3
-  ],
-  [
    "spiderman",
-   3
+   5
+  ],
+  [
+   "vice",
+   5
+  ],
+  [
+   "viral",
+   5
+  ],
+  [
+   "city",
+   5
+  ],
+  [
+   "moments",
+   5
+  ],
+  [
+   "style",
+   4
   ],
   [
    "trend",
-   3
+   4
   ],
   [
-   "gangnam",
-   3
+   "comedy",
+   4
   ]
  ],
  "top10": [
   {
-   "id": "RWMWlSbuqUI",
-   "title": "受伤需要包扎 gta gta6 shorts",
-   "views": 15991224,
-   "likes": 65178,
-   "comments": 16,
-   "hours": 21.9,
-   "vph": 728845.0,
-   "themes": []
-  },
-  {
    "id": "RH7G5TIKvKk",
    "title": "小青啊哦 GTA GTA6 shorts",
-   "views": 4037031,
-   "likes": 18661,
+   "views": 4174188,
+   "likes": 19372,
    "comments": 11,
-   "hours": 14.9,
-   "vph": 270312.7,
-   "themes": []
-  },
-  {
-   "id": "4D-MqHFJtJs",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 2358360,
-   "likes": 9430,
-   "comments": 10,
-   "hours": 18.4,
-   "vph": 127934.6,
+   "hours": 18.0,
+   "vph": 232118.0,
    "themes": []
   },
   {
    "id": "YPdiSGgW21w",
    "title": "Travesseiro do GTA 6 🤯 shorts",
-   "views": 569931,
-   "likes": 10148,
-   "comments": 77,
-   "hours": 4.9,
-   "vph": 115573.4,
+   "views": 1025950,
+   "likes": 11200,
+   "comments": 92,
+   "hours": 8.0,
+   "vph": 128569.8,
    "themes": []
   },
   {
-   "id": "Fb005YxsHuE",
-   "title": "GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo",
-   "views": 1703962,
-   "likes": 8451,
-   "comments": 4,
-   "hours": 15.4,
-   "vph": 110543.6,
+   "id": "4D-MqHFJtJs",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 2509595,
+   "likes": 9954,
+   "comments": 10,
+   "hours": 21.5,
+   "vph": 116820.5,
    "themes": []
   },
   {
-   "id": "3cabKjTfOBg",
-   "title": "NPC Aura Farming 😭",
-   "views": 2388119,
-   "likes": 55128,
-   "comments": 2451,
-   "hours": 23.4,
-   "vph": 101889.7,
+   "id": "fcZLy45XhBI",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 1914673,
+   "likes": 0,
+   "comments": 14,
+   "hours": 17.0,
+   "vph": 112720.0,
    "themes": [
-    "🧍 NPC-Reaktionen",
-    "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "HeYojlGMgxw",
-   "title": "想跳就跳 gta gta6 shorts",
-   "views": 1699726,
-   "likes": 5883,
-   "comments": 4,
-   "hours": 16.9,
-   "vph": 100356.4,
-   "themes": []
-  },
-  {
-   "id": "fvCN7aZeFZk",
-   "title": "Cuando vas al TACÓN de GTA 6👠🔥 comedia",
-   "views": 550630,
-   "likes": 8514,
-   "comments": 43,
-   "hours": 5.5,
-   "vph": 99702.6,
-   "themes": [
-    "🚗 Autos & Crashs"
+    "🌴 Vice City & Leonida"
    ]
   },
   {
    "id": "dsZQCHnuSwg",
    "title": "sí nos bajamos del edificio con copiloto en gta6",
-   "views": 594735,
-   "likes": 17314,
-   "comments": 120,
-   "hours": 6.6,
-   "vph": 90150.0,
+   "views": 965868,
+   "likes": 21695,
+   "comments": 142,
+   "hours": 9.6,
+   "vph": 100136.2,
    "themes": []
   },
   {
-   "id": "-TZaRaVSv8Q",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1952730,
-   "likes": 7418,
-   "comments": 2,
-   "hours": 22.4,
-   "vph": 87047.2,
+   "id": "Fb005YxsHuE",
+   "title": "GTA VI mei spiderman comedy funny shortsfeed funnyvideo viralvideo",
+   "views": 1755650,
+   "likes": 8750,
+   "comments": 4,
+   "hours": 18.5,
+   "vph": 95091.4,
    "themes": []
+  },
+  {
+   "id": "fvCN7aZeFZk",
+   "title": "Cuando vas al TACÓN de GTA 6👠🔥 comedia",
+   "views": 783947,
+   "likes": 9416,
+   "comments": 44,
+   "hours": 8.6,
+   "vph": 91464.0,
+   "themes": [
+    "🚗 Autos & Crashs"
+   ]
+  },
+  {
+   "id": "HeYojlGMgxw",
+   "title": "想跳就跳 gta gta6 shorts",
+   "views": 1727880,
+   "likes": 6022,
+   "comments": 4,
+   "hours": 20.0,
+   "vph": 86457.7,
+   "themes": []
+  },
+  {
+   "id": "XBomXFY9ndw",
+   "title": "Me in GTA 5 vs My Brother in GTA 6: Find Superbikes to Win Real Ones 😱",
+   "views": 1835713,
+   "likes": 79118,
+   "comments": 7912,
+   "hours": 22.5,
+   "vph": 81658.9,
+   "themes": []
+  },
+  {
+   "id": "Sxmgp2cstdI",
+   "title": "Mais de uma década para isso...🤯 gta6 gta gta5",
+   "views": 1024916,
+   "likes": 42461,
+   "comments": 206,
+   "hours": 13.0,
+   "vph": 78949.4,
+   "themes": [
+    "🚗 Autos & Crashs"
+   ]
   }
  ],
  "stoerungen": []
