@@ -1,157 +1,146 @@
 {
- "stand_utc": "2026-12-15T19:38:34Z",
- "gesichtet": 153,
- "median_vph": 10605.7,
+ "stand_utc": "2026-12-15T22:29:21Z",
+ "gesichtet": 146,
+ "median_vph": 11947.6,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 16,
+   "videos": 17,
    "channels": 15,
-   "vph_sum": 466986,
+   "vph_sum": 484015,
    "top": {
     "id": "1kTyA1z3GMg",
     "title": "😱Gangnam style🦶🏻Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 142205.2
-   }
-  },
-  {
-   "theme": "🚗 Autos & Crashs",
-   "videos": 20,
-   "channels": 20,
-   "vph_sum": 250070,
-   "top": {
-    "id": "n7_bSMr7-z8",
-    "title": "Gta 6 Grand theft auto Vl game review 🔥📱 noads usa gtaworld tiktok",
-    "vph": 57722.4
+    "vph": 116078.0
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 19,
-   "channels": 19,
-   "vph_sum": 175264,
+   "videos": 17,
+   "channels": 17,
+   "vph_sum": 247780,
    "top": {
-    "id": "hPfIXfJ9fD4",
-    "title": "Cuando Juegas Demasiado GTA 6🤣🔥 comedia",
-    "vph": 55648.5
+    "id": "ugsKVtYAOP4",
+    "title": "Cuando No Te Dejan Jugar GTA 6🤣🔥 comedia",
+    "vph": 119042.1
    }
   },
   {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 16,
-   "channels": 16,
-   "vph_sum": 121354,
+   "theme": "🚗 Autos & Crashs",
+   "videos": 17,
+   "channels": 17,
+   "vph_sum": 160932,
    "top": {
-    "id": "Kz8f3QGcZ-w",
-    "title": "GTA 6 Has the Most Disgusting Robbery Method gaming",
-    "vph": 45641.5
-   }
-  },
-  {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 111663,
-   "top": {
-    "id": "Kz8f3QGcZ-w",
-    "title": "GTA 6 Has the Most Disgusting Robbery Method gaming",
-    "vph": 45641.5
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 71849,
-   "top": {
-    "id": "wWUJN7grf2g",
-    "title": "GTA 6 Spider-Man CRAZY Water Jumps 🌊🤣 Epic Ragdoll Fails! ep:128 shor…",
-    "vph": 56553.6
-   }
-  },
-  {
-   "theme": "🔫 Waffen & Überfälle",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 52176,
-   "top": {
-    "id": "Kz8f3QGcZ-w",
-    "title": "GTA 6 Has the Most Disgusting Robbery Method gaming",
-    "vph": 45641.5
+    "id": "n7_bSMr7-z8",
+    "title": "Gta 6 Grand theft auto Vl game review 🔥📱 noads usa gtaworld tiktok",
+    "vph": 53459.1
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 40054,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 84970,
    "top": {
     "id": "xBWUY6W_tbU",
     "title": "POV: GTA 6 Players When This Song Comes On 😭",
-    "vph": 21587.7
+    "vph": 32498.1
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 12,
+   "channels": 12,
+   "vph_sum": 78276,
+   "top": {
+    "id": "AxT2PPy8HHo",
+    "title": "Literal Easter Egg In GTA 6 gta6 gtavi gtaonline",
+    "vph": 17236.6
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 74011,
+   "top": {
+    "id": "xBWUY6W_tbU",
+    "title": "POV: GTA 6 Players When This Song Comes On 😭",
+    "vph": 32498.1
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 52966,
+   "top": {
+    "id": "wWUJN7grf2g",
+    "title": "GTA 6 Spider-Man CRAZY Water Jumps 🌊🤣 Epic Ragdoll Fails! ep:128 shor…",
+    "vph": 49089.4
    }
   },
   {
    "theme": "📱 Handy & Social Media",
    "videos": 5,
    "channels": 5,
-   "vph_sum": 33418,
+   "vph_sum": 4738,
    "top": {
-    "id": "dDbaG__hPLc",
-    "title": "did they reference DougDoug in gta 6??",
-    "vph": 27326.8
+    "id": "vEhva2-ehvE",
+    "title": "These Students of Techno Gamerz are Hilarious🤣",
+    "vph": 1449.3
    }
   }
  ],
  "geruechte": [
   {
-   "id": "1IzxaBlaR3U",
+   "id": "FKy_Wsdgb1M",
    "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 3205416,
-   "likes": 13548,
-   "comments": 5,
-   "hours": 8.6,
-   "vph": 371134.1,
+   "views": 2769095,
+   "likes": 12075,
+   "comments": 6,
+   "hours": 15.0,
+   "vph": 184819.4,
    "themes": []
   },
   {
-   "id": "FKy_Wsdgb1M",
-   "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 2410122,
-   "likes": 11671,
-   "comments": 6,
-   "hours": 12.1,
-   "vph": 198588.5,
+   "id": "6aAUqJnslis",
+   "title": "Likes last digit = ur OREO GTA 6 edition!",
+   "views": 1348862,
+   "likes": 15988,
+   "comments": 536,
+   "hours": 8.3,
+   "vph": 163488.8,
+   "themes": []
+  },
+  {
+   "id": "MP3sOkbBx7k",
+   "title": "GTA Vi me spiderman/ shorts funny comedy shortsfeed trending shortvid…",
+   "views": 1365367,
+   "likes": 0,
+   "comments": 4,
+   "hours": 13.4,
+   "vph": 101598.7,
    "themes": []
   },
   {
    "id": "jsNM3kdkNyU",
    "title": "It’s all about the surprise gta gta6 shorts",
-   "views": 1661447,
-   "likes": 6582,
+   "views": 1704602,
+   "likes": 6753,
    "comments": 5,
-   "hours": 14.6,
-   "vph": 113496.4,
+   "hours": 17.5,
+   "vph": 97488.2,
    "themes": []
   },
   {
-   "id": "baTbm23XZBQ",
-   "title": "It was boring until this shot gta gta6 shorts",
-   "views": 699236,
-   "likes": 3126,
-   "comments": 5,
-   "hours": 8.6,
-   "vph": 80933.9,
-   "themes": []
-  },
-  {
-   "id": "rC3a3ALhRec",
-   "title": "Anaya Ab Kaise Bahar Niklegi 😢 cartoon gta5 gtaonline shorts gta6",
-   "views": 1366177,
-   "likes": 8976,
-   "comments": 1,
-   "hours": 18.8,
-   "vph": 72608.3,
+   "id": "qmZ5d5jI4wo",
+   "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
+   "views": 731707,
+   "likes": 3089,
+   "comments": 4,
+   "hours": 9.0,
+   "vph": 81399.4,
    "themes": []
   }
  ],
@@ -161,93 +150,135 @@
    13
   ],
   [
+   "gtavi",
+   11
+  ],
+  [
+   "vice",
+   9
+  ],
+  [
+   "city",
+   9
+  ],
+  [
+   "trend",
+   9
+  ],
+  [
    "gaming",
    8
   ],
   [
-   "city",
-   8
-  ],
-  [
-   "gtavi",
-   8
-  ],
-  [
-   "trend",
-   7
-  ],
-  [
-   "vice",
-   7
-  ],
-  [
-   "moments",
-   7
-  ],
-  [
-   "style",
+   "comedy",
    6
   ],
   [
-   "gangnam",
+   "style",
    5
   ],
   [
-   "play",
+   "boom",
+   5
+  ],
+  [
+   "clap",
    5
   ]
  ],
  "top10": [
   {
-   "id": "1IzxaBlaR3U",
+   "id": "FKy_Wsdgb1M",
    "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 3205416,
-   "likes": 13548,
-   "comments": 5,
-   "hours": 8.6,
-   "vph": 371134.1,
+   "views": 2769095,
+   "likes": 12075,
+   "comments": 6,
+   "hours": 15.0,
+   "vph": 184819.4,
    "themes": []
   },
   {
-   "id": "FKy_Wsdgb1M",
-   "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 2410122,
-   "likes": 11671,
-   "comments": 6,
-   "hours": 12.1,
-   "vph": 198588.5,
+   "id": "6aAUqJnslis",
+   "title": "Likes last digit = ur OREO GTA 6 edition!",
+   "views": 1348862,
+   "likes": 15988,
+   "comments": 536,
+   "hours": 8.3,
+   "vph": 163488.8,
    "themes": []
+  },
+  {
+   "id": "ugsKVtYAOP4",
+   "title": "Cuando No Te Dejan Jugar GTA 6🤣🔥 comedia",
+   "views": 490941,
+   "likes": 6925,
+   "comments": 48,
+   "hours": 4.1,
+   "vph": 119042.1,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
   },
   {
    "id": "1kTyA1z3GMg",
    "title": "😱Gangnam style🦶🏻Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1571626,
-   "likes": 10624,
-   "comments": 154,
-   "hours": 11.1,
-   "vph": 142205.2,
+   "views": 1613282,
+   "likes": 10775,
+   "comments": 161,
+   "hours": 13.9,
+   "vph": 116078.0,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
+   "id": "MP3sOkbBx7k",
+   "title": "GTA Vi me spiderman/ shorts funny comedy shortsfeed trending shortvid…",
+   "views": 1365367,
+   "likes": 0,
+   "comments": 4,
+   "hours": 13.4,
+   "vph": 101598.7,
+   "themes": []
+  },
+  {
    "id": "jsNM3kdkNyU",
    "title": "It’s all about the surprise gta gta6 shorts",
-   "views": 1661447,
-   "likes": 6582,
+   "views": 1704602,
+   "likes": 6753,
    "comments": 5,
-   "hours": 14.6,
-   "vph": 113496.4,
+   "hours": 17.5,
+   "vph": 97488.2,
+   "themes": []
+  },
+  {
+   "id": "qmZ5d5jI4wo",
+   "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
+   "views": 731707,
+   "likes": 3089,
+   "comments": 4,
+   "hours": 9.0,
+   "vph": 81399.4,
+   "themes": []
+  },
+  {
+   "id": "hY9z6Qkihtk",
+   "title": "Red dead redemption 2 humilhou GTA 6 mais uma vez...🤯🔥 gta gta6 rdr2",
+   "views": 528303,
+   "likes": 19282,
+   "comments": 89,
+   "hours": 6.6,
+   "vph": 80480.3,
    "themes": []
   },
   {
    "id": "6fGt6-qrfMU",
    "title": "😱Gangnam style👅 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 903553,
-   "likes": 6520,
-   "comments": 114,
-   "hours": 10.1,
-   "vph": 89177.3,
+   "views": 1027717,
+   "likes": 6928,
+   "comments": 126,
+   "hours": 13.0,
+   "vph": 79185.9,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
@@ -255,54 +286,14 @@
   {
    "id": "VC7wGbwu_YM",
    "title": "Gangnam Style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1250856,
+   "views": 1408162,
    "likes": 0,
    "comments": 5,
-   "hours": 15.0,
-   "vph": 83445.2,
+   "hours": 17.8,
+   "vph": 78947.9,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
-  },
-  {
-   "id": "baTbm23XZBQ",
-   "title": "It was boring until this shot gta gta6 shorts",
-   "views": 699236,
-   "likes": 3126,
-   "comments": 5,
-   "hours": 8.6,
-   "vph": 80933.9,
-   "themes": []
-  },
-  {
-   "id": "rC3a3ALhRec",
-   "title": "Anaya Ab Kaise Bahar Niklegi 😢 cartoon gta5 gtaonline shorts gta6",
-   "views": 1366177,
-   "likes": 8976,
-   "comments": 1,
-   "hours": 18.8,
-   "vph": 72608.3,
-   "themes": []
-  },
-  {
-   "id": "OotHFjiwEkA",
-   "title": "YOU CAN PLAY GTA IN GTA 6 shorts",
-   "views": 1316154,
-   "likes": 98724,
-   "comments": 2587,
-   "hours": 19.6,
-   "vph": 67127.4,
-   "themes": []
-  },
-  {
-   "id": "9Q4_qCelNiE",
-   "title": "Ordinary days shine because of you gta gta6 shorts",
-   "views": 819822,
-   "likes": 3188,
-   "comments": 1,
-   "hours": 12.6,
-   "vph": 64871.4,
-   "themes": []
   }
  ],
  "stoerungen": []
