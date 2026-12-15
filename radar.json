@@ -1,207 +1,231 @@
 {
- "stand_utc": "2026-12-15T04:51:07Z",
+ "stand_utc": "2026-12-15T08:10:01Z",
  "gesichtet": 135,
- "median_vph": 16748.9,
+ "median_vph": 16116.1,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
    "videos": 13,
    "channels": 12,
-   "vph_sum": 397482,
+   "vph_sum": 399674,
    "top": {
     "id": "fjqQMqWuDCk",
     "title": "Manni so funny 🤣 lucia gta6 mannilperez gta meme",
-    "vph": 136090.4
+    "vph": 139123.5
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 11,
+   "videos": 12,
    "channels": 11,
-   "vph_sum": 319699,
+   "vph_sum": 368704,
    "top": {
     "id": "0mUlts3Quh8",
     "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 106241.4
+    "vph": 115141.1
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 13,
-   "channels": 13,
-   "vph_sum": 270171,
+   "videos": 17,
+   "channels": 16,
+   "vph_sum": 357198,
    "top": {
     "id": "fjqQMqWuDCk",
     "title": "Manni so funny 🤣 lucia gta6 mannilperez gta meme",
-    "vph": 136090.4
+    "vph": 139123.5
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 9,
-   "channels": 8,
-   "vph_sum": 65848,
+   "videos": 12,
+   "channels": 10,
+   "vph_sum": 159676,
    "top": {
-    "id": "9GDEzDVR5e4",
-    "title": "Jason found Franklin grave in GTA VI",
-    "vph": 32045.5
+    "id": "gXFRSn2WyjU",
+    "title": "La Piscina MALDITA en GTA 6",
+    "vph": 42009.5
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 51815,
+   "top": {
+    "id": "dDbaG__hPLc",
+    "title": "did they reference DougDoug in gta 6??",
+    "vph": 24936.4
+   }
+  },
+  {
+   "theme": "🎱 Aktivitäten & Alltag",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 33676,
+   "top": {
+    "id": "RzQVfVxga1Q",
+    "title": "Which version would you choose?🥰 dance funny gta6 kpopdemonhunters",
+    "vph": 28296.6
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 31721,
+   "top": {
+    "id": "Kz8f3QGcZ-w",
+    "title": "GTA 6 Has the Most Disgusting Robbery Method gaming",
+    "vph": 16004.4
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 13907,
+   "vph_sum": 14409,
    "top": {
     "id": "4S5PNOrLkAo",
     "title": "𝐆𝐓𝐀 𝟔 𝐚𝐭 𝐓𝐡𝐞 𝐆𝐚𝐦𝐞 𝐀𝐰𝐚𝐫𝐝𝐬 𝟐𝟎𝟐𝟔🤯 gta6 grandtheftauto6",
-    "vph": 10719.6
+    "vph": 9866.8
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 5301,
+   "top": {
+    "id": "utibDQmpNX4",
+    "title": "CAR TIRES VS NPC BODY LOGIC - GTA 6 vs GTA 5 vs GTA 4! gta gta5 gta6 …",
+    "vph": 2812.8
    }
   }
  ],
  "geruechte": [
   {
-   "id": "F1SJtn0JsFM",
-   "title": "爱满到溢出啦 gta gta6 shorts",
-   "views": 28567365,
-   "likes": 87089,
-   "comments": 26,
-   "hours": 23.3,
-   "vph": 1223560.3,
-   "themes": []
-  },
-  {
    "id": "n97ho1-5cc8",
    "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 18939511,
-   "likes": 77118,
+   "views": 20056125,
+   "likes": 81183,
    "comments": 6,
-   "hours": 20.3,
-   "vph": 930779.3,
-   "themes": []
-  },
-  {
-   "id": "95lkjewD5ao",
-   "title": "GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts",
-   "views": 8151190,
-   "likes": 65024,
-   "comments": 1544,
-   "hours": 22.1,
-   "vph": 369510.9,
+   "hours": 23.7,
+   "vph": 847573.8,
    "themes": []
   },
   {
    "id": "4zY_-kPsBYk",
    "title": "哇，有吃不完的巧克力了 gta gta6 shorts",
-   "views": 3249971,
-   "likes": 19181,
-   "comments": 4,
-   "hours": 19.8,
-   "vph": 163777.3,
+   "views": 5255497,
+   "likes": 28539,
+   "comments": 5,
+   "hours": 23.2,
+   "vph": 226932.9,
    "themes": []
   },
   {
    "id": "pYmj57dchu8",
    "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 2493832,
-   "likes": 10221,
+   "views": 2538984,
+   "likes": 10318,
    "comments": 3,
-   "hours": 18.3,
-   "vph": 135918.4,
+   "hours": 21.7,
+   "vph": 117203.8,
+   "themes": []
+  },
+  {
+   "id": "u0h-sN3V3NM",
+   "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
+   "views": 2003879,
+   "likes": 9433,
+   "comments": 4,
+   "hours": 19.2,
+   "vph": 104547.6,
+   "themes": []
+  },
+  {
+   "id": "VitF3GJmGds",
+   "title": "Tell me what you see below gta gta6 shorts kpop",
+   "views": 1995815,
+   "likes": 12978,
+   "comments": 6,
+   "hours": 21.2,
+   "vph": 94294.5,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   9
-  ],
-  [
-   "vice",
-   8
-  ],
-  [
-   "trend",
-   8
-  ],
-  [
-   "city",
    8
   ],
   [
    "gtavi",
+   7
+  ],
+  [
+   "vice",
    6
   ],
   [
-   "spiderman",
+   "city",
    6
   ],
   [
-   "style",
+   "trend",
+   6
+  ],
+  [
+   "comedy",
    5
   ],
   [
-   "clap",
+   "gaming",
+   5
+  ],
+  [
+   "style",
    4
   ],
   [
-   "boom",
+   "spiderman",
    4
   ],
   [
-   "gangnam",
+   "moments",
    4
   ]
  ],
  "top10": [
   {
-   "id": "F1SJtn0JsFM",
-   "title": "爱满到溢出啦 gta gta6 shorts",
-   "views": 28567365,
-   "likes": 87089,
-   "comments": 26,
-   "hours": 23.3,
-   "vph": 1223560.3,
-   "themes": []
-  },
-  {
    "id": "n97ho1-5cc8",
    "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 18939511,
-   "likes": 77118,
+   "views": 20056125,
+   "likes": 81183,
    "comments": 6,
-   "hours": 20.3,
-   "vph": 930779.3,
-   "themes": []
-  },
-  {
-   "id": "95lkjewD5ao",
-   "title": "GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts",
-   "views": 8151190,
-   "likes": 65024,
-   "comments": 1544,
-   "hours": 22.1,
-   "vph": 369510.9,
+   "hours": 23.7,
+   "vph": 847573.8,
    "themes": []
   },
   {
    "id": "4zY_-kPsBYk",
    "title": "哇，有吃不完的巧克力了 gta gta6 shorts",
-   "views": 3249971,
-   "likes": 19181,
-   "comments": 4,
-   "hours": 19.8,
-   "vph": 163777.3,
+   "views": 5255497,
+   "likes": 28539,
+   "comments": 5,
+   "hours": 23.2,
+   "vph": 226932.9,
    "themes": []
   },
   {
    "id": "fjqQMqWuDCk",
    "title": "Manni so funny 🤣 lucia gta6 mannilperez gta meme",
-   "views": 2158011,
-   "likes": 21250,
-   "comments": 237,
-   "hours": 15.9,
-   "vph": 136090.4,
+   "views": 2667297,
+   "likes": 23568,
+   "comments": 268,
+   "hours": 19.2,
+   "vph": 139123.5,
    "themes": [
     "🚗 Autos & Crashs",
     "🧑 Jason & Lucia"
@@ -210,55 +234,75 @@
   {
    "id": "pYmj57dchu8",
    "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 2493832,
-   "likes": 10221,
+   "views": 2538984,
+   "likes": 10318,
    "comments": 3,
-   "hours": 18.3,
-   "vph": 135918.4,
+   "hours": 21.7,
+   "vph": 117203.8,
    "themes": []
-  },
-  {
-   "id": "hPfIXfJ9fD4",
-   "title": "Cuando Juegas Demasiado GTA 6🤣🔥 comedia",
-   "views": 890821,
-   "likes": 11223,
-   "comments": 69,
-   "hours": 7.5,
-   "vph": 118746.0,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
   },
   {
    "id": "0mUlts3Quh8",
    "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1703518,
-   "likes": 5196,
-   "comments": 48,
-   "hours": 16.0,
-   "vph": 106241.4,
+   "views": 2227908,
+   "likes": 6494,
+   "comments": 57,
+   "hours": 19.3,
+   "vph": 115141.1,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "yY0kQwoAiY4",
-   "title": "这是什么？ gta gta6 shorts",
-   "views": 1523571,
-   "likes": 5011,
-   "comments": 3,
-   "hours": 15.3,
-   "vph": 99307.8,
+   "id": "u0h-sN3V3NM",
+   "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
+   "views": 2003879,
+   "likes": 9433,
+   "comments": 4,
+   "hours": 19.2,
+   "vph": 104547.6,
    "themes": []
+  },
+  {
+   "id": "VitF3GJmGds",
+   "title": "Tell me what you see below gta gta6 shorts kpop",
+   "views": 1995815,
+   "likes": 12978,
+   "comments": 6,
+   "hours": 21.2,
+   "vph": 94294.5,
+   "themes": []
+  },
+  {
+   "id": "fDralBsZMdI",
+   "title": "变成人鱼咯 gta gta6 shorts",
+   "views": 1914121,
+   "likes": 15456,
+   "comments": 9,
+   "hours": 20.7,
+   "vph": 92658.9,
+   "themes": []
+  },
+  {
+   "id": "hPfIXfJ9fD4",
+   "title": "Cuando Juegas Demasiado GTA 6🤣🔥 comedia",
+   "views": 1002027,
+   "likes": 11473,
+   "comments": 70,
+   "hours": 10.8,
+   "vph": 92635.5,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
   },
   {
    "id": "Wku4ippv5hs",
    "title": "GTA VI New Character Style 🔥 gta gta6 grandtheftauto6 shorts",
-   "views": 1931395,
-   "likes": 10568,
-   "comments": 460,
-   "hours": 19.8,
-   "vph": 97462.0,
+   "views": 2087617,
+   "likes": 11234,
+   "comments": 481,
+   "hours": 23.1,
+   "vph": 90248.5,
    "themes": []
   }
  ],
