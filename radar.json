@@ -1,289 +1,317 @@
 {
- "stand_utc": "2026-12-15T10:56:45Z",
- "gesichtet": 142,
- "median_vph": 13741.65,
+ "stand_utc": "2026-12-15T13:55:04Z",
+ "gesichtet": 156,
+ "median_vph": 9892.75,
  "trends": [
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 25,
-   "channels": 24,
-   "vph_sum": 589727,
-   "top": {
-    "id": "fjqQMqWuDCk",
-    "title": "Manni so funny 🤣 lucia gta6 mannilperez gta meme",
-    "vph": 135316.7
-   }
-  },
-  {
    "theme": "🚗 Autos & Crashs",
-   "videos": 21,
-   "channels": 20,
-   "vph_sum": 407682,
+   "videos": 24,
+   "channels": 24,
+   "vph_sum": 328071,
    "top": {
-    "id": "fjqQMqWuDCk",
-    "title": "Manni so funny 🤣 lucia gta6 mannilperez gta meme",
-    "vph": 135316.7
+    "id": "h0IWrkOHRr8",
+    "title": "【GTA6】善良な市民 ヒカキンのグラセフ6実況生配信【Day7】〜大晦日に向けて〜",
+    "vph": 57070.7
    }
   },
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 14,
-   "channels": 13,
-   "vph_sum": 384888,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 32,
+   "channels": 32,
+   "vph_sum": 264023,
    "top": {
-    "id": "0mUlts3Quh8",
-    "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 121842.2
+    "id": "hPfIXfJ9fD4",
+    "title": "Cuando Juegas Demasiado GTA 6🤣🔥 comedia",
+    "vph": 62948.0
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 12,
-   "channels": 10,
-   "vph_sum": 134184,
+   "videos": 13,
+   "channels": 13,
+   "vph_sum": 142365,
    "top": {
     "id": "gXFRSn2WyjU",
     "title": "La Piscina MALDITA en GTA 6",
-    "vph": 35967.3
+    "vph": 31048.8
+   }
+  },
+  {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 11,
+   "channels": 10,
+   "vph_sum": 105429,
+   "top": {
+    "id": "H-F5Xjj0mdI",
+    "title": "ركب طوموبيل البوليس وحسبها ديال شي مليونير فـ GTA 6! 😂🚔",
+    "vph": 25584.5
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 76818,
+   "top": {
+    "id": "Kz8f3QGcZ-w",
+    "title": "GTA 6 Has the Most Disgusting Robbery Method gaming",
+    "vph": 27585.9
+   }
+  },
+  {
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 50461,
+   "top": {
+    "id": "Kz8f3QGcZ-w",
+    "title": "GTA 6 Has the Most Disgusting Robbery Method gaming",
+    "vph": 27585.9
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 40195,
+   "top": {
+    "id": "Qv91y2g2GN8",
+    "title": "GTA 6 Infinite Money Trick You Need to Try!",
+    "vph": 18069.7
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 29834,
+   "top": {
+    "id": "dDbaG__hPLc",
+    "title": "did they reference DougDoug in gta 6??",
+    "vph": 25873.5
+   }
+  },
+  {
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 22067,
+   "top": {
+    "id": "Qv91y2g2GN8",
+    "title": "GTA 6 Infinite Money Trick You Need to Try!",
+    "vph": 18069.7
    }
   },
   {
    "theme": "🎱 Aktivitäten & Alltag",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 32116,
+   "vph_sum": 11701,
    "top": {
-    "id": "RzQVfVxga1Q",
-    "title": "Which version would you choose?🥰 dance funny gta6 kpopdemonhunters",
-    "vph": 27152.1
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 23382,
-   "top": {
-    "id": "4S5PNOrLkAo",
-    "title": "𝐆𝐓𝐀 𝟔 𝐚𝐭 𝐓𝐡𝐞 𝐆𝐚𝐦𝐞 𝐀𝐰𝐚𝐫𝐝𝐬 𝟐𝟎𝟐𝟔🤯 gta6 grandtheftauto6",
-    "vph": 9115.1
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 10509,
-   "top": {
-    "id": "VPtzijleOS0",
-    "title": "GTA 6 NPCs have the funniest reactions 😭💀 GTA6 GrandTheftAuto6",
-    "vph": 3761.6
+    "id": "AgbzDFQF98o",
+    "title": "DANCETEMBER DoomsDay BABY ! GTA 6 Part 15",
+    "vph": 7853.6
    }
   }
  ],
  "geruechte": [
   {
-   "id": "u0h-sN3V3NM",
-   "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 2403765,
-   "likes": 11003,
-   "comments": 4,
-   "hours": 21.9,
-   "vph": 109530.5,
-   "themes": []
-  },
-  {
-   "id": "fDralBsZMdI",
-   "title": "变成人鱼咯 gta gta6 shorts",
-   "views": 2303536,
-   "likes": 18678,
-   "comments": 11,
-   "hours": 23.4,
-   "vph": 98287.8,
-   "themes": []
-  },
-  {
-   "id": "VitF3GJmGds",
-   "title": "Tell me what you see below gta gta6 shorts kpop",
-   "views": 2250381,
-   "likes": 14614,
-   "comments": 6,
-   "hours": 23.9,
-   "vph": 93982.5,
-   "themes": []
-  },
-  {
    "id": "htq9_59Z3HA",
    "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 543532,
-   "likes": 3150,
-   "comments": 1,
-   "hours": 6.4,
-   "vph": 84450.8,
+   "views": 1147015,
+   "likes": 4586,
+   "comments": 2,
+   "hours": 9.4,
+   "vph": 121919.2,
    "themes": []
   },
   {
-   "id": "yY0kQwoAiY4",
-   "title": "这是什么？ gta gta6 shorts",
-   "views": 1737675,
-   "likes": 5777,
+   "id": "jsNM3kdkNyU",
+   "title": "It’s all about the surprise gta gta6 shorts",
+   "views": 985225,
+   "likes": 5390,
    "comments": 4,
-   "hours": 21.4,
-   "vph": 81064.1,
+   "hours": 8.9,
+   "vph": 110527.8,
+   "themes": []
+  },
+  {
+   "id": "_C2oEWsfKK4",
+   "title": "Can You Score a Goal in GTA 6?",
+   "views": 1695081,
+   "likes": 35188,
+   "comments": 119,
+   "hours": 23.5,
+   "vph": 72203.9,
+   "themes": []
+  },
+  {
+   "id": "7P0874B6v2A",
+   "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
+   "views": 506893,
+   "likes": 2274,
+   "comments": 0,
+   "hours": 7.9,
+   "vph": 64038.1,
+   "themes": []
+  },
+  {
+   "id": "OotHFjiwEkA",
+   "title": "YOU CAN PLAY GTA IN GTA 6 shorts",
+   "views": 882217,
+   "likes": 72152,
+   "comments": 1936,
+   "hours": 13.9,
+   "vph": 63551.7,
    "themes": []
   }
  ],
  "woerter": [
   [
+   "gaming",
+   8
+  ],
+  [
    "gtavi",
-   9
-  ],
-  [
-   "viral",
-   8
-  ],
-  [
-   "city",
-   8
-  ],
-  [
-   "vice",
-   8
-  ],
-  [
-   "trend",
-   6
+   7
   ],
   [
    "comedy",
-   6
-  ],
-  [
-   "ranking",
-   6
-  ],
-  [
-   "funniest",
    5
   ],
   [
    "rockstar",
+   5
+  ],
+  [
+   "ranking",
+   5
+  ],
+  [
+   "grandtheftauto",
    4
   ],
   [
-   "style",
+   "city",
+   4
+  ],
+  [
+   "vice",
+   4
+  ],
+  [
+   "moments",
+   4
+  ],
+  [
+   "viral",
    4
   ]
  ],
  "top10": [
   {
-   "id": "fjqQMqWuDCk",
-   "title": "Manni so funny 🤣 lucia gta6 mannilperez gta meme",
-   "views": 2970348,
-   "likes": 25399,
-   "comments": 309,
-   "hours": 22.0,
-   "vph": 135316.7,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "0mUlts3Quh8",
-   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2696160,
-   "likes": 7825,
-   "comments": 63,
-   "hours": 22.1,
-   "vph": 121842.2,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "u0h-sN3V3NM",
-   "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 2403765,
-   "likes": 11003,
-   "comments": 4,
-   "hours": 21.9,
-   "vph": 109530.5,
-   "themes": []
-  },
-  {
-   "id": "fDralBsZMdI",
-   "title": "变成人鱼咯 gta gta6 shorts",
-   "views": 2303536,
-   "likes": 18678,
-   "comments": 11,
-   "hours": 23.4,
-   "vph": 98287.8,
-   "themes": []
-  },
-  {
-   "id": "VitF3GJmGds",
-   "title": "Tell me what you see below gta gta6 shorts kpop",
-   "views": 2250381,
-   "likes": 14614,
-   "comments": 6,
-   "hours": 23.9,
-   "vph": 93982.5,
-   "themes": []
-  },
-  {
-   "id": "6DoUgxcRT80",
-   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1970458,
-   "likes": 5969,
-   "comments": 13,
-   "hours": 21.9,
-   "vph": 89788.6,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
    "id": "htq9_59Z3HA",
    "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 543532,
-   "likes": 3150,
-   "comments": 1,
-   "hours": 6.4,
-   "vph": 84450.8,
+   "views": 1147015,
+   "likes": 4586,
+   "comments": 2,
+   "hours": 9.4,
+   "vph": 121919.2,
    "themes": []
   },
   {
-   "id": "yY0kQwoAiY4",
-   "title": "这是什么？ gta gta6 shorts",
-   "views": 1737675,
-   "likes": 5777,
+   "id": "jsNM3kdkNyU",
+   "title": "It’s all about the surprise gta gta6 shorts",
+   "views": 985225,
+   "likes": 5390,
    "comments": 4,
-   "hours": 21.4,
-   "vph": 81064.1,
+   "hours": 8.9,
+   "vph": 110527.8,
    "themes": []
   },
   {
-   "id": "AmdbzkcOXfc",
-   "title": "13 years era with golden memories 💔🥀 shorts gta5 gta gta6",
-   "views": 1595426,
-   "likes": 0,
-   "comments": 384,
-   "hours": 21.2,
-   "vph": 75280.7,
+   "id": "_C2oEWsfKK4",
+   "title": "Can You Score a Goal in GTA 6?",
+   "views": 1695081,
+   "likes": 35188,
+   "comments": 119,
+   "hours": 23.5,
+   "vph": 72203.9,
+   "themes": []
+  },
+  {
+   "id": "7P0874B6v2A",
+   "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
+   "views": 506893,
+   "likes": 2274,
+   "comments": 0,
+   "hours": 7.9,
+   "vph": 64038.1,
+   "themes": []
+  },
+  {
+   "id": "OotHFjiwEkA",
+   "title": "YOU CAN PLAY GTA IN GTA 6 shorts",
+   "views": 882217,
+   "likes": 72152,
+   "comments": 1936,
+   "hours": 13.9,
+   "vph": 63551.7,
    "themes": []
   },
   {
    "id": "hPfIXfJ9fD4",
    "title": "Cuando Juegas Demasiado GTA 6🤣🔥 comedia",
-   "views": 1021870,
-   "likes": 11603,
-   "comments": 71,
-   "hours": 13.6,
-   "vph": 75160.7,
+   "views": 1042905,
+   "likes": 12167,
+   "comments": 73,
+   "hours": 16.6,
+   "vph": 62948.0,
    "themes": [
     "🧑 Jason & Lucia"
    ]
+  },
+  {
+   "id": "iRh3M6sH5oY",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 647388,
+   "likes": 3289,
+   "comments": 2,
+   "hours": 10.4,
+   "vph": 62169.5,
+   "themes": []
+  },
+  {
+   "id": "h0IWrkOHRr8",
+   "title": "【GTA6】善良な市民 ヒカキンのグラセフ6実況生配信【Day7】〜大晦日に向けて〜",
+   "views": 305832,
+   "likes": 3151,
+   "comments": 0,
+   "hours": 5.4,
+   "vph": 57070.7,
+   "themes": [
+    "🚗 Autos & Crashs"
+   ]
+  },
+  {
+   "id": "hK79txUxn4A",
+   "title": "Jugar GTA 6 o Tu Novia? 💀🤣",
+   "views": 827767,
+   "likes": 16222,
+   "comments": 153,
+   "hours": 15.5,
+   "vph": 53277.6,
+   "themes": []
+  },
+  {
+   "id": "1C-z7S5PG4M",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 446315,
+   "likes": 2015,
+   "comments": 2,
+   "hours": 8.9,
+   "vph": 50082.5,
+   "themes": []
   }
  ],
  "stoerungen": []
