@@ -1,45 +1,48 @@
-# 🎮 Sidequest-Radar – Stand 16.12.2026, 11:00 Uhr
+# 🎮 Sidequest-Radar – Stand 16.12.2026, 14:07 Uhr
 
-Gesichtet: **149 GTA-6-Shorts** der letzten 24 Std. · Median 7.723 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **145 GTA-6-Shorts** der letzten 24 Std. · Median 9.146 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 29 | 29 | 616.349 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts (120.198) | `ZEbHf8s2-pY` |
-| 2 | 🗺️ Orte & Geheimnisse | 14 | 14 | 266.169 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts (120.198) | `ZEbHf8s2-pY` |
-| 3 | 🚗 Autos & Crashs | 22 | 22 | 261.811 | End of an Era… Trevor Watches Everyone Line Up For GTA 6 😭💔 Shorts gt… (52.364) | `HtcawuLTQUA` |
-| 4 | 🌴 Vice City & Leonida | 13 | 10 | 142.285 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (41.642) | `HUMIQEsjHy4` |
-| 5 | 🚓 Polizei & Verfolgung | 9 | 9 | 60.288 | GTA 6 - Military vs N.O.O.S.E. Same Vehicles Comparison gta6 gaming (19.350) | `pqvUeE25bYY` |
-| 6 | 🚁 Flugzeuge & Helis | 5 | 5 | 39.110 | GTA 6 - Military vs N.O.O.S.E. Same Vehicles Comparison gta6 gaming (19.350) | `pqvUeE25bYY` |
-| 7 | 🧍 NPC-Reaktionen | 5 | 5 | 30.450 | GTA 6'DA ATA BİNEBİLİR VE TREN SÜREBİLİR MİYİZ? 🤯 shorts (15.681) | `dyEpoGePC1g` |
-| 8 | 💥 Physik & Glitches | 7 | 7 | 27.442 | 𝐄𝐯𝐞𝐫𝐲 𝐀𝐰𝐚𝐫𝐝 𝐆𝐓𝐀 𝟔 𝐖𝐨𝐧🔥 gta6 grandtheftauto6 (15.361) | `4epid6nM3MQ` |
+| 1 | 🧑 Jason & Lucia | 32 | 31 | 817.172 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts (174.427) | `ZEbHf8s2-pY` |
+| 2 | 🗺️ Orte & Geheimnisse | 15 | 15 | 314.823 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts (174.427) | `ZEbHf8s2-pY` |
+| 3 | 🚗 Autos & Crashs | 24 | 24 | 263.053 | End of an Era… Trevor Watches Everyone Line Up For GTA 6 😭💔 Shorts gt… (50.892) | `HtcawuLTQUA` |
+| 4 | 🐊 Tiere & Natur | 4 | 4 | 98.695 | GTA VI The Shark not want to SLEEP ! gta (39.955) | `-fL0d1yIh1s` |
+| 5 | 🌴 Vice City & Leonida | 10 | 7 | 91.305 | ركب فآلة تنظيف الشوارع وحسبها طوموبيل فـ GTA 6! 😂🚜 (19.469) | `j3sGMy2vebI` |
+| 6 | 🚁 Flugzeuge & Helis | 5 | 4 | 54.384 | GTA 6 - Military vs N.O.O.S.E. Same Vehicles Comparison gta6 gaming (21.557) | `pqvUeE25bYY` |
+| 7 | 🚓 Polizei & Verfolgung | 5 | 5 | 51.312 | GTA 6: Wrong Car 💀 (25.455) | `sNy-tmvTXcs` |
+| 8 | ✈️ Kampfjets & Militär | 3 | 3 | 41.089 | GTA 6 - Military vs N.O.O.S.E. Same Vehicles Comparison gta6 gaming (21.557) | `pqvUeE25bYY` |
+| 9 | 🧍 NPC-Reaktionen | 6 | 6 | 38.378 | GTA 6'DA ATA BİNEBİLİR VE TREN SÜREBİLİR MİYİZ? 🤯 shorts (14.337) | `dyEpoGePC1g` |
+| 10 | 📱 Handy & Social Media | 4 | 3 | 32.455 | PLANE VS TOWER CRASH: GTA 6 VS GTA 5 CAN A PLANE SURVIVE AGAINST TWIN… (14.545) | `L9ROMgjAMS8` |
+| 11 | 💥 Physik & Glitches | 7 | 7 | 18.187 | How to discover both endings of the Bigfoot mission in GTA 6! (5.993) | `cmE15otRsHo` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Likes last digit = ur OREO GTA 6 edition! | 266.283 | 19.8 | `6aAUqJnslis` |
-| GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts | 177.841 | 14.0 | `min8kPC6IIY` |
-| Travel together, share bitter and sweet gta gta6 shorts | 144.564 | 23.0 | `1IzxaBlaR3U` |
-| SIMPSONS in GTA 6!🤫 shorts art gta6 simpsons | 94.714 | 15.2 | `InN4rK--r2M` |
-| Love lives in daily life and every trip gta gta6 shorts kpop | 60.172 | 3.0 | `RNttoOZSjds` |
+| It was boring until this shot gta gta6 shorts | 324.671 | 5.1 | `1YZIvfHrD7I` |
+| It was boring until this shot gta gta6 shorts | 313.364 | 4.1 | `80WRfEKZ0Jg` |
+| It was boring until this shot gta gta6 shorts | 311.863 | 3.1 | `dJT92b0hS4Y` |
+| Likes last digit = ur OREO GTA 6 edition! | 295.748 | 22.9 | `6aAUqJnslis` |
+| GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts | 175.748 | 17.1 | `min8kPC6IIY` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (12) · moments (9) · viral (7) · gaming (6) · face (5) · correct (4) · comedy (4) · ranking (4) · grandtheftauto (3) · life (3)
+gtavi (9) · moments (9) · gaming (7) · funniest (7) · ranking (6) · rockstar (5) · grandtheftauto (4) · correct (4) · life (4) · games (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Likes last digit = ur OREO GTA 6 edition! | 5.263.829 | 19.8 | 266.283 | `6aAUqJnslis` |
-| 2 | GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts | 2.482.759 | 14.0 | 177.841 | `min8kPC6IIY` |
-| 3 | Travel together, share bitter and sweet gta gta6 shorts | 3.325.040 | 23.0 | 144.564 | `1IzxaBlaR3U` |
-| 4 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts | 1.082.350 | 9.0 | 120.198 | `ZEbHf8s2-pY` |
-| 5 | GTA VI Jason Lucia Zombie DIY Cardboard Challenge gta6 shorts gta5 gta | 1.895.088 | 19.0 | 99.806 | `7Xo0t4ZzBDk` |
-| 6 | Cuando No Te Dejan Jugar GTA 6🤣🔥 comedia | 1.514.706 | 15.6 | 96.840 | `ugsKVtYAOP4` |
-| 7 | SIMPSONS in GTA 6!🤫 shorts art gta6 simpsons | 1.444.309 | 15.2 | 94.714 | `InN4rK--r2M` |
-| 8 | Love lives in daily life and every trip gta gta6 shorts kpop | 180.414 | 3.0 | 60.172 | `RNttoOZSjds` |
-| 9 | GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 1.370.386 | 23.6 | 58.140 | `bzn-qrB20gQ` |
-| 10 | What If Jason Eats Nonstop for 24 Hours in GTA 6 😱 | 193.230 | 3.5 | 55.222 | `XeYoWXh_pZ8` |
+| 1 | It was boring until this shot gta gta6 shorts | 1.664.679 | 5.1 | 324.671 | `1YZIvfHrD7I` |
+| 2 | It was boring until this shot gta gta6 shorts | 1.291.773 | 4.1 | 313.364 | `80WRfEKZ0Jg` |
+| 3 | It was boring until this shot gta gta6 shorts | 975.198 | 3.1 | 311.863 | `dJT92b0hS4Y` |
+| 4 | Likes last digit = ur OREO GTA 6 edition! | 6.769.683 | 22.9 | 295.748 | `6aAUqJnslis` |
+| 5 | GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts | 3.002.279 | 17.1 | 175.748 | `min8kPC6IIY` |
+| 6 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts | 2.115.272 | 12.1 | 174.427 | `ZEbHf8s2-pY` |
+| 7 | Rockstar Knew Players Would Try This With Lucia in GTA 6 | 2.266.267 | 17.9 | 126.514 | `_5gq_5_bz0k` |
+| 8 | GTA VI Jason Lucia Zombie DIY Cardboard Challenge gta6 shorts gta5 gta | 2.477.237 | 22.1 | 112.041 | `7Xo0t4ZzBDk` |
+| 9 | SIMPSONS in GTA 6!🤫 shorts art gta6 simpsons | 1.855.562 | 18.4 | 101.002 | `InN4rK--r2M` |
+| 10 | Cuando No Te Dejan Jugar GTA 6🤣🔥 comedia | 1.533.503 | 18.8 | 81.727 | `ugsKVtYAOP4` |

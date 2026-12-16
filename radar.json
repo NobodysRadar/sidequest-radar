@@ -1,255 +1,308 @@
 {
- "stand_utc": "2026-12-16T10:00:23Z",
- "gesichtet": 149,
- "median_vph": 7722.8,
+ "stand_utc": "2026-12-16T13:07:44Z",
+ "gesichtet": 145,
+ "median_vph": 9146.4,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 29,
-   "channels": 29,
-   "vph_sum": 616349,
+   "videos": 32,
+   "channels": 31,
+   "vph_sum": 817172,
    "top": {
     "id": "ZEbHf8s2-pY",
     "title": "GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts",
-    "vph": 120198.2
+    "vph": 174426.6
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 266169,
+   "videos": 15,
+   "channels": 15,
+   "vph_sum": 314823,
    "top": {
     "id": "ZEbHf8s2-pY",
     "title": "GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts",
-    "vph": 120198.2
+    "vph": 174426.6
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 22,
-   "channels": 22,
-   "vph_sum": 261811,
+   "videos": 24,
+   "channels": 24,
+   "vph_sum": 263053,
    "top": {
     "id": "HtcawuLTQUA",
     "title": "End of an Era… Trevor Watches Everyone Line Up For GTA 6 😭💔 Shorts gt…",
-    "vph": 52364.5
+    "vph": 50892.0
+   }
+  },
+  {
+   "theme": "🐊 Tiere & Natur",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 98695,
+   "top": {
+    "id": "-fL0d1yIh1s",
+    "title": "GTA VI The Shark not want to SLEEP ! gta",
+    "vph": 39954.9
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 13,
-   "channels": 10,
-   "vph_sum": 142285,
+   "videos": 10,
+   "channels": 7,
+   "vph_sum": 91305,
    "top": {
-    "id": "HUMIQEsjHy4",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 41642.4
-   }
-  },
-  {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 9,
-   "channels": 9,
-   "vph_sum": 60288,
-   "top": {
-    "id": "pqvUeE25bYY",
-    "title": "GTA 6 - Military vs N.O.O.S.E. Same Vehicles Comparison gta6 gaming",
-    "vph": 19349.6
+    "id": "j3sGMy2vebI",
+    "title": "ركب فآلة تنظيف الشوارع وحسبها طوموبيل فـ GTA 6! 😂🚜",
+    "vph": 19468.8
    }
   },
   {
    "theme": "🚁 Flugzeuge & Helis",
    "videos": 5,
-   "channels": 5,
-   "vph_sum": 39110,
+   "channels": 4,
+   "vph_sum": 54384,
    "top": {
     "id": "pqvUeE25bYY",
     "title": "GTA 6 - Military vs N.O.O.S.E. Same Vehicles Comparison gta6 gaming",
-    "vph": 19349.6
+    "vph": 21557.0
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 51312,
+   "top": {
+    "id": "sNy-tmvTXcs",
+    "title": "GTA 6: Wrong Car 💀",
+    "vph": 25454.8
+   }
+  },
+  {
+   "theme": "✈️ Kampfjets & Militär",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 41089,
+   "top": {
+    "id": "pqvUeE25bYY",
+    "title": "GTA 6 - Military vs N.O.O.S.E. Same Vehicles Comparison gta6 gaming",
+    "vph": 21557.0
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 30450,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 38378,
    "top": {
     "id": "dyEpoGePC1g",
     "title": "GTA 6'DA ATA BİNEBİLİR VE TREN SÜREBİLİR MİYİZ? 🤯 shorts",
-    "vph": 15681.1
+    "vph": 14336.8
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 4,
+   "channels": 3,
+   "vph_sum": 32455,
+   "top": {
+    "id": "L9ROMgjAMS8",
+    "title": "PLANE VS TOWER CRASH: GTA 6 VS GTA 5 CAN A PLANE SURVIVE AGAINST TWIN…",
+    "vph": 14544.6
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 7,
    "channels": 7,
-   "vph_sum": 27442,
+   "vph_sum": 18187,
    "top": {
-    "id": "4epid6nM3MQ",
-    "title": "𝐄𝐯𝐞𝐫𝐲 𝐀𝐰𝐚𝐫𝐝 𝐆𝐓𝐀 𝟔 𝐖𝐨𝐧🔥 gta6 grandtheftauto6",
-    "vph": 15361.3
+    "id": "cmE15otRsHo",
+    "title": "How to discover both endings of the Bigfoot mission in GTA 6!",
+    "vph": 5992.8
    }
   }
  ],
  "geruechte": [
   {
+   "id": "1YZIvfHrD7I",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 1664679,
+   "likes": 11040,
+   "comments": 8,
+   "hours": 5.1,
+   "vph": 324670.8,
+   "themes": []
+  },
+  {
+   "id": "80WRfEKZ0Jg",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 1291773,
+   "likes": 6596,
+   "comments": 2,
+   "hours": 4.1,
+   "vph": 313363.5,
+   "themes": []
+  },
+  {
+   "id": "dJT92b0hS4Y",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 975198,
+   "likes": 5311,
+   "comments": 5,
+   "hours": 3.1,
+   "vph": 311863.2,
+   "themes": []
+  },
+  {
    "id": "6aAUqJnslis",
    "title": "Likes last digit = ur OREO GTA 6 edition!",
-   "views": 5263829,
-   "likes": 33356,
-   "comments": 1279,
-   "hours": 19.8,
-   "vph": 266283.4,
+   "views": 6769683,
+   "likes": 40089,
+   "comments": 1624,
+   "hours": 22.9,
+   "vph": 295747.7,
    "themes": []
   },
   {
    "id": "min8kPC6IIY",
    "title": "GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts",
-   "views": 2482759,
-   "likes": 17499,
-   "comments": 350,
-   "hours": 14.0,
-   "vph": 177841.1,
-   "themes": []
-  },
-  {
-   "id": "1IzxaBlaR3U",
-   "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 3325040,
-   "likes": 14117,
-   "comments": 6,
-   "hours": 23.0,
-   "vph": 144563.5,
-   "themes": []
-  },
-  {
-   "id": "InN4rK--r2M",
-   "title": "SIMPSONS in GTA 6!🤫 shorts art gta6 simpsons",
-   "views": 1444309,
-   "likes": 11103,
-   "comments": 76,
-   "hours": 15.2,
-   "vph": 94714.0,
-   "themes": []
-  },
-  {
-   "id": "RNttoOZSjds",
-   "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
-   "views": 180414,
-   "likes": 1394,
-   "comments": 2,
-   "hours": 3.0,
-   "vph": 60171.6,
+   "views": 3002279,
+   "likes": 20337,
+   "comments": 405,
+   "hours": 17.1,
+   "vph": 175748.2,
    "themes": []
   }
  ],
  "woerter": [
   [
    "gtavi",
-   12
+   9
   ],
   [
    "moments",
    9
   ],
   [
-   "viral",
+   "gaming",
    7
   ],
   [
-   "gaming",
+   "funniest",
+   7
+  ],
+  [
+   "ranking",
    6
   ],
   [
-   "face",
+   "rockstar",
    5
+  ],
+  [
+   "grandtheftauto",
+   4
   ],
   [
    "correct",
    4
   ],
   [
-   "comedy",
-   4
-  ],
-  [
-   "ranking",
-   4
-  ],
-  [
-   "grandtheftauto",
-   3
-  ],
-  [
    "life",
-   3
+   4
+  ],
+  [
+   "games",
+   4
   ]
  ],
  "top10": [
   {
+   "id": "1YZIvfHrD7I",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 1664679,
+   "likes": 11040,
+   "comments": 8,
+   "hours": 5.1,
+   "vph": 324670.8,
+   "themes": []
+  },
+  {
+   "id": "80WRfEKZ0Jg",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 1291773,
+   "likes": 6596,
+   "comments": 2,
+   "hours": 4.1,
+   "vph": 313363.5,
+   "themes": []
+  },
+  {
+   "id": "dJT92b0hS4Y",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 975198,
+   "likes": 5311,
+   "comments": 5,
+   "hours": 3.1,
+   "vph": 311863.2,
+   "themes": []
+  },
+  {
    "id": "6aAUqJnslis",
    "title": "Likes last digit = ur OREO GTA 6 edition!",
-   "views": 5263829,
-   "likes": 33356,
-   "comments": 1279,
-   "hours": 19.8,
-   "vph": 266283.4,
+   "views": 6769683,
+   "likes": 40089,
+   "comments": 1624,
+   "hours": 22.9,
+   "vph": 295747.7,
    "themes": []
   },
   {
    "id": "min8kPC6IIY",
    "title": "GTA 6 New Character Style 🔥 gta gta6 grandtheftauto6 shorts",
-   "views": 2482759,
-   "likes": 17499,
-   "comments": 350,
-   "hours": 14.0,
-   "vph": 177841.1,
-   "themes": []
-  },
-  {
-   "id": "1IzxaBlaR3U",
-   "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 3325040,
-   "likes": 14117,
-   "comments": 6,
-   "hours": 23.0,
-   "vph": 144563.5,
+   "views": 3002279,
+   "likes": 20337,
+   "comments": 405,
+   "hours": 17.1,
+   "vph": 175748.2,
    "themes": []
   },
   {
    "id": "ZEbHf8s2-pY",
    "title": "GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts",
-   "views": 1082350,
-   "likes": 7823,
-   "comments": 562,
-   "hours": 9.0,
-   "vph": 120198.2,
+   "views": 2115272,
+   "likes": 12768,
+   "comments": 936,
+   "hours": 12.1,
+   "vph": 174426.6,
    "themes": [
     "🗺️ Orte & Geheimnisse",
     "🧑 Jason & Lucia"
    ]
   },
   {
-   "id": "7Xo0t4ZzBDk",
-   "title": "GTA VI Jason Lucia Zombie DIY Cardboard Challenge gta6 shorts gta5 gta",
-   "views": 1895088,
-   "likes": 7362,
-   "comments": 4,
-   "hours": 19.0,
-   "vph": 99805.7,
+   "id": "_5gq_5_bz0k",
+   "title": "Rockstar Knew Players Would Try This With Lucia in GTA 6",
+   "views": 2266267,
+   "likes": 22909,
+   "comments": 266,
+   "hours": 17.9,
+   "vph": 126514.4,
    "themes": [
     "🧑 Jason & Lucia"
    ]
   },
   {
-   "id": "ugsKVtYAOP4",
-   "title": "Cuando No Te Dejan Jugar GTA 6🤣🔥 comedia",
-   "views": 1514706,
-   "likes": 12900,
-   "comments": 69,
-   "hours": 15.6,
-   "vph": 96839.7,
+   "id": "7Xo0t4ZzBDk",
+   "title": "GTA VI Jason Lucia Zombie DIY Cardboard Challenge gta6 shorts gta5 gta",
+   "views": 2477237,
+   "likes": 7987,
+   "comments": 4,
+   "hours": 22.1,
+   "vph": 112041.2,
    "themes": [
     "🧑 Jason & Lucia"
    ]
@@ -257,41 +310,21 @@
   {
    "id": "InN4rK--r2M",
    "title": "SIMPSONS in GTA 6!🤫 shorts art gta6 simpsons",
-   "views": 1444309,
-   "likes": 11103,
-   "comments": 76,
-   "hours": 15.2,
-   "vph": 94714.0,
+   "views": 1855562,
+   "likes": 15255,
+   "comments": 102,
+   "hours": 18.4,
+   "vph": 101002.5,
    "themes": []
   },
   {
-   "id": "RNttoOZSjds",
-   "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
-   "views": 180414,
-   "likes": 1394,
-   "comments": 2,
-   "hours": 3.0,
-   "vph": 60171.6,
-   "themes": []
-  },
-  {
-   "id": "bzn-qrB20gQ",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 1370386,
-   "likes": 0,
-   "comments": 1,
-   "hours": 23.6,
-   "vph": 58140.5,
-   "themes": []
-  },
-  {
-   "id": "XeYoWXh_pZ8",
-   "title": "What If Jason Eats Nonstop for 24 Hours in GTA 6 😱",
-   "views": 193230,
-   "likes": 12499,
-   "comments": 443,
-   "hours": 3.5,
-   "vph": 55221.9,
+   "id": "ugsKVtYAOP4",
+   "title": "Cuando No Te Dejan Jugar GTA 6🤣🔥 comedia",
+   "views": 1533503,
+   "likes": 13391,
+   "comments": 70,
+   "hours": 18.8,
+   "vph": 81727.2,
    "themes": [
     "🧑 Jason & Lucia"
    ]
