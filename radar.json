@@ -1,105 +1,94 @@
 {
- "stand_utc": "2026-12-17T13:03:09Z",
- "gesichtet": 159,
- "median_vph": 8306.6,
+ "stand_utc": "2026-12-17T15:50:43Z",
+ "gesichtet": 160,
+ "median_vph": 7692.95,
  "trends": [
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 21,
-   "channels": 21,
-   "vph_sum": 292329,
-   "top": {
-    "id": "-5d8vXmQyp0",
-    "title": "NO Hagas Esto en GTA 6⚠️😳 comedia",
-    "vph": 86447.8
-   }
-  },
-  {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 18,
-   "channels": 12,
-   "vph_sum": 238195,
+   "videos": 15,
+   "channels": 15,
+   "vph_sum": 559415,
    "top": {
     "id": "ha8IJNqtUMU",
     "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 68358.5
+    "vph": 153557.5
+   }
+  },
+  {
+   "theme": "🧑 Jason & Lucia",
+   "videos": 22,
+   "channels": 22,
+   "vph_sum": 241247,
+   "top": {
+    "id": "-5d8vXmQyp0",
+    "title": "NO Hagas Esto en GTA 6⚠️😳 comedia",
+    "vph": 77631.3
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
    "videos": 20,
    "channels": 20,
-   "vph_sum": 164005,
+   "vph_sum": 97340,
    "top": {
-    "id": "IlVG06liOuM",
-    "title": "1 Best Driver In GTA VI Grand Theft Auto VI",
-    "vph": 29131.9
+    "id": "VLtQZ-UwWDU",
+    "title": "GTA 6 ൽ Pennywise കണ്ടോ!? 😱🔥 shorts gta6 funny games gta",
+    "vph": 10710.3
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 71358,
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 40762,
    "top": {
-    "id": "_P7Nz-586Ik",
-    "title": "GTA 6’s Biggest Unsolved Mystery",
-    "vph": 44901.3
-   }
-  },
-  {
-   "theme": "🎱 Aktivitäten & Alltag",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 33794,
-   "top": {
-    "id": "Q0J3-hlqmIM",
-    "title": "Insane Gym Lifehack In GTA 6 gta6 gtavi gtaonline",
-    "vph": 15199.0
-   }
-  },
-  {
-   "theme": "🚁 Flugzeuge & Helis",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 24651,
-   "top": {
-    "id": "xh0S_Oj-9oA",
-    "title": "ركب فجرّار الطيارة وحسبو طوموبيل سبور فـ GTA 6! 😂✈️",
-    "vph": 9920.1
+    "id": "VLtQZ-UwWDU",
+    "title": "GTA 6 ൽ Pennywise കണ്ടോ!? 😱🔥 shorts gta6 funny games gta",
+    "vph": 10710.3
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 6,
    "channels": 6,
-   "vph_sum": 20869,
+   "vph_sum": 39898,
    "top": {
     "id": "zpf1kwRIBqM",
     "title": "Physics Comparison – RDR2 vs GTA 6 💥 rdr2 gta6 rockstargames gaming c…",
-    "vph": 14717.5
+    "vph": 19406.4
+   }
+  },
+  {
+   "theme": "🎱 Aktivitäten & Alltag",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 25174,
+   "top": {
+    "id": "nAzWcxQRSlw",
+    "title": "Plane VS Pool ✈️💥🌊 (GTA 3 ➡️ GTA 6) gta gta6 gta5 gtav gtavi",
+    "vph": 13837.3
+   }
+  },
+  {
+   "theme": "🚁 Flugzeuge & Helis",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 22998,
+   "top": {
+    "id": "nAzWcxQRSlw",
+    "title": "Plane VS Pool ✈️💥🌊 (GTA 3 ➡️ GTA 6) gta gta6 gta5 gtav gtavi",
+    "vph": 13837.3
    }
   },
   {
    "theme": "📱 Handy & Social Media",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 8883,
+   "vph_sum": 11012,
    "top": {
-    "id": "HyBNM_I4dF8",
-    "title": "Space Paithiyam in GTA 6 😂😂 shorts",
-    "vph": 3545.1
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 5031,
-   "top": {
-    "id": "JmnxkAMM8uA",
-    "title": "🔴LIVE ➡️ GTA 6 CONTINUA A SURPREENDER ➡️ !loja ➡️ REACTS DAS BOAS",
-    "vph": 3288.0
+    "id": "8ded_aLOO1g",
+    "title": "ACHOU UM GTA 6 NA RUA E SAIU COM O KIT COMPLETO 😱🔥🎮 ps5 gta6 gta kleb…",
+    "vph": 5392.1
    }
   }
  ],
@@ -107,51 +96,51 @@
   {
    "id": "QvcMFxul9cc",
    "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
-   "views": 660139,
-   "likes": 6761,
+   "views": 1735563,
+   "likes": 13351,
    "comments": 2,
-   "hours": 3.0,
-   "vph": 216706.5,
+   "hours": 5.8,
+   "vph": 297228.8,
    "themes": []
   },
   {
    "id": "EyTHFi87k_A",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 1220814,
-   "likes": 5726,
-   "comments": 5,
-   "hours": 6.1,
-   "vph": 201727.7,
+   "views": 1912007,
+   "likes": 7310,
+   "comments": 8,
+   "hours": 8.8,
+   "vph": 216175.4,
    "themes": []
   },
   {
    "id": "2Fa_PeFG4kQ",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 1228700,
-   "likes": 8734,
+   "views": 2138067,
+   "likes": 10902,
    "comments": 2,
-   "hours": 8.0,
-   "vph": 152720.8,
+   "hours": 10.8,
+   "vph": 197269.3,
    "themes": []
   },
   {
-   "id": "Pfp9VgEuEnQ",
-   "title": "Gta 6 Aura... 🔥",
-   "views": 1640982,
-   "likes": 0,
-   "comments": 9151,
-   "hours": 21.5,
-   "vph": 76357.8,
+   "id": "ttAkVE1ZpL4",
+   "title": "GTA6 ft.BUA VS MAASI💀😂 chetanmonga comedy shorts gta6",
+   "views": 1243037,
+   "likes": 26214,
+   "comments": 56,
+   "hours": 6.8,
+   "vph": 181686.8,
    "themes": []
   },
   {
-   "id": "m0mQOwV9atA",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 524595,
-   "likes": 2882,
-   "comments": 1,
-   "hours": 7.5,
-   "vph": 69553.3,
+   "id": "e9R3yPYgMZw",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 657316,
+   "likes": 3754,
+   "comments": 4,
+   "hours": 6.8,
+   "vph": 96048.4,
    "themes": []
   }
  ],
@@ -162,38 +151,38 @@
   ],
   [
    "viral",
-   8
+   10
   ],
   [
    "trend",
-   6
+   9
   ],
   [
    "city",
-   6
+   9
   ],
   [
    "vice",
-   6
+   9
+  ],
+  [
+   "gaming",
+   9
+  ],
+  [
+   "moments",
+   8
   ],
   [
    "games",
    6
   ],
   [
-   "gaming",
+   "ranking",
    6
   ],
   [
-   "moments",
-   6
-  ],
-  [
-   "aura",
-   5
-  ],
-  [
-   "memes",
+   "clap",
    5
   ]
  ],
@@ -201,108 +190,110 @@
   {
    "id": "QvcMFxul9cc",
    "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
-   "views": 660139,
-   "likes": 6761,
+   "views": 1735563,
+   "likes": 13351,
    "comments": 2,
-   "hours": 3.0,
-   "vph": 216706.5,
+   "hours": 5.8,
+   "vph": 297228.8,
    "themes": []
   },
   {
    "id": "EyTHFi87k_A",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 1220814,
-   "likes": 5726,
-   "comments": 5,
-   "hours": 6.1,
-   "vph": 201727.7,
+   "views": 1912007,
+   "likes": 7310,
+   "comments": 8,
+   "hours": 8.8,
+   "vph": 216175.4,
    "themes": []
   },
   {
    "id": "2Fa_PeFG4kQ",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 1228700,
-   "likes": 8734,
+   "views": 2138067,
+   "likes": 10902,
    "comments": 2,
-   "hours": 8.0,
-   "vph": 152720.8,
+   "hours": 10.8,
+   "vph": 197269.3,
    "themes": []
   },
   {
-   "id": "-5d8vXmQyp0",
-   "title": "NO Hagas Esto en GTA 6⚠️😳 comedia",
-   "views": 1702360,
-   "likes": 14307,
-   "comments": 44,
-   "hours": 19.7,
-   "vph": 86447.8,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "Pfp9VgEuEnQ",
-   "title": "Gta 6 Aura... 🔥",
-   "views": 1640982,
-   "likes": 0,
-   "comments": 9151,
-   "hours": 21.5,
-   "vph": 76357.8,
-   "themes": []
-  },
-  {
-   "id": "m0mQOwV9atA",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 524595,
-   "likes": 2882,
-   "comments": 1,
-   "hours": 7.5,
-   "vph": 69553.3,
+   "id": "ttAkVE1ZpL4",
+   "title": "GTA6 ft.BUA VS MAASI💀😂 chetanmonga comedy shorts gta6",
+   "views": 1243037,
+   "likes": 26214,
+   "comments": 56,
+   "hours": 6.8,
+   "vph": 181686.8,
    "themes": []
   },
   {
    "id": "ha8IJNqtUMU",
    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 447415,
+   "views": 1433926,
    "likes": 0,
-   "comments": 5,
-   "hours": 6.5,
-   "vph": 68358.5,
+   "comments": 9,
+   "hours": 9.3,
+   "vph": 153557.5,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "SqMNQLVcmrQ",
-   "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
-   "views": 274665,
-   "likes": 2093,
-   "comments": 2,
-   "hours": 4.1,
-   "vph": 67788.5,
-   "themes": []
-  },
-  {
-   "id": "zkYvzAoiUM4",
-   "title": "Making Mr Beast x Thea to Jason x Lucia from GTA VI 🤩! gta6 grandthef…",
-   "views": 1371301,
-   "likes": 6279,
-   "comments": 19,
-   "hours": 20.9,
-   "vph": 65585.9,
+   "id": "SJrh4-QXo4s",
+   "title": "😱Gangnam style👅 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 823887,
+   "likes": 27955,
+   "comments": 312,
+   "hours": 6.3,
+   "vph": 129922.6,
    "themes": [
-    "🧑 Jason & Lucia"
+    "🌴 Vice City & Leonida"
    ]
   },
   {
    "id": "e9R3yPYgMZw",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 257332,
-   "likes": 2215,
-   "comments": 3,
-   "hours": 4.1,
-   "vph": 63528.1,
+   "views": 657316,
+   "likes": 3754,
+   "comments": 4,
+   "hours": 6.8,
+   "vph": 96048.4,
    "themes": []
+  },
+  {
+   "id": "aBFXZj2szrQ",
+   "title": "Ordinary days shine because of you gta gta6 shorts",
+   "views": 849020,
+   "likes": 4464,
+   "comments": 3,
+   "hours": 10.8,
+   "vph": 78317.0,
+   "themes": []
+  },
+  {
+   "id": "-5d8vXmQyp0",
+   "title": "NO Hagas Esto en GTA 6⚠️😳 comedia",
+   "views": 1745561,
+   "likes": 15233,
+   "comments": 45,
+   "hours": 22.5,
+   "vph": 77631.3,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
+  },
+  {
+   "id": "zkYvzAoiUM4",
+   "title": "Making Mr Beast x Thea to Jason x Lucia from GTA VI 🤩! gta6 grandthef…",
+   "views": 1824321,
+   "likes": 8160,
+   "comments": 22,
+   "hours": 23.7,
+   "vph": 76971.1,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
   }
  ],
  "stoerungen": []
