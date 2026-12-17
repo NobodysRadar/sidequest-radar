@@ -1,44 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 16.12.2026, 22:50 Uhr
+# 🎮 Sidequest-Radar – Stand 17.12.2026, 02:11 Uhr
 
-Gesichtet: **150 GTA-6-Shorts** der letzten 24 Std. · Median 11.062 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **154 GTA-6-Shorts** der letzten 24 Std. · Median 9.622 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 15 | 15 | 518.866 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts (173.444) | `ZEbHf8s2-pY` |
-| 2 | 🗺️ Orte & Geheimnisse | 12 | 11 | 246.711 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts (173.444) | `ZEbHf8s2-pY` |
-| 3 | 🌴 Vice City & Leonida | 8 | 8 | 219.989 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (146.146) | `yITAvoJ5KIQ` |
-| 4 | 🚗 Autos & Crashs | 21 | 20 | 184.210 | Fortuner के अंदर GTA 6 चला दिया🤯!Car Power Inverter shorts (69.898) | `TT0lX4Klh-I` |
-| 5 | 💥 Physik & Glitches | 10 | 10 | 45.288 | GTA 6 train vs oil tanker gta5 gta6 (11.264) | `n7oGq_xXhBQ` |
-| 6 | 🔫 Waffen & Überfälle | 5 | 5 | 22.048 | NEVER SAVE NICOLE DURING THE HEIST IN GTA 6 gta gta6 gtavi (13.694) | `8fbh9VdJ3NY` |
-| 7 | 🧍 NPC-Reaktionen | 6 | 6 | 17.840 | GTA 6 How To Flying Kick NPCs 💥 (8.101) | `q6SM_rxBVVs` |
+| 1 | 🧑 Jason & Lucia | 16 | 16 | 353.868 | NO Hagas Esto en GTA 6⚠️😳 comedia (155.785) | `-5d8vXmQyp0` |
+| 2 | 🌴 Vice City & Leonida | 17 | 15 | 311.734 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (169.241) | `yITAvoJ5KIQ` |
+| 3 | 🚗 Autos & Crashs | 19 | 19 | 132.027 | Fortuner के अंदर GTA 6 चला दिया🤯!Car Power Inverter shorts (52.155) | `TT0lX4Klh-I` |
+| 4 | 🗺️ Orte & Geheimnisse | 10 | 10 | 76.589 | GTA 6’s Biggest Unsolved Mystery (48.172) | `_P7Nz-586Ik` |
+| 5 | 💥 Physik & Glitches | 10 | 10 | 39.893 | Glitch بيزيد الحب ويقلل الإجرام بجي تي أي 6 GTA 6 Love Glitch (9.826) | `w8mwcJcTni0` |
+| 6 | 🔫 Waffen & Überfälle | 4 | 4 | 33.873 | NEVER SAVE NICOLE DURING THE HEIST IN GTA 6 gta gta6 gtavi (22.567) | `8fbh9VdJ3NY` |
+| 7 | 📱 Handy & Social Media | 3 | 3 | 2.147 | This Techno Gamerz GTA 5 episode was PEAK (1.508) | `KPKiP01cRzg` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| 这波操作，我给满分 gta gta6 shorts | 513.285 | 10.8 | `ys2IXEMdVec` |
-| It was boring until this shot gta gta6 shorts | 383.009 | 13.8 | `1YZIvfHrD7I` |
-| Ordinary days shine because of you gta gta6 shorts | 379.831 | 14.8 | `Gfe8EKrpTBs` |
-| It was boring until this shot gta gta6 shorts | 222.164 | 12.8 | `80WRfEKZ0Jg` |
-| GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 203.894 | 11.3 | `39R_Kpz-bcA` |
+| It was boring until this shot gta gta6 shorts | 494.351 | 15.2 | `dJT92b0hS4Y` |
+| 这波操作，我给满分 gta gta6 shorts | 413.282 | 14.2 | `ys2IXEMdVec` |
+| It was boring until this shot gta gta6 shorts | 328.332 | 17.2 | `1YZIvfHrD7I` |
+| Ordinary days shine because of you gta gta6 shorts | 316.770 | 18.2 | `Gfe8EKrpTBs` |
+| It was boring until this shot gta gta6 shorts | 185.403 | 16.2 | `80WRfEKZ0Jg` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (11) · moments (10) · ranking (7) · style (7) · city (6) · viral (6) · trend (6) · gaming (6) · funniest (6) · vice (5)
+moments (11) · city (10) · vice (9) · viral (9) · trend (8) · gtavi (8) · style (7) · gaming (7) · trending (6) · gangnam (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | 这波操作，我给满分 gta gta6 shorts | 5.561.414 | 10.8 | 513.285 | `ys2IXEMdVec` |
-| 2 | It was boring until this shot gta gta6 shorts | 5.302.198 | 13.8 | 383.009 | `1YZIvfHrD7I` |
-| 3 | Ordinary days shine because of you gta gta6 shorts | 5.635.714 | 14.8 | 379.831 | `Gfe8EKrpTBs` |
-| 4 | It was boring until this shot gta gta6 shorts | 2.852.269 | 12.8 | 222.164 | `80WRfEKZ0Jg` |
-| 5 | GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 2.307.834 | 11.3 | 203.894 | `39R_Kpz-bcA` |
-| 6 | GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts | 3.615.147 | 20.8 | 173.444 | `ZEbHf8s2-pY` |
-| 7 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.055.494 | 12.8 | 160.093 | `6zBNU6-NDFY` |
-| 8 | Travel together, share bitter and sweet gta gta6 shorts | 1.676.221 | 10.8 | 154.590 | `8Vie4g7OjPY` |
-| 9 | NO Hagas Esto en GTA 6⚠️😳 comedia | 665.691 | 4.5 | 148.428 | `-5d8vXmQyp0` |
-| 10 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.437.702 | 9.8 | 146.146 | `yITAvoJ5KIQ` |
+| 1 | It was boring until this shot gta gta6 shorts | 7.506.354 | 15.2 | 494.351 | `dJT92b0hS4Y` |
+| 2 | 这波操作，我给满分 gta gta6 shorts | 5.858.661 | 14.2 | 413.282 | `ys2IXEMdVec` |
+| 3 | It was boring until this shot gta gta6 shorts | 5.642.243 | 17.2 | 328.332 | `1YZIvfHrD7I` |
+| 4 | Ordinary days shine because of you gta gta6 shorts | 5.758.386 | 18.2 | 316.770 | `Gfe8EKrpTBs` |
+| 5 | It was boring until this shot gta gta6 shorts | 2.999.740 | 16.2 | 185.403 | `80WRfEKZ0Jg` |
+| 6 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 2.230.332 | 13.2 | 169.241 | `yITAvoJ5KIQ` |
+| 7 | GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo | 2.335.007 | 14.7 | 159.279 | `39R_Kpz-bcA` |
+| 8 | NO Hagas Esto en GTA 6⚠️😳 comedia | 1.219.165 | 7.8 | 155.785 | `-5d8vXmQyp0` |
+| 9 | Travel together, share bitter and sweet gta gta6 shorts | 1.835.562 | 14.2 | 129.411 | `8Vie4g7OjPY` |
+| 10 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 2.093.893 | 16.2 | 129.409 | `6zBNU6-NDFY` |

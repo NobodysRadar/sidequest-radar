@@ -1,287 +1,284 @@
 {
- "stand_utc": "2026-12-16T21:50:42Z",
- "gesichtet": 150,
- "median_vph": 11061.650000000001,
+ "stand_utc": "2026-12-17T01:11:10Z",
+ "gesichtet": 154,
+ "median_vph": 9622.05,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 15,
-   "channels": 15,
-   "vph_sum": 518866,
+   "videos": 16,
+   "channels": 16,
+   "vph_sum": 353868,
    "top": {
-    "id": "ZEbHf8s2-pY",
-    "title": "GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts",
-    "vph": 173444.3
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 12,
-   "channels": 11,
-   "vph_sum": 246711,
-   "top": {
-    "id": "ZEbHf8s2-pY",
-    "title": "GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts",
-    "vph": 173444.3
+    "id": "-5d8vXmQyp0",
+    "title": "NO Hagas Esto en GTA 6⚠️😳 comedia",
+    "vph": 155785.1
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 219989,
+   "videos": 17,
+   "channels": 15,
+   "vph_sum": 311734,
    "top": {
     "id": "yITAvoJ5KIQ",
     "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 146146.0
+    "vph": 169241.0
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 21,
-   "channels": 20,
-   "vph_sum": 184210,
+   "videos": 19,
+   "channels": 19,
+   "vph_sum": 132027,
    "top": {
     "id": "TT0lX4Klh-I",
     "title": "Fortuner के अंदर GTA 6 चला दिया🤯!Car Power Inverter shorts",
-    "vph": 69898.2
+    "vph": 52155.1
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 76589,
+   "top": {
+    "id": "_P7Nz-586Ik",
+    "title": "GTA 6’s Biggest Unsolved Mystery",
+    "vph": 48172.1
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 10,
    "channels": 10,
-   "vph_sum": 45288,
+   "vph_sum": 39893,
    "top": {
-    "id": "n7oGq_xXhBQ",
-    "title": "GTA 6 train vs oil tanker gta5 gta6",
-    "vph": 11263.6
+    "id": "w8mwcJcTni0",
+    "title": "Glitch بيزيد الحب ويقلل الإجرام بجي تي أي 6 GTA 6 Love Glitch",
+    "vph": 9826.1
    }
   },
   {
    "theme": "🔫 Waffen & Überfälle",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 22048,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 33873,
    "top": {
     "id": "8fbh9VdJ3NY",
     "title": "NEVER SAVE NICOLE DURING THE HEIST IN GTA 6 gta gta6 gtavi",
-    "vph": 13694.4
+    "vph": 22567.3
    }
   },
   {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 17840,
+   "theme": "📱 Handy & Social Media",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 2147,
    "top": {
-    "id": "q6SM_rxBVVs",
-    "title": "GTA 6 How To Flying Kick NPCs 💥",
-    "vph": 8101.2
+    "id": "KPKiP01cRzg",
+    "title": "This Techno Gamerz GTA 5 episode was PEAK",
+    "vph": 1507.7
    }
   }
  ],
  "geruechte": [
   {
+   "id": "dJT92b0hS4Y",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 7506354,
+   "likes": 26630,
+   "comments": 16,
+   "hours": 15.2,
+   "vph": 494350.6,
+   "themes": []
+  },
+  {
    "id": "ys2IXEMdVec",
    "title": "这波操作，我给满分 gta gta6 shorts",
-   "views": 5561414,
-   "likes": 22843,
+   "views": 5858661,
+   "likes": 23944,
    "comments": 11,
-   "hours": 10.8,
-   "vph": 513285.4,
+   "hours": 14.2,
+   "vph": 413282.0,
    "themes": []
   },
   {
    "id": "1YZIvfHrD7I",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 5302198,
-   "likes": 23443,
-   "comments": 12,
-   "hours": 13.8,
-   "vph": 383008.7,
+   "views": 5642243,
+   "likes": 25301,
+   "comments": 13,
+   "hours": 17.2,
+   "vph": 328332.3,
    "themes": []
   },
   {
    "id": "Gfe8EKrpTBs",
    "title": "Ordinary days shine because of you gta gta6 shorts",
-   "views": 5635714,
-   "likes": 24094,
+   "views": 5758386,
+   "likes": 24575,
    "comments": 8,
-   "hours": 14.8,
-   "vph": 379830.8,
+   "hours": 18.2,
+   "vph": 316770.1,
    "themes": []
   },
   {
    "id": "80WRfEKZ0Jg",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2852269,
-   "likes": 10204,
+   "views": 2999740,
+   "likes": 10866,
    "comments": 4,
-   "hours": 12.8,
-   "vph": 222164.5,
-   "themes": []
-  },
-  {
-   "id": "39R_Kpz-bcA",
-   "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 2307834,
-   "likes": 10217,
-   "comments": 3,
-   "hours": 11.3,
-   "vph": 203893.5,
+   "hours": 16.2,
+   "vph": 185403.2,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gtavi",
+   "moments",
    11
   ],
   [
-   "moments",
+   "city",
    10
   ],
   [
-   "ranking",
-   7
+   "vice",
+   9
+  ],
+  [
+   "viral",
+   9
+  ],
+  [
+   "trend",
+   8
+  ],
+  [
+   "gtavi",
+   8
   ],
   [
    "style",
    7
   ],
   [
-   "city",
-   6
-  ],
-  [
-   "viral",
-   6
-  ],
-  [
-   "trend",
-   6
-  ],
-  [
    "gaming",
+   7
+  ],
+  [
+   "trending",
    6
   ],
   [
-   "funniest",
-   6
-  ],
-  [
-   "vice",
+   "gangnam",
    5
   ]
  ],
  "top10": [
   {
+   "id": "dJT92b0hS4Y",
+   "title": "It was boring until this shot gta gta6 shorts",
+   "views": 7506354,
+   "likes": 26630,
+   "comments": 16,
+   "hours": 15.2,
+   "vph": 494350.6,
+   "themes": []
+  },
+  {
    "id": "ys2IXEMdVec",
    "title": "这波操作，我给满分 gta gta6 shorts",
-   "views": 5561414,
-   "likes": 22843,
+   "views": 5858661,
+   "likes": 23944,
    "comments": 11,
-   "hours": 10.8,
-   "vph": 513285.4,
+   "hours": 14.2,
+   "vph": 413282.0,
    "themes": []
   },
   {
    "id": "1YZIvfHrD7I",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 5302198,
-   "likes": 23443,
-   "comments": 12,
-   "hours": 13.8,
-   "vph": 383008.7,
+   "views": 5642243,
+   "likes": 25301,
+   "comments": 13,
+   "hours": 17.2,
+   "vph": 328332.3,
    "themes": []
   },
   {
    "id": "Gfe8EKrpTBs",
    "title": "Ordinary days shine because of you gta gta6 shorts",
-   "views": 5635714,
-   "likes": 24094,
+   "views": 5758386,
+   "likes": 24575,
    "comments": 8,
-   "hours": 14.8,
-   "vph": 379830.8,
+   "hours": 18.2,
+   "vph": 316770.1,
    "themes": []
   },
   {
    "id": "80WRfEKZ0Jg",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2852269,
-   "likes": 10204,
+   "views": 2999740,
+   "likes": 10866,
    "comments": 4,
-   "hours": 12.8,
-   "vph": 222164.5,
+   "hours": 16.2,
+   "vph": 185403.2,
    "themes": []
+  },
+  {
+   "id": "yITAvoJ5KIQ",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 2230332,
+   "likes": 0,
+   "comments": 1369,
+   "hours": 13.2,
+   "vph": 169241.0,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   },
   {
    "id": "39R_Kpz-bcA",
    "title": "GTA VI mei spiderman comedy funny cutebaby shortsfeed viralvideo",
-   "views": 2307834,
-   "likes": 10217,
+   "views": 2335007,
+   "likes": 10323,
    "comments": 3,
-   "hours": 11.3,
-   "vph": 203893.5,
-   "themes": []
-  },
-  {
-   "id": "ZEbHf8s2-pY",
-   "title": "GTA 6 Jason & Lucia ❤️ Which One Is Correct? 1 or 2? 👀 shorts",
-   "views": 3615147,
-   "likes": 18638,
-   "comments": 1480,
-   "hours": 20.8,
-   "vph": 173444.3,
-   "themes": [
-    "🗺️ Orte & Geheimnisse",
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "6zBNU6-NDFY",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 2055494,
-   "likes": 8734,
-   "comments": 3,
-   "hours": 12.8,
-   "vph": 160092.9,
-   "themes": []
-  },
-  {
-   "id": "8Vie4g7OjPY",
-   "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 1676221,
-   "likes": 6506,
-   "comments": 5,
-   "hours": 10.8,
-   "vph": 154590.3,
+   "hours": 14.7,
+   "vph": 159279.3,
    "themes": []
   },
   {
    "id": "-5d8vXmQyp0",
    "title": "NO Hagas Esto en GTA 6⚠️😳 comedia",
-   "views": 665691,
-   "likes": 9447,
-   "comments": 32,
-   "hours": 4.5,
-   "vph": 148428.3,
+   "views": 1219165,
+   "likes": 12233,
+   "comments": 39,
+   "hours": 7.8,
+   "vph": 155785.1,
    "themes": [
     "🧑 Jason & Lucia"
    ]
   },
   {
-   "id": "yITAvoJ5KIQ",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1437702,
-   "likes": 0,
-   "comments": 1045,
-   "hours": 9.8,
-   "vph": 146146.0,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
+   "id": "8Vie4g7OjPY",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 1835562,
+   "likes": 6958,
+   "comments": 7,
+   "hours": 14.2,
+   "vph": 129410.8,
+   "themes": []
+  },
+  {
+   "id": "6zBNU6-NDFY",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 2093893,
+   "likes": 8883,
+   "comments": 3,
+   "hours": 16.2,
+   "vph": 129409.4,
+   "themes": []
   }
  ],
  "stoerungen": []
