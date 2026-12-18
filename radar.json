@@ -1,105 +1,105 @@
 {
- "stand_utc": "2026-12-18T18:57:48Z",
- "gesichtet": 153,
- "median_vph": 10819.9,
+ "stand_utc": "2026-12-18T21:45:26Z",
+ "gesichtet": 158,
+ "median_vph": 10716.15,
  "trends": [
   {
-   "theme": "🚗 Autos & Crashs",
-   "videos": 19,
-   "channels": 19,
-   "vph_sum": 387523,
-   "top": {
-    "id": "gZl74sngS_w",
-    "title": "If My Brother Steals GTA 6’s Police Lamborghini, He Wins a Real Spide…",
-    "vph": 127064.4
-   }
-  },
-  {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 13,
-   "channels": 12,
-   "vph_sum": 381604,
+   "videos": 21,
+   "channels": 20,
+   "vph_sum": 447096,
    "top": {
     "id": "tGvf2M4ITHY",
     "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
-    "vph": 109731.2
-   }
-  },
-  {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 265100,
-   "top": {
-    "id": "gZl74sngS_w",
-    "title": "If My Brother Steals GTA 6’s Police Lamborghini, He Wins a Real Spide…",
-    "vph": 127064.4
+    "vph": 121505.7
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 15,
-   "channels": 15,
-   "vph_sum": 258430,
+   "videos": 21,
+   "channels": 20,
+   "vph_sum": 395115,
    "top": {
     "id": "tGvf2M4ITHY",
     "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
-    "vph": 109731.2
+    "vph": 121505.7
+   }
+  },
+  {
+   "theme": "🚗 Autos & Crashs",
+   "videos": 21,
+   "channels": 20,
+   "vph_sum": 374986,
+   "top": {
+    "id": "tGvf2M4ITHY",
+    "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
+    "vph": 121505.7
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 8,
+   "channels": 7,
+   "vph_sum": 319327,
+   "top": {
+    "id": "tGvf2M4ITHY",
+    "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
+    "vph": 121505.7
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 147408,
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 150949,
    "top": {
     "id": "tGvf2M4ITHY",
     "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
-    "vph": 109731.2
+    "vph": 121505.7
    }
   },
   {
    "theme": "📱 Handy & Social Media",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 115722,
+   "vph_sum": 129893,
    "top": {
     "id": "tGvf2M4ITHY",
     "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
-    "vph": 109731.2
+    "vph": 121505.7
+   }
+  },
+  {
+   "theme": "✈️ Kampfjets & Militär",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 129063,
+   "top": {
+    "id": "tGvf2M4ITHY",
+    "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
+    "vph": 121505.7
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 13,
-   "channels": 13,
-   "vph_sum": 85360,
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 63130,
    "top": {
-    "id": "7I7-z-dDhFU",
-    "title": "GTA 6's World Reacts to Your Actions gaming",
-    "vph": 29399.6
-   }
-  },
-  {
-   "theme": "🚤 Boote & Wasser",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 76658,
-   "top": {
-    "id": "vdvVy3qZ8uw",
-    "title": "حسبها لعبة سهلة فـ GTA 6 😂🌊",
-    "vph": 71442.4
+    "id": "ozr0GW7SvBQ",
+    "title": "I Found a Man Who CAN'T DIE in GTA 6! 😱 shorts",
+    "vph": 10736.3
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 57246,
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 30768,
    "top": {
-    "id": "1R3__U0X7o4",
-    "title": "\"jingle hell\"😭✌️ meme funny gta6 music fail school",
-    "vph": 35851.7
+    "id": "Ud95k3FJVeA",
+    "title": "The FASTEST way to get rich in GTA 6 💸 gta6 gtavi moneyglitch",
+    "vph": 10265.7
    }
   }
  ],
@@ -107,198 +107,206 @@
   {
    "id": "K1oWs9JjzZg",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 3460097,
-   "likes": 25640,
-   "comments": 15,
-   "hours": 7.0,
-   "vph": 496933.1,
-   "themes": []
-  },
-  {
-   "id": "97zGi_XnZC4",
-   "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 5528431,
-   "likes": 16173,
-   "comments": 7,
-   "hours": 12.0,
-   "vph": 462474.9,
+   "views": 4111721,
+   "likes": 27988,
+   "comments": 18,
+   "hours": 9.8,
+   "vph": 421416.9,
    "themes": []
   },
   {
    "id": "kOc8_gk7Rnk",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 5511617,
-   "likes": 38781,
-   "comments": 4,
-   "hours": 12.0,
-   "vph": 460789.9,
+   "views": 6201090,
+   "likes": 44888,
+   "comments": 8,
+   "hours": 14.8,
+   "vph": 420263.9,
    "themes": []
   },
   {
-   "id": "kow7OsYeiiI",
-   "title": "gta gta6 shorts",
-   "views": 4994177,
-   "likes": 19997,
-   "comments": 8,
-   "hours": 24.0,
-   "vph": 208410.4,
+   "id": "97zGi_XnZC4",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 5700461,
+   "likes": 17749,
+   "comments": 7,
+   "hours": 14.7,
+   "vph": 386524.2,
    "themes": []
   },
   {
    "id": "osQ1OMXkkzg",
    "title": "Тут много хейтеров GTA 6?",
-   "views": 1396457,
-   "likes": 55351,
-   "comments": 1002,
-   "hours": 9.4,
-   "vph": 147840.8,
+   "views": 1635977,
+   "likes": 60734,
+   "comments": 1098,
+   "hours": 12.2,
+   "vph": 133661.8,
+   "themes": []
+  },
+  {
+   "id": "EiDMwb0ofig",
+   "title": "GTA VI Mai spiderman 🤯 comedy viralvideo cutebaby shortsfeed",
+   "views": 2416807,
+   "likes": 12806,
+   "comments": 4,
+   "hours": 21.3,
+   "vph": 113692.2,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   11
-  ],
-  [
-   "gaming",
-   8
-  ],
-  [
-   "gtavi",
-   7
-  ],
-  [
-   "city",
-   7
+   21
   ],
   [
    "vice",
-   6
-  ],
-  [
-   "trending",
-   5
-  ],
-  [
-   "shortsfeed",
-   5
+   12
   ],
   [
    "trend",
-   5
+   12
+  ],
+  [
+   "city",
+   12
+  ],
+  [
+   "gtavi",
+   9
+  ],
+  [
+   "clap",
+   8
+  ],
+  [
+   "boom",
+   8
   ],
   [
    "comedy",
-   5
+   7
   ],
   [
    "moments",
-   5
+   7
+  ],
+  [
+   "gaming",
+   6
   ]
  ],
  "top10": [
   {
    "id": "K1oWs9JjzZg",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 3460097,
-   "likes": 25640,
-   "comments": 15,
-   "hours": 7.0,
-   "vph": 496933.1,
-   "themes": []
-  },
-  {
-   "id": "97zGi_XnZC4",
-   "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 5528431,
-   "likes": 16173,
-   "comments": 7,
-   "hours": 12.0,
-   "vph": 462474.9,
+   "views": 4111721,
+   "likes": 27988,
+   "comments": 18,
+   "hours": 9.8,
+   "vph": 421416.9,
    "themes": []
   },
   {
    "id": "kOc8_gk7Rnk",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 5511617,
-   "likes": 38781,
-   "comments": 4,
-   "hours": 12.0,
-   "vph": 460789.9,
+   "views": 6201090,
+   "likes": 44888,
+   "comments": 8,
+   "hours": 14.8,
+   "vph": 420263.9,
    "themes": []
   },
   {
-   "id": "kow7OsYeiiI",
-   "title": "gta gta6 shorts",
-   "views": 4994177,
-   "likes": 19997,
-   "comments": 8,
-   "hours": 24.0,
-   "vph": 208410.4,
+   "id": "97zGi_XnZC4",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 5700461,
+   "likes": 17749,
+   "comments": 7,
+   "hours": 14.7,
+   "vph": 386524.2,
    "themes": []
   },
   {
    "id": "osQ1OMXkkzg",
    "title": "Тут много хейтеров GTA 6?",
-   "views": 1396457,
-   "likes": 55351,
-   "comments": 1002,
-   "hours": 9.4,
-   "vph": 147840.8,
+   "views": 1635977,
+   "likes": 60734,
+   "comments": 1098,
+   "hours": 12.2,
+   "vph": 133661.8,
+   "themes": []
+  },
+  {
+   "id": "tGvf2M4ITHY",
+   "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
+   "views": 2740555,
+   "likes": 112227,
+   "comments": 1545,
+   "hours": 22.6,
+   "vph": 121505.7,
+   "themes": [
+    "✈️ Kampfjets & Militär",
+    "🧍 NPC-Reaktionen",
+    "🚓 Polizei & Verfolgung",
+    "🚗 Autos & Crashs",
+    "📱 Handy & Social Media",
+    "🧑 Jason & Lucia",
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "EiDMwb0ofig",
+   "title": "GTA VI Mai spiderman 🤯 comedy viralvideo cutebaby shortsfeed",
+   "views": 2416807,
+   "likes": 12806,
+   "comments": 4,
+   "hours": 21.3,
+   "vph": 113692.2,
    "themes": []
   },
   {
    "id": "gZl74sngS_w",
    "title": "If My Brother Steals GTA 6’s Police Lamborghini, He Wins a Real Spide…",
-   "views": 1582780,
-   "likes": 55170,
-   "comments": 1807,
-   "hours": 12.5,
-   "vph": 127064.4,
+   "views": 1622587,
+   "likes": 55554,
+   "comments": 1817,
+   "hours": 15.3,
+   "vph": 106395.6,
    "themes": [
     "🚓 Polizei & Verfolgung",
     "🚗 Autos & Crashs"
    ]
   },
   {
-   "id": "EiDMwb0ofig",
-   "title": "GTA VI Mai spiderman 🤯 comedy viralvideo cutebaby shortsfeed",
-   "views": 2340038,
-   "likes": 12640,
-   "comments": 4,
-   "hours": 18.5,
-   "vph": 126738.9,
-   "themes": []
-  },
-  {
-   "id": "i4PnQRqZubc",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1402757,
-   "likes": 8602,
-   "comments": 6,
-   "hours": 11.5,
-   "vph": 122438.9,
-   "themes": []
-  },
-  {
    "id": "QvnaERbOf58",
    "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 1285273,
-   "likes": 5530,
-   "comments": 2,
-   "hours": 11.0,
-   "vph": 117247.3,
+   "views": 1340066,
+   "likes": 5880,
+   "comments": 3,
+   "hours": 13.8,
+   "vph": 97416.4,
    "themes": []
   },
   {
    "id": "j-qrB68-aXw",
    "title": "Ordinary days shine because of you gta gta6 shorts",
-   "views": 1654794,
-   "likes": 6598,
+   "views": 1683770,
+   "likes": 6706,
    "comments": 5,
-   "hours": 15.0,
-   "vph": 110615.7,
+   "hours": 17.8,
+   "vph": 94839.8,
+   "themes": []
+  },
+  {
+   "id": "dZx1s42TiHM",
+   "title": "SIMPSONS in GTA 6!🤫 part 3 shorts art gta6 simpsons",
+   "views": 273003,
+   "likes": 4483,
+   "comments": 35,
+   "hours": 3.0,
+   "vph": 91870.2,
    "themes": []
   }
  ],
