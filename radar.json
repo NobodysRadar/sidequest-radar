@@ -1,61 +1,72 @@
 {
- "stand_utc": "2026-12-18T01:09:16Z",
- "gesichtet": 144,
- "median_vph": 17810.949999999997,
+ "stand_utc": "2026-12-18T03:56:19Z",
+ "gesichtet": 146,
+ "median_vph": 18932.15,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
    "videos": 23,
-   "channels": 22,
-   "vph_sum": 1534323,
+   "channels": 20,
+   "vph_sum": 1664433,
    "top": {
     "id": "SJrh4-QXo4s",
     "title": "😱Gangnam style👅 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 680020.6
-   }
-  },
-  {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 17,
-   "channels": 17,
-   "vph_sum": 357968,
-   "top": {
-    "id": "V3tbywlLqPA",
-    "title": "Which One is Correct? in GTA 6 Jason & Lucia gta6 gaming shorts",
-    "vph": 104259.4
+    "vph": 696568.1
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 15,
-   "channels": 15,
-   "vph_sum": 332952,
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 328604,
    "top": {
     "id": "3vpKkN1KZDc",
     "title": "🥹😓​Unbelievable Ending Of Gta 6 After 13 Year... gta​ shorts​ gta5​ g…",
-    "vph": 161250.4
+    "vph": 154679.1
+   }
+  },
+  {
+   "theme": "🧑 Jason & Lucia",
+   "videos": 13,
+   "channels": 13,
+   "vph_sum": 309570,
+   "top": {
+    "id": "V3tbywlLqPA",
+    "title": "Which One is Correct? in GTA 6 Jason & Lucia gta6 gaming shorts",
+    "vph": 86449.9
    }
   },
   {
    "theme": "🎱 Aktivitäten & Alltag",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 65295,
+   "vph_sum": 59483,
    "top": {
     "id": "d_f8AN_Sxk8",
     "title": "What Number Is on the Gym Plates? Jason & Lucia GTA VI 💪 gta6 gta sho…",
-    "vph": 21651.3
+    "vph": 19065.6
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 18197,
+   "top": {
+    "id": "LeoDdn9KuEE",
+    "title": "🔴Robbing BANK and GANGS in GTA 6",
+    "vph": 10622.7
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 28599,
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 16898,
    "top": {
-    "id": "yJxHD3knYD8",
-    "title": "Crazy Camera Glitch In GTA 6 gta6 gtavi gtaonline",
-    "vph": 12174.1
+    "id": "UrjKrt2BHsw",
+    "title": "Can You Survive Crouching in a Pool in GTA 6?",
+    "vph": 8365.8
    }
   }
  ],
@@ -63,78 +74,78 @@
   {
    "id": "2vWI9EcNRW8",
    "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 16577439,
-   "likes": 71387,
+   "views": 17951565,
+   "likes": 84850,
    "comments": 13,
-   "hours": 14.1,
-   "vph": 1171923.4,
+   "hours": 16.9,
+   "vph": 1060372.6,
    "themes": []
   },
   {
    "id": "QvcMFxul9cc",
    "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
-   "views": 3088506,
-   "likes": 18193,
-   "comments": 6,
-   "hours": 15.1,
-   "vph": 203885.0,
+   "views": 3264737,
+   "likes": 19960,
+   "comments": 7,
+   "hours": 17.9,
+   "vph": 182059.4,
    "themes": []
   },
   {
    "id": "Hp7EHu89zlg",
    "title": "It’s all about the surprise gta gta6 shorts",
-   "views": 3142273,
-   "likes": 8819,
+   "views": 3285854,
+   "likes": 9788,
    "comments": 7,
-   "hours": 18.1,
-   "vph": 173128.5,
+   "hours": 20.9,
+   "vph": 156963.1,
+   "themes": []
+  },
+  {
+   "id": "kow7OsYeiiI",
+   "title": "gta gta6 shorts",
+   "views": 1346194,
+   "likes": 7221,
+   "comments": 3,
+   "hours": 8.9,
+   "vph": 150608.3,
    "themes": []
   },
   {
    "id": "2Fa_PeFG4kQ",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2853319,
-   "likes": 13565,
+   "views": 2889027,
+   "likes": 13816,
    "comments": 4,
-   "hours": 20.1,
-   "vph": 141621.9,
-   "themes": []
-  },
-  {
-   "id": "EyTHFi87k_A",
-   "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2396582,
-   "likes": 8593,
-   "comments": 9,
-   "hours": 18.2,
-   "vph": 132015.2,
+   "hours": 22.9,
+   "vph": 125985.5,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   23
+   21
   ],
   [
    "city",
-   18
-  ],
-  [
-   "vice",
-   17
-  ],
-  [
-   "trend",
    16
   ],
   [
+   "trend",
+   15
+  ],
+  [
+   "vice",
+   15
+  ],
+  [
    "boom",
-   10
+   9
   ],
   [
    "clap",
-   10
+   9
   ],
   [
    "gtavi",
@@ -145,33 +156,33 @@
    7
   ],
   [
-   "gangnam",
-   6
+   "moments",
+   7
   ],
   [
-   "comedy",
-   6
+   "trending",
+   7
   ]
  ],
  "top10": [
   {
    "id": "2vWI9EcNRW8",
    "title": "短短十几秒，反复看了好几遍 gta gta6 shorts",
-   "views": 16577439,
-   "likes": 71387,
+   "views": 17951565,
+   "likes": 84850,
    "comments": 13,
-   "hours": 14.1,
-   "vph": 1171923.4,
+   "hours": 16.9,
+   "vph": 1060372.6,
    "themes": []
   },
   {
    "id": "SJrh4-QXo4s",
    "title": "😱Gangnam style👅 Trend 🤪 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 10642660,
-   "likes": 76063,
-   "comments": 1098,
-   "hours": 15.7,
-   "vph": 680020.6,
+   "views": 12840876,
+   "likes": 96445,
+   "comments": 1207,
+   "hours": 18.4,
+   "vph": 696568.1,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
@@ -179,86 +190,88 @@
   {
    "id": "QvcMFxul9cc",
    "title": "Love lives in daily life and every trip gta gta6 shorts kpop",
-   "views": 3088506,
-   "likes": 18193,
-   "comments": 6,
-   "hours": 15.1,
-   "vph": 203885.0,
+   "views": 3264737,
+   "likes": 19960,
+   "comments": 7,
+   "hours": 17.9,
+   "vph": 182059.4,
    "themes": []
   },
   {
    "id": "Hp7EHu89zlg",
    "title": "It’s all about the surprise gta gta6 shorts",
-   "views": 3142273,
-   "likes": 8819,
+   "views": 3285854,
+   "likes": 9788,
    "comments": 7,
-   "hours": 18.1,
-   "vph": 173128.5,
+   "hours": 20.9,
+   "vph": 156963.1,
    "themes": []
-  },
-  {
-   "id": "ha8IJNqtUMU",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 3170361,
-   "likes": 0,
-   "comments": 11,
-   "hours": 18.6,
-   "vph": 170018.4,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
   },
   {
    "id": "3vpKkN1KZDc",
    "title": "🥹😓​Unbelievable Ending Of Gta 6 After 13 Year... gta​ shorts​ gta5​ g…",
-   "views": 2576817,
+   "views": 2902431,
    "likes": 0,
-   "comments": 285,
-   "hours": 16.0,
-   "vph": 161250.4,
+   "comments": 330,
+   "hours": 18.8,
+   "vph": 154679.1,
    "themes": [
     "🚗 Autos & Crashs"
    ]
   },
   {
+   "id": "kow7OsYeiiI",
+   "title": "gta gta6 shorts",
+   "views": 1346194,
+   "likes": 7221,
+   "comments": 3,
+   "hours": 8.9,
+   "vph": 150608.3,
+   "themes": []
+  },
+  {
+   "id": "ha8IJNqtUMU",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 3215659,
+   "likes": 0,
+   "comments": 11,
+   "hours": 21.4,
+   "vph": 150046.0,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
    "id": "2Fa_PeFG4kQ",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2853319,
-   "likes": 13565,
+   "views": 2889027,
+   "likes": 13816,
    "comments": 4,
-   "hours": 20.1,
-   "vph": 141621.9,
+   "hours": 22.9,
+   "vph": 125985.5,
    "themes": []
   },
   {
    "id": "EyTHFi87k_A",
    "title": "It was boring until this shot gta gta6 shorts",
-   "views": 2396582,
-   "likes": 8593,
-   "comments": 9,
-   "hours": 18.2,
-   "vph": 132015.2,
+   "views": 2451719,
+   "likes": 8861,
+   "comments": 10,
+   "hours": 20.9,
+   "vph": 117095.2,
    "themes": []
   },
   {
-   "id": "kow7OsYeiiI",
-   "title": "gta gta6 shorts",
-   "views": 763108,
-   "likes": 4464,
-   "comments": 1,
-   "hours": 6.2,
-   "vph": 123994.2,
-   "themes": []
-  },
-  {
-   "id": "ttAkVE1ZpL4",
-   "title": "GTA6 ft.BUA VS MAASI💀😂 chetanmonga comedy shorts gta6",
-   "views": 1849419,
-   "likes": 29199,
-   "comments": 62,
-   "hours": 16.2,
-   "vph": 114509.6,
-   "themes": []
+   "id": "9GH2tOqBhcg",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 1503831,
+   "likes": 12478,
+   "comments": 198,
+   "hours": 14.7,
+   "vph": 102098.5,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   }
  ],
  "stoerungen": []
