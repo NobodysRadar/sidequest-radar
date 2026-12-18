@@ -1,94 +1,105 @@
 {
- "stand_utc": "2026-12-18T13:04:45Z",
- "gesichtet": 149,
- "median_vph": 7453.3,
+ "stand_utc": "2026-12-18T15:47:33Z",
+ "gesichtet": 161,
+ "median_vph": 6367.3,
  "trends": [
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 470168,
-   "top": {
-    "id": "9GH2tOqBhcg",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 291200.2
-   }
-  },
-  {
    "theme": "🚗 Autos & Crashs",
-   "videos": 14,
-   "channels": 14,
-   "vph_sum": 381215,
+   "videos": 24,
+   "channels": 24,
+   "vph_sum": 421038,
    "top": {
     "id": "gZl74sngS_w",
     "title": "If My Brother Steals GTA 6’s Police Lamborghini, He Wins a Real Spide…",
-    "vph": 153529.3
+    "vph": 142698.4
+   }
+  },
+  {
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 326784,
+   "top": {
+    "id": "ocswdzHQiVY",
+    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAYv shorts​ viral​ fyp​",
+    "vph": 141188.9
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 20,
-   "channels": 20,
-   "vph_sum": 290242,
+   "videos": 21,
+   "channels": 21,
+   "vph_sum": 303810,
    "top": {
-    "id": "iDKV6TO1qjI",
-    "title": "Never Meet Lucia Too Early in GTA 6 gta gta6 gtavi",
-    "vph": 52057.1
+    "id": "tGvf2M4ITHY",
+    "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
+    "vph": 92124.3
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 261923,
+   "top": {
+    "id": "gZl74sngS_w",
+    "title": "If My Brother Steals GTA 6’s Police Lamborghini, He Wins a Real Spide…",
+    "vph": 142698.4
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 72436,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 121871,
    "top": {
-    "id": "PnbmaZDt2AI",
-    "title": "NPC Polisi Pas Lu Gak Rusuh di GTA San Andreas vs GTA 5 vs GTA 6 🤣",
-    "vph": 31997.9
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 54692,
-   "top": {
-    "id": "7I7-z-dDhFU",
-    "title": "GTA 6's World Reacts to Your Actions gaming",
-    "vph": 19503.7
-   }
-  },
-  {
-   "theme": "🚁 Flugzeuge & Helis",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 53897,
-   "top": {
-    "id": "09dZwd3FDiI",
-    "title": "Can I Stop the Plane This Way? shorts gta6",
-    "vph": 50186.2
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 10,
-   "channels": 10,
-   "vph_sum": 33456,
-   "top": {
-    "id": "Ud95k3FJVeA",
-    "title": "The FASTEST way to get rich in GTA 6 💸 gta6 gtavi moneyglitch",
-    "vph": 6876.1
+    "id": "tGvf2M4ITHY",
+    "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
+    "vph": 92124.3
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 15217,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 103189,
    "top": {
-    "id": "XJfE3SBSHVg",
-    "title": "GTA 6’s WAiNK App Was Recreated in Real Life! 🤯",
-    "vph": 5881.2
+    "id": "tGvf2M4ITHY",
+    "title": "Jason Wick The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi",
+    "vph": 92124.3
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 13,
+   "channels": 13,
+   "vph_sum": 61612,
+   "top": {
+    "id": "7I7-z-dDhFU",
+    "title": "GTA 6's World Reacts to Your Actions gaming",
+    "vph": 23216.4
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 37201,
+   "top": {
+    "id": "1R3__U0X7o4",
+    "title": "\"jingle hell\"😭✌️ meme funny gta6 music fail school",
+    "vph": 15416.0
+   }
+  },
+  {
+   "theme": "🚤 Boote & Wasser",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 9874,
+   "top": {
+    "id": "nT3aFreb2q4",
+    "title": "How to Rob the Shorefront Bank in Ocean Beach (Clean Getaway) gtavi",
+    "vph": 4456.6
    }
   }
  ],
@@ -96,93 +107,93 @@
   {
    "id": "97zGi_XnZC4",
    "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 4402749,
-   "likes": 15288,
-   "comments": 6,
-   "hours": 6.1,
-   "vph": 725346.5,
+   "views": 5433224,
+   "likes": 15872,
+   "comments": 7,
+   "hours": 8.8,
+   "vph": 618595.2,
    "themes": []
   },
   {
    "id": "kOc8_gk7Rnk",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 2758085,
-   "likes": 25129,
-   "comments": 2,
-   "hours": 6.1,
-   "vph": 453850.5,
+   "views": 4458332,
+   "likes": 33992,
+   "comments": 3,
+   "hours": 8.8,
+   "vph": 507182.6,
+   "themes": []
+  },
+  {
+   "id": "K1oWs9JjzZg",
+   "title": "Do you know this feeling? gta gta6 shorts kpop",
+   "views": 1487431,
+   "likes": 18074,
+   "comments": 10,
+   "hours": 3.8,
+   "vph": 392249.4,
+   "themes": []
+  },
+  {
+   "id": "wgno7hthN6Q",
+   "title": "Granny Live 😉😱 GRANNY GAMEPLAY shorts shortsfeed shortslive granny ho…",
+   "views": 986665,
+   "likes": 840,
+   "comments": 0,
+   "hours": 4.4,
+   "vph": 222397.2,
    "themes": []
   },
   {
    "id": "kow7OsYeiiI",
    "title": "gta gta6 shorts",
-   "views": 3860532,
-   "likes": 16225,
-   "comments": 7,
-   "hours": 18.1,
-   "vph": 213536.5,
-   "themes": []
-  },
-  {
-   "id": "osQ1OMXkkzg",
-   "title": "Тут много хейтеров GTA 6?",
-   "views": 572735,
-   "likes": 30308,
-   "comments": 596,
-   "hours": 3.6,
-   "vph": 160811.8,
-   "themes": []
-  },
-  {
-   "id": "j-qrB68-aXw",
-   "title": "Ordinary days shine because of you gta gta6 shorts",
-   "views": 1399170,
-   "likes": 6127,
-   "comments": 3,
-   "hours": 9.1,
-   "vph": 154166.8,
+   "views": 4464546,
+   "likes": 18362,
+   "comments": 8,
+   "hours": 20.8,
+   "vph": 214720.8,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gtavi",
-   10
-  ],
-  [
-   "viral",
-   10
-  ],
-  [
    "gaming",
    9
   ],
   [
-   "moments",
+   "viral",
    8
+  ],
+  [
+   "gtavi",
+   7
   ],
   [
    "ranking",
    7
   ],
   [
-   "trending",
+   "moments",
    6
   ],
   [
-   "grandtheftauto",
+   "city",
    5
   ],
   [
-   "city",
-   4
-  ],
-  [
    "vice",
-   4
+   5
   ],
   [
    "trend",
+   5
+  ],
+  [
+   "part",
+   4
+  ],
+  [
+   "style",
    4
   ]
  ],
@@ -190,108 +201,106 @@
   {
    "id": "97zGi_XnZC4",
    "title": "Travel together, share bitter and sweet gta gta6 shorts",
-   "views": 4402749,
-   "likes": 15288,
-   "comments": 6,
-   "hours": 6.1,
-   "vph": 725346.5,
+   "views": 5433224,
+   "likes": 15872,
+   "comments": 7,
+   "hours": 8.8,
+   "vph": 618595.2,
    "themes": []
   },
   {
    "id": "kOc8_gk7Rnk",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 2758085,
-   "likes": 25129,
-   "comments": 2,
-   "hours": 6.1,
-   "vph": 453850.5,
+   "views": 4458332,
+   "likes": 33992,
+   "comments": 3,
+   "hours": 8.8,
+   "vph": 507182.6,
    "themes": []
   },
   {
-   "id": "9GH2tOqBhcg",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 6950908,
-   "likes": 40662,
-   "comments": 624,
-   "hours": 23.9,
-   "vph": 291200.2,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
+   "id": "K1oWs9JjzZg",
+   "title": "Do you know this feeling? gta gta6 shorts kpop",
+   "views": 1487431,
+   "likes": 18074,
+   "comments": 10,
+   "hours": 3.8,
+   "vph": 392249.4,
+   "themes": []
+  },
+  {
+   "id": "wgno7hthN6Q",
+   "title": "Granny Live 😉😱 GRANNY GAMEPLAY shorts shortsfeed shortslive granny ho…",
+   "views": 986665,
+   "likes": 840,
+   "comments": 0,
+   "hours": 4.4,
+   "vph": 222397.2,
+   "themes": []
   },
   {
    "id": "kow7OsYeiiI",
    "title": "gta gta6 shorts",
-   "views": 3860532,
-   "likes": 16225,
-   "comments": 7,
-   "hours": 18.1,
-   "vph": 213536.5,
+   "views": 4464546,
+   "likes": 18362,
+   "comments": 8,
+   "hours": 20.8,
+   "vph": 214720.8,
    "themes": []
   },
   {
    "id": "osQ1OMXkkzg",
    "title": "Тут много хейтеров GTA 6?",
-   "views": 572735,
-   "likes": 30308,
-   "comments": 596,
-   "hours": 3.6,
-   "vph": 160811.8,
+   "views": 992793,
+   "likes": 44372,
+   "comments": 818,
+   "hours": 6.3,
+   "vph": 158218.2,
    "themes": []
   },
   {
-   "id": "j-qrB68-aXw",
-   "title": "Ordinary days shine because of you gta gta6 shorts",
-   "views": 1399170,
-   "likes": 6127,
-   "comments": 3,
-   "hours": 9.1,
-   "vph": 154166.8,
+   "id": "QvnaERbOf58",
+   "title": "You’ve been doing it wrong gta gta6 shorts",
+   "views": 1185579,
+   "likes": 5272,
+   "comments": 2,
+   "hours": 7.8,
+   "vph": 152168.6,
    "themes": []
   },
   {
    "id": "gZl74sngS_w",
    "title": "If My Brother Steals GTA 6’s Police Lamborghini, He Wins a Real Spide…",
-   "views": 1009049,
-   "likes": 41401,
-   "comments": 1443,
-   "hours": 6.6,
-   "vph": 153529.3,
+   "views": 1325050,
+   "likes": 51351,
+   "comments": 1716,
+   "hours": 9.3,
+   "vph": 142698.4,
    "themes": [
     "🚓 Polizei & Verfolgung",
     "🚗 Autos & Crashs"
    ]
   },
   {
-   "id": "i4PnQRqZubc",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 603136,
-   "likes": 5395,
-   "comments": 5,
-   "hours": 5.6,
-   "vph": 108231.8,
-   "themes": []
-  },
-  {
-   "id": "3PBg8hpWKRg",
-   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1973016,
-   "likes": 7688,
-   "comments": 14,
-   "hours": 23.4,
-   "vph": 84496.0,
+   "id": "ocswdzHQiVY",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAYv shorts​ viral​ fyp​",
+   "views": 2829598,
+   "likes": 37754,
+   "comments": 35,
+   "hours": 20.0,
+   "vph": 141188.9,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "SzYLBLjgWns",
-   "title": "gta gta6 shorts",
-   "views": 757448,
-   "likes": 4068,
-   "comments": 1,
-   "hours": 10.1,
-   "vph": 74810.7,
+   "id": "j-qrB68-aXw",
+   "title": "Ordinary days shine because of you gta gta6 shorts",
+   "views": 1586604,
+   "likes": 6467,
+   "comments": 4,
+   "hours": 11.8,
+   "vph": 134583.4,
    "themes": []
   }
  ],
