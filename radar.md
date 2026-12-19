@@ -1,47 +1,46 @@
-# 🎮 Sidequest-Radar – Stand 19.12.2026, 10:46 Uhr
+# 🎮 Sidequest-Radar – Stand 19.12.2026, 13:56 Uhr
 
-Gesichtet: **152 GTA-6-Shorts** der letzten 24 Std. · Median 8.002 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **154 GTA-6-Shorts** der letzten 24 Std. · Median 8.411 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 22 | 21 | 363.980 | Find Jason Correct Face& Craft gta6 jasonlucia GTA VI 💥 (111.697) | `mFY3rPu2YcQ` |
-| 2 | 🚗 Autos & Crashs | 19 | 17 | 165.099 | OS CARAS ESTÃO SEM LIMITES NO GTA 6!!! (30.857) | `sK0P3CEtiNQ` |
-| 3 | 🌴 Vice City & Leonida | 14 | 12 | 156.021 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAYv shorts​ viral​ (25.040) | `94zZyIQb0pg` |
-| 4 | 🗺️ Orte & Geheimnisse | 9 | 8 | 58.826 | GTA 6 VS RDR 2 VS GTA 5 - Can Characters Keep Their Balance? (14.318) | `C47tvoyKOKw` |
-| 5 | 🚓 Polizei & Verfolgung | 4 | 3 | 42.900 | بغا يعاون البوليس وعطاوه مخالفة 😂🚔 GTA 6 (20.773) | `LWOXwqMGHGI` |
-| 6 | 📱 Handy & Social Media | 4 | 4 | 28.783 | BIGGEST BUS VS AIRPLANE CRASH😱😱: WHICH ONE CAN SURVIVE GTA 6 VS GTA 5… (11.225) | `e9sUbxEoCpM` |
-| 7 | 💥 Physik & Glitches | 6 | 6 | 28.329 | Nowy Największy Bug w GTA 6?! gta6 bug rockstargames (11.808) | `H9us2RzbrQ4` |
-| 8 | 🧍 NPC-Reaktionen | 6 | 6 | 27.811 | GTA 6 வந்தா காதலியையே மறந்துருவாங்க! 😂🎮 Tamil Reaction shorts (10.622) | `JG-RavEKUvo` |
-| 9 | ✈️ Kampfjets & Militär | 3 | 3 | 16.228 | What Happens If i book A taxi to Gta 6 Military Base 🤯 gta (11.828) | `PCZKOyVdPO0` |
-| 10 | 🎱 Aktivitäten & Alltag | 3 | 3 | 16.107 | BIGGEST BUS VS AIRPLANE CRASH😱😱: WHICH ONE CAN SURVIVE GTA 6 VS GTA 5… (11.225) | `e9sUbxEoCpM` |
+| 1 | 🧑 Jason & Lucia | 25 | 24 | 389.405 | Find Jason Correct Face& Craft gta6 jasonlucia GTA VI 💥 (117.407) | `mFY3rPu2YcQ` |
+| 2 | 🚗 Autos & Crashs | 17 | 16 | 144.026 | بغا يعاون البوليس وعطاوه مخالفة 😂🚔 GTA 6 (29.065) | `LWOXwqMGHGI` |
+| 3 | 🌴 Vice City & Leonida | 10 | 8 | 141.180 | حسبها لعبة سهلة فـ GTA 6 😂🌊 (33.539) | `vdvVy3qZ8uw` |
+| 4 | 🚓 Polizei & Verfolgung | 6 | 5 | 64.322 | بغا يعاون البوليس وعطاوه مخالفة 😂🚔 GTA 6 (29.065) | `LWOXwqMGHGI` |
+| 5 | 🗺️ Orte & Geheimnisse | 8 | 8 | 59.012 | GTA 6 VS RDR 2 VS GTA 5 - Can Characters Keep Their Balance? (20.294) | `C47tvoyKOKw` |
+| 6 | 🧍 NPC-Reaktionen | 9 | 9 | 57.216 | BAYGIN BİRİNİ BAGAJDA 24 SAAT BEKLETİRSEK NE OLUR? GTA6😳 shorts (17.283) | `Vj_gTV6Wu4w` |
+| 7 | 📱 Handy & Social Media | 4 | 4 | 34.358 | BIGGEST BUS VS AIRPLANE CRASH😱😱: WHICH ONE CAN SURVIVE GTA 6 VS GTA 5… (12.743) | `e9sUbxEoCpM` |
+| 8 | ✈️ Kampfjets & Militär | 3 | 3 | 22.426 | What Happens If i book A taxi to Gta 6 Military Base 🤯 gta (13.932) | `PCZKOyVdPO0` |
+| 9 | 💥 Physik & Glitches | 7 | 7 | 11.743 | KELAKUAN FANS MANDY😹 gta6 grandtheftauto ps5 games streamer gta gtavi… (6.293) | `OZi4Gf4sM_Y` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Do you know this feeling? gta gta6 shorts kpop | 285.536 | 21.8 | `K1oWs9JjzZg` |
-| SIMPSONS in GTA 6!🤫 part 3 shorts art gta6 simpsons | 189.275 | 15.0 | `dZx1s42TiHM` |
-| Tu madre te prohibe jugar al GTA 6 😂☔️ | 119.412 | 19.8 | `h6zPVy1YBm4` |
-| GTA Vi me spiderman/ shorts comedy funny shortsfeed shortvideo trendi… | 112.645 | 6.7 | `gGsFlc9zWMI` |
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 97.173 | 6.3 | `mAjLnF3GEYk` |
+| Do you know this feeling? gta gta6 shorts kpop | 512.671 | 2.9 | `SnbmSRs7H20` |
+| SIMPSONS in GTA 6!🤫 part 3 shorts art gta6 simpsons | 169.051 | 18.2 | `dZx1s42TiHM` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 107.350 | 9.4 | `mAjLnF3GEYk` |
+| Tu madre te prohibe jugar al GTA 6 😂☔️ | 105.260 | 22.9 | `h6zPVy1YBm4` |
+| GTA Vi me spiderman/ shorts comedy funny shortsfeed shortvideo trendi… | 102.950 | 9.8 | `gGsFlc9zWMI` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (12) · viral (12) · vice (7) · city (7) · trend (6) · grandtheftauto (6) · shortsfeed (6) · correct (5) · gaming (5) · spiderman (5)
+gtavi (13) · viral (10) · gaming (7) · ranking (6) · moments (6) · correct (5) · trend (5) · part (4) · characters (4) · grandtheftauto (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Do you know this feeling? gta gta6 shorts kpop | 6.218.170 | 21.8 | 285.536 | `K1oWs9JjzZg` |
-| 2 | SIMPSONS in GTA 6!🤫 part 3 shorts art gta6 simpsons | 2.837.598 | 15.0 | 189.275 | `dZx1s42TiHM` |
-| 3 | Tu madre te prohibe jugar al GTA 6 😂☔️ | 2.360.598 | 19.8 | 119.412 | `h6zPVy1YBm4` |
-| 4 | GTA Vi me spiderman/ shorts comedy funny shortsfeed shortvideo trendi… | 752.089 | 6.7 | 112.645 | `gGsFlc9zWMI` |
-| 5 | Find Jason Correct Face& Craft gta6 jasonlucia GTA VI 💥 | 2.101.817 | 18.8 | 111.697 | `mFY3rPu2YcQ` |
-| 6 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 608.971 | 6.3 | 97.173 | `mAjLnF3GEYk` |
-| 7 | Cuando Juegas Demasiado GTA 6🤣🔥 comedia | 1.259.725 | 17.5 | 72.077 | `TbBqs7IPZgg` |
-| 8 | Do you know this feeling? gta gta6 shorts kpop | 1.035.890 | 19.8 | 52.381 | `hZb5bT4ScYU` |
-| 9 | GTA VI mai spiderman bachao trendingshorts shortsfeed viralvideo vira… | 374.478 | 9.3 | 40.390 | `e1VQHmgTcNY` |
-| 10 | Do you know this feeling? gta gta6 shorts kpop | 211.531 | 5.7 | 37.037 | `8CmYwjpybO0` |
+| 1 | Do you know this feeling? gta gta6 shorts kpop | 1.507.672 | 2.9 | 512.671 | `SnbmSRs7H20` |
+| 2 | SIMPSONS in GTA 6!🤫 part 3 shorts art gta6 simpsons | 3.069.450 | 18.2 | 169.051 | `dZx1s42TiHM` |
+| 3 | Find Jason Correct Face& Craft gta6 jasonlucia GTA VI 💥 | 2.580.862 | 22.0 | 117.407 | `mFY3rPu2YcQ` |
+| 4 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.012.517 | 9.4 | 107.350 | `mAjLnF3GEYk` |
+| 5 | Tu madre te prohibe jugar al GTA 6 😂☔️ | 2.413.991 | 22.9 | 105.260 | `h6zPVy1YBm4` |
+| 6 | GTA Vi me spiderman/ shorts comedy funny shortsfeed shortvideo trendi… | 1.013.194 | 9.8 | 102.950 | `gGsFlc9zWMI` |
+| 7 | Cuando Juegas Demasiado GTA 6🤣🔥 comedia | 1.353.024 | 20.6 | 65.546 | `TbBqs7IPZgg` |
+| 8 | GTA 6 ko bachaane ke liye andaaza lagaao! | 600.029 | 11.0 | 54.570 | `qvi4OQ0T2us` |
+| 9 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 566.402 | 10.4 | 54.295 | `RDir0zn7H8A` |
+| 10 | Do you know this feeling? gta gta6 shorts kpop | 1.226.679 | 22.9 | 53.471 | `hZb5bT4ScYU` |
