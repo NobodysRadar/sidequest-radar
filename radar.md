@@ -1,45 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 20.12.2026, 04:51 Uhr
+# 🎮 Sidequest-Radar – Stand 20.12.2026, 08:01 Uhr
 
-Gesichtet: **148 GTA-6-Shorts** der letzten 24 Std. · Median 8.268 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **142 GTA-6-Shorts** der letzten 24 Std. · Median 7.477 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 21 | 20 | 333.408 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (49.689) | `ApfHMVwmeg8` |
-| 2 | 🚗 Autos & Crashs | 15 | 15 | 219.220 | Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi… (39.057) | `QvvcRMiswgU` |
-| 3 | 🧑 Jason & Lucia | 15 | 15 | 95.492 | Find Jason Correct Face GTA VI Art & Craft gta6 jasonlucia (28.594) | `kcIrkCj-Ung` |
-| 4 | 🧍 NPC-Reaktionen | 5 | 5 | 94.399 | GTA VI или ROBLOX (45.108) | `5plSsBoev3U` |
-| 5 | 📱 Handy & Social Media | 5 | 5 | 51.827 | Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi… (39.057) | `QvvcRMiswgU` |
-| 6 | 💥 Physik & Glitches | 6 | 6 | 47.432 | Plane vs Bus Physics in EVERY GTA! (GTA 6)✈️🚌💥 gta shorts (29.724) | `03YgE7UJ1wc` |
-| 7 | 🚓 Polizei & Verfolgung | 4 | 4 | 43.341 | Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi… (39.057) | `QvvcRMiswgU` |
-| 8 | 🗺️ Orte & Geheimnisse | 7 | 7 | 42.913 | Hidden GTA 5 Reference In GTA 6 gta6 gtavi gtaonline (13.146) | `Xh4M2MmR2o4` |
+| 1 | 🌴 Vice City & Leonida | 18 | 16 | 342.200 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (56.893) | `ApfHMVwmeg8` |
+| 2 | 🚗 Autos & Crashs | 18 | 18 | 204.105 | Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi… (39.099) | `QvvcRMiswgU` |
+| 3 | 🧑 Jason & Lucia | 16 | 16 | 185.474 | ❤️or 🖤?? Pick the Real Character of GTA 6 Lucia & Jason! gta6 gaming … (40.682) | `2ClxA9P2hvA` |
+| 4 | 📱 Handy & Social Media | 4 | 4 | 48.325 | Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi… (39.099) | `QvvcRMiswgU` |
+| 5 | 💥 Physik & Glitches | 5 | 5 | 44.969 | Plane vs Bus Physics in EVERY GTA! (GTA 6)✈️🚌💥 gta shorts (37.706) | `03YgE7UJ1wc` |
+| 6 | 🚓 Polizei & Verfolgung | 4 | 4 | 43.532 | Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi… (39.099) | `QvvcRMiswgU` |
+| 7 | 🗺️ Orte & Geheimnisse | 7 | 7 | 42.609 | in GTA 6 Jason and Lucia Are Dead… You're Playing as Their Clones.. 😱… (19.447) | `V3IgXYfui38` |
+| 8 | 🧍 NPC-Reaktionen | 3 | 3 | 40.972 | Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi… (39.099) | `QvvcRMiswgU` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Do you know this feeling? gta gta6 shorts kpop | 248.951 | 17.9 | `SnbmSRs7H20` |
-| Do you know this feeling? gta gta6 shorts kpop | 73.939 | 14.9 | `1EABwVhUYWk` |
-| You’ve been doing it wrong gta gta6 shorts | 69.032 | 13.8 | `0s4OOMf2DTQ` |
-| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 59.832 | 18.8 | `dX7upNlDh4w` |
-| I Just Want to Play GTA VI! 😡 | 56.660 | 18.8 | `cQRzMl_8FFU` |
+| Do you know this feeling? gta gta6 shorts kpop | 243.458 | 21.0 | `SnbmSRs7H20` |
+| You’ve been doing it wrong gta gta6 shorts | 82.543 | 17.0 | `0s4OOMf2DTQ` |
+| Do you know this feeling? gta gta6 shorts kpop | 67.331 | 18.0 | `1EABwVhUYWk` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 59.858 | 22.0 | `dX7upNlDh4w` |
+| I Just Want to Play GTA VI! 😡 | 55.818 | 22.0 | `cQRzMl_8FFU` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-vice (16) · city (15) · viral (14) · trend (14) · boom (12) · clap (12) · gtavi (9) · gaming (5) · moments (5) · edit (3)
+vice (13) · trend (12) · city (12) · viral (11) · boom (10) · clap (10) · gtavi (8) · moments (5) · ranking (5) · funniest (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Do you know this feeling? gta gta6 shorts kpop | 4.444.971 | 17.9 | 248.951 | `SnbmSRs7H20` |
-| 2 | Do you know this feeling? gta gta6 shorts kpop | 1.098.047 | 14.9 | 73.939 | `1EABwVhUYWk` |
-| 3 | You’ve been doing it wrong gta gta6 shorts | 956.084 | 13.8 | 69.032 | `0s4OOMf2DTQ` |
-| 4 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.127.780 | 18.8 | 59.832 | `dX7upNlDh4w` |
-| 5 | I Just Want to Play GTA VI! 😡 | 1.066.101 | 18.8 | 56.660 | `cQRzMl_8FFU` |
-| 6 | Do you know this feeling? gta gta6 shorts kpop | 849.178 | 15.9 | 53.575 | `ae2AMzJCAJ4` |
-| 7 | You’ve been doing it wrong gta gta6 shorts | 839.978 | 15.9 | 52.992 | `9vQmFFgoBeg` |
-| 8 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 988.381 | 19.9 | 49.689 | `ApfHMVwmeg8` |
-| 9 | GTA VI или ROBLOX | 940.363 | 20.8 | 45.108 | `5plSsBoev3U` |
-| 10 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 891.800 | 19.9 | 44.922 | `gMQL0b8B358` |
+| 1 | Do you know this feeling? gta gta6 shorts kpop | 5.118.479 | 21.0 | 243.458 | `SnbmSRs7H20` |
+| 2 | You’ve been doing it wrong gta gta6 shorts | 1.404.803 | 17.0 | 82.543 | `0s4OOMf2DTQ` |
+| 3 | Do you know this feeling? gta gta6 shorts kpop | 1.213.290 | 18.0 | 67.331 | `1EABwVhUYWk` |
+| 4 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 1.317.988 | 22.0 | 59.858 | `dX7upNlDh4w` |
+| 5 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.311.984 | 23.1 | 56.893 | `ApfHMVwmeg8` |
+| 6 | I Just Want to Play GTA VI! 😡 | 1.227.155 | 22.0 | 55.818 | `cQRzMl_8FFU` |
+| 7 | Do you know this feeling? gta gta6 shorts kpop | 936.402 | 19.0 | 49.234 | `ae2AMzJCAJ4` |
+| 8 | The Musical Road In GTA 6 gta6 gtavi gtaonline | 779.726 | 16.0 | 48.684 | `2UtD-91Xh7s` |
+| 9 | You’ve been doing it wrong gta gta6 shorts | 923.006 | 19.0 | 48.528 | `9vQmFFgoBeg` |
+| 10 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.004.141 | 23.0 | 43.618 | `gMQL0b8B358` |
