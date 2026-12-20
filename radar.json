@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-20T01:06:40Z",
- "gesichtet": 138,
- "median_vph": 11566.349999999999,
+ "stand_utc": "2026-12-20T03:51:24Z",
+ "gesichtet": 148,
+ "median_vph": 8267.95,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
    "videos": 21,
-   "channels": 21,
-   "vph_sum": 355703,
+   "channels": 20,
+   "vph_sum": 333408,
    "top": {
     "id": "ApfHMVwmeg8",
     "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 49856.8
+    "vph": 49689.4
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
    "videos": 15,
    "channels": 15,
-   "vph_sum": 199201,
+   "vph_sum": 219220,
    "top": {
     "id": "QvvcRMiswgU",
     "title": "Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi…",
-    "vph": 34632.7
+    "vph": 39057.2
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 13,
-   "channels": 13,
-   "vph_sum": 108709,
+   "videos": 15,
+   "channels": 15,
+   "vph_sum": 95492,
    "top": {
     "id": "kcIrkCj-Ung",
     "title": "Find Jason Correct Face GTA VI Art & Craft gta6 jasonlucia",
-    "vph": 31021.7
+    "vph": 28593.7
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 93699,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 94399,
    "top": {
     "id": "5plSsBoev3U",
     "title": "GTA VI или ROBLOX",
-    "vph": 48251.3
+    "vph": 45107.8
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 51827,
+   "top": {
+    "id": "QvvcRMiswgU",
+    "title": "Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi…",
+    "vph": 39057.2
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 47432,
+   "top": {
+    "id": "03YgE7UJ1wc",
+    "title": "Plane vs Bus Physics in EVERY GTA! (GTA 6)✈️🚌💥 gta shorts",
+    "vph": 29723.6
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 43341,
+   "top": {
+    "id": "QvvcRMiswgU",
+    "title": "Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi…",
+    "vph": 39057.2
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
    "videos": 7,
    "channels": 7,
-   "vph_sum": 64016,
+   "vph_sum": 42913,
    "top": {
-    "id": "ipuLCJgtlKc",
-    "title": "I Found A Way To Go \"N Point\" in GTA 6!",
-    "vph": 28832.6
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 44260,
-   "top": {
-    "id": "03YgE7UJ1wc",
-    "title": "Plane vs Bus Physics in EVERY GTA! (GTA 6)✈️🚌💥 gta shorts",
-    "vph": 27351.6
-   }
-  },
-  {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 38638,
-   "top": {
-    "id": "QvvcRMiswgU",
-    "title": "Jasonberg The Aura Duval🔥 gtavi gta6 grandtheftauto6 grandtheftautovi…",
-    "vph": 34632.7
+    "id": "Xh4M2MmR2o4",
+    "title": "Hidden GTA 5 Reference In GTA 6 gta6 gtavi gtaonline",
+    "vph": 13145.5
    }
   }
  ],
@@ -85,196 +96,202 @@
   {
    "id": "SnbmSRs7H20",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 4195016,
-   "likes": 31276,
-   "comments": 17,
-   "hours": 15.1,
-   "vph": 277643.4,
-   "themes": []
-  },
-  {
-   "id": "mAjLnF3GEYk",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1989881,
-   "likes": 11400,
-   "comments": 4,
-   "hours": 21.6,
-   "vph": 92122.1,
+   "views": 4444971,
+   "likes": 35948,
+   "comments": 18,
+   "hours": 17.9,
+   "vph": 248951.2,
    "themes": []
   },
   {
    "id": "1EABwVhUYWk",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 1040542,
-   "likes": 7758,
+   "views": 1098047,
+   "likes": 8843,
    "comments": 5,
-   "hours": 12.1,
-   "vph": 85958.3,
+   "hours": 14.9,
+   "vph": 73939.4,
    "themes": []
   },
   {
    "id": "0s4OOMf2DTQ",
    "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 849824,
-   "likes": 6032,
-   "comments": 0,
-   "hours": 11.1,
-   "vph": 76530.6,
+   "views": 956084,
+   "likes": 10571,
+   "comments": 3,
+   "hours": 13.8,
+   "vph": 69032.4,
    "themes": []
   },
   {
    "id": "dX7upNlDh4w",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1025580,
-   "likes": 7445,
+   "views": 1127780,
+   "likes": 8364,
    "comments": 3,
-   "hours": 16.1,
-   "vph": 63685.5,
+   "hours": 18.8,
+   "vph": 59831.6,
+   "themes": []
+  },
+  {
+   "id": "cQRzMl_8FFU",
+   "title": "I Just Want to Play GTA VI! 😡",
+   "views": 1066101,
+   "likes": 28323,
+   "comments": 792,
+   "hours": 18.8,
+   "vph": 56660.4,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "viral",
-   17
-  ],
-  [
-   "city",
-   16
-  ],
-  [
    "vice",
    16
   ],
   [
-   "trend",
+   "city",
    15
   ],
   [
-   "clap",
-   12
+   "viral",
+   14
+  ],
+  [
+   "trend",
+   14
   ],
   [
    "boom",
    12
   ],
   [
+   "clap",
+   12
+  ],
+  [
    "gtavi",
-   6
+   9
+  ],
+  [
+   "gaming",
+   5
   ],
   [
    "moments",
    5
   ],
   [
-   "duval",
-   4
-  ],
-  [
-   "gaming",
-   4
+   "edit",
+   3
   ]
  ],
  "top10": [
   {
    "id": "SnbmSRs7H20",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 4195016,
-   "likes": 31276,
-   "comments": 17,
-   "hours": 15.1,
-   "vph": 277643.4,
-   "themes": []
-  },
-  {
-   "id": "mAjLnF3GEYk",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1989881,
-   "likes": 11400,
-   "comments": 4,
-   "hours": 21.6,
-   "vph": 92122.1,
+   "views": 4444971,
+   "likes": 35948,
+   "comments": 18,
+   "hours": 17.9,
+   "vph": 248951.2,
    "themes": []
   },
   {
    "id": "1EABwVhUYWk",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 1040542,
-   "likes": 7758,
+   "views": 1098047,
+   "likes": 8843,
    "comments": 5,
-   "hours": 12.1,
-   "vph": 85958.3,
+   "hours": 14.9,
+   "vph": 73939.4,
    "themes": []
   },
   {
    "id": "0s4OOMf2DTQ",
    "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 849824,
-   "likes": 6032,
-   "comments": 0,
-   "hours": 11.1,
-   "vph": 76530.6,
+   "views": 956084,
+   "likes": 10571,
+   "comments": 3,
+   "hours": 13.8,
+   "vph": 69032.4,
    "themes": []
   },
   {
    "id": "dX7upNlDh4w",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 1025580,
-   "likes": 7445,
+   "views": 1127780,
+   "likes": 8364,
    "comments": 3,
-   "hours": 16.1,
-   "vph": 63685.5,
-   "themes": []
-  },
-  {
-   "id": "ae2AMzJCAJ4",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 809069,
-   "likes": 5457,
-   "comments": 3,
-   "hours": 13.1,
-   "vph": 61737.8,
-   "themes": []
-  },
-  {
-   "id": "9vQmFFgoBeg",
-   "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 787342,
-   "likes": 3455,
-   "comments": 5,
-   "hours": 13.1,
-   "vph": 60077.3,
-   "themes": []
-  },
-  {
-   "id": "qvi4OQ0T2us",
-   "title": "GTA 6 ko bachaane ke liye andaaza lagaao!",
-   "views": 1312092,
-   "likes": 5385,
-   "comments": 8,
-   "hours": 23.2,
-   "vph": 56643.4,
-   "themes": []
-  },
-  {
-   "id": "gGsFlc9zWMI",
-   "title": "GTA Vi me spiderman/ shorts comedy funny shortsfeed shortvideo trendi…",
-   "views": 1176159,
-   "likes": 0,
-   "comments": 4,
-   "hours": 22.0,
-   "vph": 53437.0,
+   "hours": 18.8,
+   "vph": 59831.6,
    "themes": []
   },
   {
    "id": "cQRzMl_8FFU",
    "title": "I Just Want to Play GTA VI! 😡",
-   "views": 827691,
-   "likes": 26096,
-   "comments": 707,
-   "hours": 16.1,
-   "vph": 51504.7,
+   "views": 1066101,
+   "likes": 28323,
+   "comments": 792,
+   "hours": 18.8,
+   "vph": 56660.4,
    "themes": []
+  },
+  {
+   "id": "ae2AMzJCAJ4",
+   "title": "Do you know this feeling? gta gta6 shorts kpop",
+   "views": 849178,
+   "likes": 6069,
+   "comments": 3,
+   "hours": 15.9,
+   "vph": 53574.7,
+   "themes": []
+  },
+  {
+   "id": "9vQmFFgoBeg",
+   "title": "You’ve been doing it wrong gta gta6 shorts",
+   "views": 839978,
+   "likes": 3821,
+   "comments": 6,
+   "hours": 15.9,
+   "vph": 52992.4,
+   "themes": []
+  },
+  {
+   "id": "ApfHMVwmeg8",
+   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 988381,
+   "likes": 0,
+   "comments": 1,
+   "hours": 19.9,
+   "vph": 49689.4,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "5plSsBoev3U",
+   "title": "GTA VI или ROBLOX",
+   "views": 940363,
+   "likes": 29164,
+   "comments": 110,
+   "hours": 20.8,
+   "vph": 45107.8,
+   "themes": [
+    "🧍 NPC-Reaktionen"
+   ]
+  },
+  {
+   "id": "gMQL0b8B358",
+   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 891800,
+   "likes": 4036,
+   "comments": 9,
+   "hours": 19.9,
+   "vph": 44922.4,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   }
  ],
  "stoerungen": []
