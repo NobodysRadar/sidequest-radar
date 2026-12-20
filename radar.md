@@ -1,45 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 20.12.2026, 13:59 Uhr
+# 🎮 Sidequest-Radar – Stand 20.12.2026, 16:47 Uhr
 
-Gesichtet: **142 GTA-6-Shorts** der letzten 24 Std. · Median 5.498 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **151 GTA-6-Shorts** der letzten 24 Std. · Median 5.257 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 21 | 21 | 212.490 | ❤️or 🖤?? Pick the Real Character of GTA 6 Lucia & Jason! gta6 gaming … (40.197) | `2ClxA9P2hvA` |
-| 2 | 🚗 Autos & Crashs | 15 | 15 | 123.416 | Why 000% AI Was Used in GTA 6 Game? Why Huge 'Cost Saving' Was Reject… (28.960) | `rzJ7jcQKOdQ` |
-| 3 | 🌴 Vice City & Leonida | 11 | 10 | 114.300 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (32.356) | `T1Bcp3bw01g` |
-| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 56.286 | in GTA 6 Jason and Lucia Are Dead… You're Playing as Their Clones.. 😱… (27.043) | `V3IgXYfui38` |
-| 5 | 🧍 NPC-Reaktionen | 5 | 5 | 9.898 | GTA 6 Has a RED HULK ? 😱 I Found RED HULK in GTA 6 ! 🔥 gta6 shorts av… (2.966) | `y5mW6bQi4ck` |
-| 6 | 🚓 Polizei & Verfolgung | 3 | 3 | 9.113 | Jason & Lucia Arrested by Police — GTA 6 Drawing 🚨 gta gta6 jasonduva… (4.638) | `HbpvHEqBu-c` |
-| 7 | 💥 Physik & Glitches | 7 | 7 | 7.856 | rockstar, what is your problem 😭 gta gtavi (1.829) | `mh-yelQkcos` |
-| 8 | 📱 Handy & Social Media | 3 | 3 | 5.272 | Techno Gamerz Funny Moment in GTA 6😂 (2.715) | `fKa3jl-JIuQ` |
+| 1 | 🧑 Jason & Lucia | 26 | 26 | 187.642 | ❤️or 🖤?? Pick the Real Character of GTA 6 Lucia & Jason! gta6 gaming … (36.398) | `2ClxA9P2hvA` |
+| 2 | 🚗 Autos & Crashs | 25 | 25 | 98.656 | Naik Kereta di GTA San Andreas vs GTA 5 vs GTA 6 🤣 (13.164) | `f8_Y0EcnACo` |
+| 3 | 🌴 Vice City & Leonida | 10 | 10 | 69.156 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (16.258) | `DyLYoneOkfo` |
+| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 40.061 | Lucia Finally Found What Made Tommy Laugh Again 🥹 GTA 6 (10.850) | `ER86RlnS9cA` |
+| 5 | 🧍 NPC-Reaktionen | 7 | 6 | 32.395 | Pokimane In GTA 6 💀 (11.858) | `E33poLGtGIg` |
+| 6 | 🚁 Flugzeuge & Helis | 4 | 4 | 24.752 | Plane VS Helicopter ✈️💥🚁 (GTA 3 ➡️ GTA 6) gta gta6 gta5 gtav gtavi (16.914) | `bU6mW9N_U0w` |
+| 7 | 💥 Physik & Glitches | 11 | 11 | 23.666 | GTA 5 vs GTA 6 - Plane Crash Physics Comparison gta6 grandtheftauto6 (5.070) | `8OrAnwPCKnQ` |
+| 8 | 📱 Handy & Social Media | 5 | 5 | 15.958 | GTA 5 vs GTA 6 - Plane Crash Physics Comparison gta6 grandtheftauto6 (5.070) | `8OrAnwPCKnQ` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| You’ve been doing it wrong gta gta6 shorts | 199.806 | 23.0 | `0s4OOMf2DTQ` |
-| Do you know this feeling? gta gta6 shorts kpop | 71.829 | 24.0 | `1EABwVhUYWk` |
-| The Musical Road In GTA 6 gta6 gtavi gtaonline | 55.961 | 22.0 | `2UtD-91Xh7s` |
-| You’ve been doing it wrong gta gta6 shorts | 53.958 | 6.0 | `rJpfjnZm7XA` |
-| Do you know this feeling? gta gta6 shorts kpop | 53.188 | 6.0 | `AO110eGp_1k` |
+| GTA 6 Ke Sab Fan Hai 🎮 😂 shorts ytshorts gta6 | 187.215 | 7.3 | `_SeHg-ipX3k` |
+| Do you know this feeling? gta gta6 shorts kpop | 64.854 | 8.8 | `AO110eGp_1k` |
+| Do you know this feeling? gta gta6 shorts kpop | 64.425 | 6.8 | `KZPK-8UdyxY` |
+| Ordinary days shine because of you gta gta6 shorts | 58.704 | 10.3 | `pPxbjrimEX8` |
+| Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 50.174 | 11.7 | `sAga0Lncwrg` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-gtavi (13) · viral (12) · trend (10) · vice (10) · clap (9) · boom (9) · city (9) · gaming (6) · gtav (5) · ranking (5)
+gtavi (14) · gaming (8) · viral (8) · grandtheftauto (6) · vice (6) · ranking (6) · funniest (6) · city (5) · trend (5) · clap (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | You’ve been doing it wrong gta gta6 shorts | 4.593.381 | 23.0 | 199.806 | `0s4OOMf2DTQ` |
-| 2 | Do you know this feeling? gta gta6 shorts kpop | 1.723.184 | 24.0 | 71.829 | `1EABwVhUYWk` |
-| 3 | The Musical Road In GTA 6 gta6 gtavi gtaonline | 1.230.373 | 22.0 | 55.961 | `2UtD-91Xh7s` |
-| 4 | You’ve been doing it wrong gta gta6 shorts | 323.133 | 6.0 | 53.958 | `rJpfjnZm7XA` |
-| 5 | Do you know this feeling? gta gta6 shorts kpop | 318.891 | 6.0 | 53.188 | `AO110eGp_1k` |
-| 6 | gta gta6 shorts | 1.065.237 | 22.0 | 48.449 | `QJatrgA1iVM` |
-| 7 | GTA 6 MODS ARE INSANE shorts | 686.316 | 15.8 | 43.416 | `oeKpTuyp1m8` |
-| 8 | ❤️or 🖤?? Pick the Real Character of GTA 6 Lucia & Jason! gta6 gaming … | 805.713 | 20.0 | 40.197 | `2ClxA9P2hvA` |
-| 9 | Mi Mamá Jugó GTA 6 Sin Romper Ninguna Ley 🚦 | 571.255 | 14.5 | 39.416 | `RFC9toCrDvw` |
-| 10 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 698.275 | 21.6 | 32.356 | `T1Bcp3bw01g` |
+| 1 | GTA 6 Ke Sab Fan Hai 🎮 😂 shorts ytshorts gta6 | 1.361.521 | 7.3 | 187.215 | `_SeHg-ipX3k` |
+| 2 | Do you know this feeling? gta gta6 shorts kpop | 569.613 | 8.8 | 64.854 | `AO110eGp_1k` |
+| 3 | Do you know this feeling? gta gta6 shorts kpop | 437.000 | 6.8 | 64.425 | `KZPK-8UdyxY` |
+| 4 | Ordinary days shine because of you gta gta6 shorts | 603.196 | 10.3 | 58.704 | `pPxbjrimEX8` |
+| 5 | Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 588.206 | 11.7 | 50.174 | `sAga0Lncwrg` |
+| 6 | GTA 6 Aura 💀 | 1.037.163 | 21.6 | 48.066 | `RQ0SgsiQYh8` |
+| 7 | GTA 6 MODS ARE INSANE shorts | 804.370 | 18.6 | 43.256 | `oeKpTuyp1m8` |
+| 8 | It was boring until this shot gta gta6 shorts | 289.283 | 6.8 | 42.711 | `IT6-c8I0Lig` |
+| 9 | 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 558.022 | 14.3 | 39.096 | `9yG52KyzeOA` |
+| 10 | You’ve been doing it wrong gta gta6 shorts | 246.767 | 6.8 | 36.419 | `nNeJLID5KKw` |
