@@ -1,94 +1,83 @@
 {
- "stand_utc": "2026-12-21T10:10:45Z",
+ "stand_utc": "2026-12-21T13:15:17Z",
  "gesichtet": 151,
- "median_vph": 7573.9,
+ "median_vph": 7470.3,
  "trends": [
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 16,
-   "channels": 16,
-   "vph_sum": 311044,
+   "videos": 19,
+   "channels": 19,
+   "vph_sum": 374208,
    "top": {
     "id": "UzDzW9UrukE",
     "title": "Every Time This Kid Crashes My Car in GTA 6, He Gets a Hot Wheels",
-    "vph": 237465.5
+    "vph": 275211.7
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 18,
-   "channels": 16,
-   "vph_sum": 307247,
+   "videos": 14,
+   "channels": 14,
+   "vph_sum": 256533,
    "top": {
     "id": "mnzURH5JrTI",
     "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 142541.3
+    "vph": 167781.0
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 18,
-   "channels": 16,
-   "vph_sum": 151338,
+   "videos": 21,
+   "channels": 20,
+   "vph_sum": 208285,
    "top": {
-    "id": "nsC5k7izieY",
-    "title": "Jason & Lucia Challenge Trevor!💔 shorts gta gta5 gtav gtaonline gta6",
-    "vph": 15437.2
+    "id": "P5mznZX3fQ4",
+    "title": "GTA 6 Jason & Lucia 💪 Epic Tug of War Challenge! A or B? 🔍 shorts",
+    "vph": 64035.8
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 9,
-   "channels": 9,
-   "vph_sum": 43755,
+   "videos": 11,
+   "channels": 11,
+   "vph_sum": 65196,
    "top": {
-    "id": "3IAAlQj-8f8",
-    "title": "Gas Station Explosion Physics in EVERY GTA! (GTA 6)⛽💥 gta shorts",
-    "vph": 8145.4
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 27105,
-   "top": {
-    "id": "erQMqpbZa1A",
-    "title": "Ranking the FUNNIEST GTA 6 Animations 😂",
-    "vph": 8045.0
+    "id": "H_Vt9-MlOv4",
+    "title": "Physics Comparison: GTA 6 VS GTA 5",
+    "vph": 22069.8
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 25396,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 27200,
    "top": {
     "id": "zoEpE_fBw8w",
     "title": "So klaust du in GTA 6 alles von der Polizei zurück 🚔💰 gta6",
-    "vph": 9173.3
+    "vph": 8577.2
    }
   },
   {
    "theme": "📱 Handy & Social Media",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 25223,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 24830,
    "top": {
     "id": "I79s7PRqGXk",
     "title": "AEROPLANE VS AIRPLANE CRASH TEST😱 : GTA 6 VS GTA 5 WHICH ONE IS BEST?…",
-    "vph": 13637.9
+    "vph": 13182.4
    }
   },
   {
-   "theme": "🚁 Flugzeuge & Helis",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 9184,
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 23755,
    "top": {
-    "id": "gqsevmDoLB8",
-    "title": "Plane VS Tank ✈️ (GTA 3 ➡️ GTA 6) gta gta5 gta6 gtav gtavi",
-    "vph": 3948.0
+    "id": "erQMqpbZa1A",
+    "title": "Ranking the FUNNIEST GTA 6 Animations 😂",
+    "vph": 7729.8
    }
   }
  ],
@@ -96,65 +85,73 @@
   {
    "id": "n7X_vM9II70",
    "title": "What is your favorite birthday gift? gta gta6 shorts",
-   "views": 618571,
-   "likes": 4339,
+   "views": 2103309,
+   "likes": 8140,
+   "comments": 7,
+   "hours": 8.8,
+   "vph": 240362.8,
+   "themes": []
+  },
+  {
+   "id": "LC7O059_rGs",
+   "title": "Do you know this feeling? gta gta6 shorts kpop",
+   "views": 756036,
+   "likes": 6493,
+   "comments": 4,
+   "hours": 4.3,
+   "vph": 177820.8,
+   "themes": []
+  },
+  {
+   "id": "0kXa31qYn70",
+   "title": "I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr…",
+   "views": 1131792,
+   "likes": 4399,
    "comments": 3,
-   "hours": 5.7,
-   "vph": 108997.1,
+   "hours": 10.1,
+   "vph": 111650.1,
    "themes": []
   },
   {
-   "id": "QBQ8hZhQGxo",
-   "title": "GTA 6 New Character Style 🔥 gta gta6 grandtheftuto6 shorts",
-   "views": 1544307,
-   "likes": 0,
-   "comments": 152,
-   "hours": 17.1,
-   "vph": 90302.4,
-   "themes": []
-  },
-  {
-   "id": "WFmLPBQgXvM",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 437088,
-   "likes": 3688,
+   "id": "HVgEpEP38uk",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 669033,
+   "likes": 3443,
    "comments": 2,
-   "hours": 5.2,
-   "vph": 84405.2,
+   "hours": 6.2,
+   "vph": 107097.5,
    "themes": []
   },
   {
-   "id": "0M3cOCnCD7o",
-   "title": "GTA VI AURA 😎",
-   "views": 1424463,
-   "likes": 6249,
-   "comments": 6020,
-   "hours": 17.2,
-   "vph": 82799.7,
-   "themes": []
-  },
-  {
-   "id": "cv9b02z3dik",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 1884549,
-   "likes": 11368,
-   "comments": 8,
-   "hours": 23.2,
-   "vph": 81324.6,
+   "id": "tWymopOpWt4",
+   "title": "kpop kpopdemonhunters huntrix gta gta6 shorts",
+   "views": 744460,
+   "likes": 5929,
+   "comments": 6,
+   "hours": 7.8,
+   "vph": 96024.9,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   15
+   16
+  ],
+  [
+   "trend",
+   13
   ],
   [
    "gtavi",
-   14
+   13
   ],
   [
-   "vice",
+   "boom",
+   12
+  ],
+  [
+   "clap",
    12
   ],
   [
@@ -162,133 +159,125 @@
    12
   ],
   [
-   "trend",
+   "vice",
    12
   ],
   [
-   "boom",
-   11
-  ],
-  [
-   "clap",
-   11
-  ],
-  [
    "ranking",
-   6
+   8
   ],
   [
-   "comedy",
-   6
+   "gaming",
+   7
   ],
   [
-   "gtav",
-   6
+   "funniest",
+   7
   ]
  ],
  "top10": [
   {
    "id": "UzDzW9UrukE",
    "title": "Every Time This Kid Crashes My Car in GTA 6, He Gets a Hot Wheels",
-   "views": 871921,
-   "likes": 52033,
-   "comments": 1760,
-   "hours": 3.7,
-   "vph": 237465.5,
+   "views": 1856916,
+   "likes": 90662,
+   "comments": 2762,
+   "hours": 6.7,
+   "vph": 275211.7,
    "themes": [
     "🚗 Autos & Crashs"
    ]
   },
   {
+   "id": "n7X_vM9II70",
+   "title": "What is your favorite birthday gift? gta gta6 shorts",
+   "views": 2103309,
+   "likes": 8140,
+   "comments": 7,
+   "hours": 8.8,
+   "vph": 240362.8,
+   "themes": []
+  },
+  {
+   "id": "LC7O059_rGs",
+   "title": "Do you know this feeling? gta gta6 shorts kpop",
+   "views": 756036,
+   "likes": 6493,
+   "comments": 4,
+   "hours": 4.3,
+   "vph": 177820.8,
+   "themes": []
+  },
+  {
    "id": "mnzURH5JrTI",
    "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2771693,
-   "likes": 13032,
-   "comments": 20,
-   "hours": 19.4,
-   "vph": 142541.3,
+   "views": 3778476,
+   "likes": 16698,
+   "comments": 25,
+   "hours": 22.5,
+   "vph": 167781.0,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "n7X_vM9II70",
-   "title": "What is your favorite birthday gift? gta gta6 shorts",
-   "views": 618571,
-   "likes": 4339,
+   "id": "0kXa31qYn70",
+   "title": "I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr…",
+   "views": 1131792,
+   "likes": 4399,
    "comments": 3,
-   "hours": 5.7,
-   "vph": 108997.1,
+   "hours": 10.1,
+   "vph": 111650.1,
    "themes": []
   },
   {
-   "id": "QBQ8hZhQGxo",
-   "title": "GTA 6 New Character Style 🔥 gta gta6 grandtheftuto6 shorts",
-   "views": 1544307,
-   "likes": 0,
-   "comments": 152,
-   "hours": 17.1,
-   "vph": 90302.4,
+   "id": "HVgEpEP38uk",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 669033,
+   "likes": 3443,
+   "comments": 2,
+   "hours": 6.2,
+   "vph": 107097.5,
+   "themes": []
+  },
+  {
+   "id": "tWymopOpWt4",
+   "title": "kpop kpopdemonhunters huntrix gta gta6 shorts",
+   "views": 744460,
+   "likes": 5929,
+   "comments": 6,
+   "hours": 7.8,
+   "vph": 96024.9,
    "themes": []
   },
   {
    "id": "WFmLPBQgXvM",
    "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 437088,
-   "likes": 3688,
-   "comments": 2,
-   "hours": 5.2,
-   "vph": 84405.2,
-   "themes": []
-  },
-  {
-   "id": "0M3cOCnCD7o",
-   "title": "GTA VI AURA 😎",
-   "views": 1424463,
-   "likes": 6249,
-   "comments": 6020,
-   "hours": 17.2,
-   "vph": 82799.7,
-   "themes": []
-  },
-  {
-   "id": "cv9b02z3dik",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 1884549,
-   "likes": 11368,
-   "comments": 8,
-   "hours": 23.2,
-   "vph": 81324.6,
-   "themes": []
-  },
-  {
-   "id": "tedxkWwcey8",
-   "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 1101694,
-   "likes": 4661,
-   "comments": 1,
-   "hours": 17.2,
-   "vph": 64163.5,
-   "themes": []
-  },
-  {
-   "id": "UCHvH-V30M4",
-   "title": "gta6 shorts",
-   "views": 1276558,
-   "likes": 8794,
+   "views": 735465,
+   "likes": 5851,
    "comments": 3,
-   "hours": 22.7,
-   "vph": 56344.7,
+   "hours": 8.3,
+   "vph": 89105.2,
    "themes": []
   },
   {
-   "id": "ylcUNuGuwqE",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 1015428,
-   "likes": 7005,
-   "comments": 6,
+   "id": "AMt3wl3IlbE",
+   "title": "You’ve been doing it wrong gta gta6 shorts",
+   "views": 651349,
+   "likes": 2765,
+   "comments": 2,
+   "hours": 7.7,
+   "vph": 84072.1,
+   "themes": []
+  },
+  {
+   "id": "QBQ8hZhQGxo",
+   "title": "GTA 6 New Character Style 🔥 gta gta6 grandtheftuto6 shorts",
+   "views": 1666455,
+   "likes": 0,
+   "comments": 159,
    "hours": 20.2,
-   "vph": 50343.9,
+   "vph": 82592.0,
    "themes": []
   }
  ],
