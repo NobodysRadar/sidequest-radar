@@ -1,168 +1,161 @@
 {
- "stand_utc": "2026-12-23T01:24:47Z",
- "gesichtet": 143,
- "median_vph": 15617.6,
+ "stand_utc": "2026-12-23T09:59:46Z",
+ "gesichtet": 151,
+ "median_vph": 10909.1,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 18,
-   "channels": 17,
-   "vph_sum": 714917,
+   "videos": 17,
+   "channels": 16,
+   "vph_sum": 374843,
    "top": {
-    "id": "kUTFh_fve8o",
+    "id": "JbgYivYpoGU",
     "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 359968.3
+    "vph": 150623.7
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 14,
-   "channels": 13,
-   "vph_sum": 439479,
+   "videos": 20,
+   "channels": 20,
+   "vph_sum": 343347,
    "top": {
-    "id": "c0Uax90MV3U",
-    "title": "Choose correct! in GTA 6 Lucia and Jason Duval gta6 shorts",
-    "vph": 84830.7
+    "id": "_U232jein00",
+    "title": "Guessing Lucia Caminos from GTA 6",
+    "vph": 52302.0
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 10,
-   "channels": 10,
-   "vph_sum": 68866,
+   "videos": 16,
+   "channels": 16,
+   "vph_sum": 106103,
    "top": {
     "id": "gf-l0GxLSNc",
     "title": "Plane vs Plane in EVERY GTA! (GTA 6)✈️💥 gta shorts",
-    "vph": 27024.6
+    "vph": 18225.0
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 6,
+   "channels": 6,
+   "vph_sum": 66060,
+   "top": {
+    "id": "xQ9IbZY-Sfg",
+    "title": "I found GTA 7 protagonist in GTA 6",
+    "vph": 26657.2
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 43457,
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 28846,
    "top": {
     "id": "gf-l0GxLSNc",
     "title": "Plane vs Plane in EVERY GTA! (GTA 6)✈️💥 gta shorts",
-    "vph": 27024.6
-   }
-  },
-  {
-   "theme": "✈️ Kampfjets & Militär",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 35661,
-   "top": {
-    "id": "-zU88u28wDY",
-    "title": "Fighter Jet vs Tallest Building 💥 GTA 5 vs GTA 6 gta6 gta5 shorts gam…",
-    "vph": 13881.0
-   }
-  },
-  {
-   "theme": "🧍 NPC-Reaktionen",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 14641,
-   "top": {
-    "id": "vAZnC30CNQQ",
-    "title": "Coolest Ending In GTA 6 🥶🔥 GTA 6 Edit sad gta5 edit",
-    "vph": 6951.8
+    "vph": 18225.0
    }
   },
   {
    "theme": "📱 Handy & Social Media",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 13846,
+   "vph_sum": 21491,
    "top": {
-    "id": "DQJZaie54qg",
-    "title": "The First Sub 20 Speedrun World Record by HazelPietro",
-    "vph": 8868.5
+    "id": "7lUJifFi9Tc",
+    "title": "Helping a Small Streamer in GTA 6 ❤️",
+    "vph": 9975.0
    }
   },
   {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 6335,
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 21414,
    "top": {
-    "id": "MEt9yJ2_cDM",
-    "title": "🔴LIVE - GTA 6 GRINDING",
-    "vph": 3568.5
+    "id": "drFEAX9IE4Q",
+    "title": "POV: Npc do GTA 6 - Parte 2",
+    "vph": 12212.8
    }
   }
  ],
  "geruechte": [
   {
-   "id": "5JGGHSCQPcc",
+   "id": "8wxzVRpq024",
    "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 10105931,
-   "likes": 63650,
-   "comments": 24,
-   "hours": 18.9,
-   "vph": 534632.6,
+   "views": 12713600,
+   "likes": 37223,
+   "comments": 33,
+   "hours": 23.5,
+   "vph": 541262.9,
    "themes": []
   },
   {
-   "id": "37svZYukUX0",
-   "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 5491049,
-   "likes": 22600,
-   "comments": 5,
-   "hours": 18.4,
-   "vph": 298267.8,
+   "id": "QTww12JXq5Y",
+   "title": "I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr…",
+   "views": 683877,
+   "likes": 4022,
+   "comments": 2,
+   "hours": 7.0,
+   "vph": 97089.6,
+   "themes": []
+  },
+  {
+   "id": "AN8PXcXVP3M",
+   "title": "If My Brother Finds Bigfoot in GTA 6, I’ll Give Him a Real Bigfoot",
+   "views": 334381,
+   "likes": 15459,
+   "comments": 529,
+   "hours": 3.5,
+   "vph": 95860.2,
+   "themes": []
+  },
+  {
+   "id": "Fgfq66kAGmk",
+   "title": "Bro played GTA 6 on WHAT? 😭",
+   "views": 670975,
+   "likes": 40752,
+   "comments": 1087,
+   "hours": 7.5,
+   "vph": 89604.1,
    "themes": []
   },
   {
    "id": "Z_JffeoWW2o",
    "title": "GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo",
-   "views": 1432287,
-   "likes": 4776,
-   "comments": 4,
-   "hours": 11.3,
-   "vph": 126417.7,
-   "themes": []
-  },
-  {
-   "id": "ni6smLILXSk",
-   "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 1956761,
-   "likes": 6775,
-   "comments": 1,
-   "hours": 17.4,
-   "vph": 112394.3,
-   "themes": []
-  },
-  {
-   "id": "7RmkU7RQV-o",
-   "title": "Can My Brother Find Kids in GTA 6 to Win a Real RC Rocket 😱",
-   "views": 1827190,
-   "likes": 48570,
-   "comments": 909,
-   "hours": 18.9,
-   "vph": 96646.5,
+   "views": 1748897,
+   "likes": 6094,
+   "comments": 6,
+   "hours": 19.9,
+   "vph": 87827.2,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   16
+   14
+  ],
+  [
+   "gtavi",
+   11
   ],
   [
    "trend",
-   13
-  ],
-  [
-   "vice",
-   13
-  ],
-  [
-   "city",
-   13
+   11
   ],
   [
    "clap",
+   11
+  ],
+  [
+   "vice",
+   11
+  ],
+  [
+   "city",
    11
   ],
   [
@@ -170,128 +163,122 @@
    11
   ],
   [
-   "gtavi",
-   9
+   "moments",
+   8
   ],
   [
-   "gaming",
-   6
+   "ranking",
+   8
   ],
   [
-   "correct",
-   5
-  ],
-  [
-   "challenge",
+   "part",
    5
   ]
  ],
  "top10": [
   {
-   "id": "5JGGHSCQPcc",
+   "id": "8wxzVRpq024",
    "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 10105931,
-   "likes": 63650,
-   "comments": 24,
-   "hours": 18.9,
-   "vph": 534632.6,
+   "views": 12713600,
+   "likes": 37223,
+   "comments": 33,
+   "hours": 23.5,
+   "vph": 541262.9,
    "themes": []
   },
   {
-   "id": "kUTFh_fve8o",
+   "id": "JbgYivYpoGU",
    "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 7814838,
+   "views": 621347,
    "likes": 0,
-   "comments": 66,
-   "hours": 21.7,
-   "vph": 359968.3,
+   "comments": 9,
+   "hours": 4.1,
+   "vph": 150623.7,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "37svZYukUX0",
-   "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 5491049,
-   "likes": 22600,
-   "comments": 5,
-   "hours": 18.4,
-   "vph": 298267.8,
+   "id": "QTww12JXq5Y",
+   "title": "I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr…",
+   "views": 683877,
+   "likes": 4022,
+   "comments": 2,
+   "hours": 7.0,
+   "vph": 97089.6,
+   "themes": []
+  },
+  {
+   "id": "AN8PXcXVP3M",
+   "title": "If My Brother Finds Bigfoot in GTA 6, I’ll Give Him a Real Bigfoot",
+   "views": 334381,
+   "likes": 15459,
+   "comments": 529,
+   "hours": 3.5,
+   "vph": 95860.2,
+   "themes": []
+  },
+  {
+   "id": "Fgfq66kAGmk",
+   "title": "Bro played GTA 6 on WHAT? 😭",
+   "views": 670975,
+   "likes": 40752,
+   "comments": 1087,
+   "hours": 7.5,
+   "vph": 89604.1,
    "themes": []
   },
   {
    "id": "Z_JffeoWW2o",
    "title": "GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo",
-   "views": 1432287,
-   "likes": 4776,
+   "views": 1748897,
+   "likes": 6094,
+   "comments": 6,
+   "hours": 19.9,
+   "vph": 87827.2,
+   "themes": []
+  },
+  {
+   "id": "4_st63CHRHg",
+   "title": "GTA 6 : DOGS TEACH US PURE LOVE 🥺 Part 855",
+   "views": 797964,
+   "likes": 5069,
    "comments": 4,
-   "hours": 11.3,
-   "vph": 126417.7,
+   "hours": 10.3,
+   "vph": 77527.5,
    "themes": []
   },
   {
-   "id": "ni6smLILXSk",
-   "title": "You’ve been doing it wrong gta gta6 shorts",
-   "views": 1956761,
-   "likes": 6775,
-   "comments": 1,
-   "hours": 17.4,
-   "vph": 112394.3,
+   "id": "zCmmBg7twaw",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 1531219,
+   "likes": 7437,
+   "comments": 4,
+   "hours": 23.0,
+   "vph": 66600.0,
    "themes": []
   },
   {
-   "id": "7RmkU7RQV-o",
-   "title": "Can My Brother Find Kids in GTA 6 to Win a Real RC Rocket 😱",
-   "views": 1827190,
-   "likes": 48570,
-   "comments": 909,
-   "hours": 18.9,
-   "vph": 96646.5,
-   "themes": []
-  },
-  {
-   "id": "c0Uax90MV3U",
-   "title": "Choose correct! in GTA 6 Lucia and Jason Duval gta6 shorts",
-   "views": 1700650,
-   "likes": 3671,
-   "comments": 269,
-   "hours": 20.0,
-   "vph": 84830.7,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "6TQI1FpGagU",
-   "title": "Ordinary days shine because of you gta gta6 shorts",
-   "views": 1490089,
-   "likes": 6113,
-   "comments": 1,
-   "hours": 18.4,
-   "vph": 80973.0,
-   "themes": []
-  },
-  {
-   "id": "MihF0UGeD5Y",
-   "title": "GTA VI AURA 😎",
-   "views": 1501611,
+   "id": "1_w8r187p9M",
+   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 952515,
    "likes": 0,
-   "comments": 1098,
-   "hours": 21.2,
-   "vph": 70773.9,
-   "themes": []
-  },
-  {
-   "id": "Z1notIgffEo",
-   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1235295,
-   "likes": 0,
-   "comments": 0,
-   "hours": 17.9,
-   "vph": 68995.6,
+   "comments": 107,
+   "hours": 14.8,
+   "vph": 64315.0,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
+  },
+  {
+   "id": "gLm6wZ4PKUE",
+   "title": "Ranking Best Gta 6 Funny Animations😱🤣",
+   "views": 1265928,
+   "likes": 27944,
+   "comments": 245,
+   "hours": 23.7,
+   "vph": 53330.6,
+   "themes": []
   }
  ],
  "stoerungen": []
