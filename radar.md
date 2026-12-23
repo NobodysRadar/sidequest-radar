@@ -1,45 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 22.12.2026, 20:02 Uhr
+# 🎮 Sidequest-Radar – Stand 23.12.2026, 02:24 Uhr
 
-Gesichtet: **157 GTA-6-Shorts** der letzten 24 Std. · Median 12.477 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **143 GTA-6-Shorts** der letzten 24 Std. · Median 15.618 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 17 | 16 | 668.684 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (307.572) | `kUTFh_fve8o` |
-| 2 | 🧑 Jason & Lucia | 15 | 15 | 448.317 | Choose correct! in GTA 6 Lucia and Jason Duval gta6 shorts (113.407) | `c0Uax90MV3U` |
-| 3 | 💥 Physik & Glitches | 4 | 4 | 134.585 | Free GTA6 Ottoman Glitch😭✌🏽 ytshorts funny prank gta6 ps5 (104.988) | `tYQiJuiFyU0` |
-| 4 | 🚗 Autos & Crashs | 10 | 10 | 115.379 | The GTA 6 Race Track Is Insane gta6 gtavi gtaonline (32.601) | `lR4VdnxD2Xo` |
-| 5 | 🧍 NPC-Reaktionen | 8 | 8 | 25.799 | Jynxzi Explains Why No Game Like GTA 6 Will Ever Top Minecraft! 👀🤔 (7.851) | `HwInl02Xcp4` |
-| 6 | 🗺️ Orte & Geheimnisse | 6 | 6 | 24.998 | where's every GTA protagonist after GTA 6 ?!🤯😱 (10.655) | `gNEM319wagQ` |
-| 7 | 📱 Handy & Social Media | 3 | 3 | 21.557 | PLANE VS MAIN CHARECTER CRASH TEST? VICE CITY VS GTA 6 gta6 (11.652) | `v3yQLF4ma-M` |
-| 8 | 🚓 Polizei & Verfolgung | 3 | 3 | 20.698 | Wanted Level in GTA 6 isn't new... gta6 gtavi gta (11.386) | `BciIii7YWiw` |
+| 1 | 🌴 Vice City & Leonida | 18 | 17 | 714.917 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (359.968) | `kUTFh_fve8o` |
+| 2 | 🧑 Jason & Lucia | 14 | 13 | 439.479 | Choose correct! in GTA 6 Lucia and Jason Duval gta6 shorts (84.831) | `c0Uax90MV3U` |
+| 3 | 🚗 Autos & Crashs | 10 | 10 | 68.866 | Plane vs Plane in EVERY GTA! (GTA 6)✈️💥 gta shorts (27.025) | `gf-l0GxLSNc` |
+| 4 | 💥 Physik & Glitches | 4 | 4 | 43.457 | Plane vs Plane in EVERY GTA! (GTA 6)✈️💥 gta shorts (27.025) | `gf-l0GxLSNc` |
+| 5 | ✈️ Kampfjets & Militär | 3 | 3 | 35.661 | Fighter Jet vs Tallest Building 💥 GTA 5 vs GTA 6 gta6 gta5 shorts gam… (13.881) | `-zU88u28wDY` |
+| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 14.641 | Coolest Ending In GTA 6 🥶🔥 GTA 6 Edit sad gta5 edit (6.952) | `vAZnC30CNQQ` |
+| 7 | 📱 Handy & Social Media | 3 | 3 | 13.846 | The First Sub 20 Speedrun World Record by HazelPietro (8.868) | `DQJZaie54qg` |
+| 8 | 🗺️ Orte & Geheimnisse | 3 | 3 | 6.335 | 🔴LIVE - GTA 6 GRINDING (3.568) | `MEt9yJ2_cDM` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Has this ever happened to you gta gta6 shorts | 636.262 | 12.5 | `5JGGHSCQPcc` |
-| You’ve been doing it wrong gta gta6 shorts | 435.926 | 12.0 | `37svZYukUX0` |
-| You’ve been doing it wrong gta gta6 shorts | 162.688 | 11.0 | `ni6smLILXSk` |
-| Can My Brother Find Kids in GTA 6 to Win a Real RC Rocket 😱 | 142.511 | 12.5 | `7RmkU7RQV-o` |
-| Ordinary days shine because of you gta gta6 shorts | 110.778 | 12.0 | `6TQI1FpGagU` |
+| Has this ever happened to you gta gta6 shorts | 534.633 | 18.9 | `5JGGHSCQPcc` |
+| You’ve been doing it wrong gta gta6 shorts | 298.268 | 18.4 | `37svZYukUX0` |
+| GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo | 126.418 | 11.3 | `Z_JffeoWW2o` |
+| You’ve been doing it wrong gta gta6 shorts | 112.394 | 17.4 | `ni6smLILXSk` |
+| Can My Brother Find Kids in GTA 6 to Win a Real RC Rocket 😱 | 96.646 | 18.9 | `7RmkU7RQV-o` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-city (13) · viral (13) · vice (13) · boom (12) · clap (12) · trend (12) · gtavi (10) · spiderman (6) · main (5) · gaming (5)
+viral (16) · trend (13) · vice (13) · city (13) · clap (11) · boom (11) · gtavi (9) · gaming (6) · correct (5) · challenge (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Has this ever happened to you gta gta6 shorts | 7.972.877 | 12.5 | 636.262 | `5JGGHSCQPcc` |
-| 2 | You’ve been doing it wrong gta gta6 shorts | 5.247.683 | 12.0 | 435.926 | `37svZYukUX0` |
-| 3 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 4.717.546 | 15.3 | 307.572 | `kUTFh_fve8o` |
-| 4 | You’ve been doing it wrong gta gta6 shorts | 1.795.757 | 11.0 | 162.688 | `ni6smLILXSk` |
-| 5 | Can My Brother Find Kids in GTA 6 to Win a Real RC Rocket 😱 | 1.786.253 | 12.5 | 142.511 | `7RmkU7RQV-o` |
-| 6 | Choose correct! in GTA 6 Lucia and Jason Duval gta6 shorts | 1.550.933 | 13.7 | 113.407 | `c0Uax90MV3U` |
-| 7 | Ordinary days shine because of you gta gta6 shorts | 1.332.712 | 12.0 | 110.778 | `6TQI1FpGagU` |
-| 8 | Free GTA6 Ottoman Glitch😭✌🏽 ytshorts funny prank gta6 ps5 | 2.342.328 | 22.3 | 104.988 | `tYQiJuiFyU0` |
-| 9 | Do you know this feeling? gta gta6 shorts kpop | 785.291 | 7.5 | 104.258 | `4wlViPMtQas` |
-| 10 | Do you know this feeling? gta gta6 shorts kpop | 515.251 | 5.0 | 102.312 | `-ZIDazB6Xc8` |
+| 1 | Has this ever happened to you gta gta6 shorts | 10.105.931 | 18.9 | 534.633 | `5JGGHSCQPcc` |
+| 2 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 7.814.838 | 21.7 | 359.968 | `kUTFh_fve8o` |
+| 3 | You’ve been doing it wrong gta gta6 shorts | 5.491.049 | 18.4 | 298.268 | `37svZYukUX0` |
+| 4 | GTA VI mei spider potato comedy funny cutebaby shortsfeed viralvideo | 1.432.287 | 11.3 | 126.418 | `Z_JffeoWW2o` |
+| 5 | You’ve been doing it wrong gta gta6 shorts | 1.956.761 | 17.4 | 112.394 | `ni6smLILXSk` |
+| 6 | Can My Brother Find Kids in GTA 6 to Win a Real RC Rocket 😱 | 1.827.190 | 18.9 | 96.646 | `7RmkU7RQV-o` |
+| 7 | Choose correct! in GTA 6 Lucia and Jason Duval gta6 shorts | 1.700.650 | 20.0 | 84.831 | `c0Uax90MV3U` |
+| 8 | Ordinary days shine because of you gta gta6 shorts | 1.490.089 | 18.4 | 80.973 | `6TQI1FpGagU` |
+| 9 | GTA VI AURA 😎 | 1.501.611 | 21.2 | 70.774 | `MihF0UGeD5Y` |
+| 10 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.235.295 | 17.9 | 68.996 | `Z1notIgffEo` |
