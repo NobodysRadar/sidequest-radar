@@ -1,44 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 24.12.2026, 11:24 Uhr
+# 🎮 Sidequest-Radar – Stand 24.12.2026, 19:45 Uhr
 
-Gesichtet: **143 GTA-6-Shorts** der letzten 24 Std. · Median 7.982 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **145 GTA-6-Shorts** der letzten 24 Std. · Median 8.516 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 18 | 17 | 526.579 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (169.410) | `ElG-Mx0NBjE` |
-| 2 | 🧑 Jason & Lucia | 16 | 16 | 390.578 | Green 💚 Pink 🩷 or Red ♥️? GTA 6 Jason and Lucia gta6 gaming lucia jas… (236.706) | `vYxyDhm2g24` |
-| 3 | 🚗 Autos & Crashs | 20 | 20 | 224.035 | Bike Rail Physics in EVERY GTA! (GTA 6)🏍️🚆 gta shorts (36.007) | `__3CC6p9xf4` |
-| 4 | 🗺️ Orte & Geheimnisse | 12 | 12 | 106.836 | I Spent ₹7,000 on a GTA 6 Mystery Box! mysterybox (20.354) | `5Uwt2FB9O6o` |
-| 5 | 🧍 NPC-Reaktionen | 6 | 6 | 89.428 | He’s Had ENOUGH of GTA 6 😭💀 reaction shortsfeed youtubeshorts comedy … (75.588) | `xq4pX8FJzJg` |
-| 6 | 💥 Physik & Glitches | 4 | 4 | 42.876 | Bike Rail Physics in EVERY GTA! (GTA 6)🏍️🚆 gta shorts (36.007) | `__3CC6p9xf4` |
-| 7 | 🔫 Waffen & Überfälle | 4 | 4 | 18.974 | Everyone in the Mushroom Kingdom is obsessed with GTA 6! (7.105) | `rKcsaYLs3-0` |
+| 1 | 🌴 Vice City & Leonida | 17 | 16 | 811.669 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (267.723) | `ElG-Mx0NBjE` |
+| 2 | 🧑 Jason & Lucia | 17 | 17 | 607.870 | GTA 6 Christmas Gift Challenge! 🎄🎁 💙 Blue Heart vs ❤️ Red Heart Lucia… (419.516) | `o_TrZx5JQwg` |
+| 3 | 🗺️ Orte & Geheimnisse | 10 | 10 | 264.990 | I Bought ₹7000 GTA 6 Mystery Box 📦 (218.072) | `ua9e5mwjOZk` |
+| 4 | 🚗 Autos & Crashs | 15 | 14 | 148.995 | GTA VI na TEŚCIE CIĄŻOWYM! 😳 (31.688) | `244skj2BlSQ` |
+| 5 | 🧍 NPC-Reaktionen | 6 | 6 | 91.408 | He’s Had ENOUGH of GTA 6 😭💀 reaction shortsfeed youtubeshorts comedy … (70.175) | `xq4pX8FJzJg` |
+| 6 | 🚓 Polizei & Verfolgung | 4 | 4 | 34.939 | Jacket Trick To Lose Some Cops gta6 gtavi gtaonline (21.012) | `IP6XuIHFKME` |
+| 7 | 📱 Handy & Social Media | 4 | 4 | 19.016 | Agent Finds Out He Got Bored Of GTA 6 After 100 Hours! 😭 (15.705) | `IVehhvMtpks` |
+| 8 | 💥 Physik & Glitches | 8 | 8 | 16.188 | GTA 6 vs RDR - Cloth Physics Comparison🎯 (4.743) | `hr33POSjOqw` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Travel together, share bitter and sweet gta gta6 shorts | 208.082 | 23.4 | `bUFIG-GcURk` |
-| Disney in GTA 6!🤫 part 4 shorts art gta6 disney | 153.688 | 15.6 | `X1Y5kgQpmfs` |
-| Big Play Ground 🥰😅 gullibulli cartoon short gta V gta VI new reel | 109.977 | 7.9 | `sWpinZWPiLI` |
-| Has this ever happened to you gta gta6 shorts | 106.936 | 3.4 | `yOkF_aFsuck` |
-| Free GTA6 TrashCan Method😭✌🏽 ytshorts funny prank gta6 ps5 trashcans | 81.104 | 10.0 | `eblxrgHtrnU` |
+| Ordinary days shine because of you gta gta6 shorts | 1.031.967 | 7.7 | `6ro-bnXovvM` |
+| Who can resist this unexpected joke gta gta6 shorts | 387.860 | 11.7 | `E0MqfVV2EVE` |
+| Has this ever happened to you gta gta6 shorts | 370.172 | 5.7 | `V_BnpzGrWDY` |
+| Has this ever happened to you gta gta6 shorts | 178.854 | 11.7 | `yOkF_aFsuck` |
+| Disney in GTA 6!🤫 part 4 shorts art gta6 disney | 148.873 | 24.0 | `X1Y5kgQpmfs` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (17) · clap (13) · boom (13) · vice (12) · trend (12) · city (12) · gaming (8) · gtavi (7) · moments (5) · memes (5)
+viral (17) · boom (12) · clap (12) · city (12) · trend (12) · vice (12) · gtavi (7) · gaming (7) · comedy (5) · rockstar (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Green 💚 Pink 🩷 or Red ♥️? GTA 6 Jason and Lucia gta6 gaming lucia jas… | 5.130.935 | 21.7 | 236.706 | `vYxyDhm2g24` |
-| 2 | Travel together, share bitter and sweet gta gta6 shorts | 4.868.657 | 23.4 | 208.082 | `bUFIG-GcURk` |
-| 3 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 2.611.870 | 15.4 | 169.410 | `ElG-Mx0NBjE` |
-| 4 | Disney in GTA 6!🤫 part 4 shorts art gta6 disney | 2.403.838 | 15.6 | 153.688 | `X1Y5kgQpmfs` |
-| 5 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 3.052.915 | 23.4 | 130.505 | `WrY2s7KSgsg` |
-| 6 | Big Play Ground 🥰😅 gullibulli cartoon short gta V gta VI new reel | 868.051 | 7.9 | 109.977 | `sWpinZWPiLI` |
-| 7 | Has this ever happened to you gta gta6 shorts | 363.429 | 3.4 | 106.936 | `yOkF_aFsuck` |
-| 8 | Free GTA6 TrashCan Method😭✌🏽 ytshorts funny prank gta6 ps5 trashcans | 813.742 | 10.0 | 81.104 | `eblxrgHtrnU` |
-| 9 | He’s Had ENOUGH of GTA 6 😭💀 reaction shortsfeed youtubeshorts comedy … | 1.163.782 | 15.4 | 75.588 | `xq4pX8FJzJg` |
-| 10 | gta gta6 shorts | 776.819 | 14.4 | 53.968 | `r1pYYcL0X0c` |
+| 1 | Ordinary days shine because of you gta gta6 shorts | 7.990.523 | 7.7 | 1.031.967 | `6ro-bnXovvM` |
+| 2 | GTA 6 Christmas Gift Challenge! 🎄🎁 💙 Blue Heart vs ❤️ Red Heart Lucia… | 3.520.418 | 8.4 | 419.516 | `o_TrZx5JQwg` |
+| 3 | Who can resist this unexpected joke gta gta6 shorts | 4.555.398 | 11.7 | 387.860 | `E0MqfVV2EVE` |
+| 4 | Has this ever happened to you gta gta6 shorts | 2.125.385 | 5.7 | 370.172 | `V_BnpzGrWDY` |
+| 5 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 6.363.083 | 23.8 | 267.723 | `ElG-Mx0NBjE` |
+| 6 | I Bought ₹7000 GTA 6 Mystery Box 📦 | 1.446.529 | 6.6 | 218.072 | `ua9e5mwjOZk` |
+| 7 | 🔥 Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral magic | 1.771.267 | 9.2 | 191.507 | `CXuZO51WJU8` |
+| 8 | Has this ever happened to you gta gta6 shorts | 2.101.271 | 11.7 | 178.854 | `yOkF_aFsuck` |
+| 9 | Disney in GTA 6!🤫 part 4 shorts art gta6 disney | 3.571.622 | 24.0 | 148.873 | `X1Y5kgQpmfs` |
+| 10 | Find Jason Correct Face GTA VI Art & Craft gta6 jasonlucia | 1.502.354 | 12.3 | 122.398 | `2yXp4u691Ts` |
