@@ -1,43 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 25.12.2026, 02:20 Uhr
+# 🎮 Sidequest-Radar – Stand 25.12.2026, 11:33 Uhr
 
-Gesichtet: **143 GTA-6-Shorts** der letzten 24 Std. · Median 10.241 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **140 GTA-6-Shorts** der letzten 24 Std. · Median 7.902 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 26 | 25 | 696.694 | 🔥 Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral magic (134.250) | `CXuZO51WJU8` |
-| 2 | 🧑 Jason & Lucia | 15 | 15 | 596.642 | GTA 6 Christmas Gift Challenge! 🎄🎁 💙 Blue Heart vs ❤️ Red Heart Lucia… (325.432) | `o_TrZx5JQwg` |
-| 3 | 🚗 Autos & Crashs | 17 | 16 | 181.994 | GTA VI na TEŚCIE CIĄŻOWYM! 😳 (28.156) | `244skj2BlSQ` |
-| 4 | 🗺️ Orte & Geheimnisse | 7 | 7 | 179.993 | I Bought ₹7000 GTA 6 Mystery Box 📦 (134.248) | `ua9e5mwjOZk` |
-| 5 | 💥 Physik & Glitches | 7 | 7 | 22.345 | GTA 6 VS RDR 2 VS GTA 5 - Molotov Cocktail Comparison (15.004) | `BUPy5scb6YM` |
-| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 19.148 | Agent Finds Out He Got Bored Of GTA 6 After 100 Hours! 😭 (15.454) | `IVehhvMtpks` |
+| 1 | 🌴 Vice City & Leonida | 21 | 20 | 346.310 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (52.323) | `jCsvlYHp2w4` |
+| 2 | 🚗 Autos & Crashs | 19 | 19 | 285.239 | Lucia Serving after a Crash in GTA 6 be Like : 😭🙏🏼 gta6 jasonduval lu… (82.424) | `yJ0Umn7xCWs` |
+| 3 | 🧑 Jason & Lucia | 17 | 17 | 240.874 | Lucia Serving after a Crash in GTA 6 be Like : 😭🙏🏼 gta6 jasonduval lu… (82.424) | `yJ0Umn7xCWs` |
+| 4 | 🗺️ Orte & Geheimnisse | 4 | 4 | 148.908 | I Bought ₹7000 GTA 6 Mystery Box 📦 (126.762) | `ua9e5mwjOZk` |
+| 5 | 💥 Physik & Glitches | 6 | 6 | 59.912 | Can Bikes Sink in Sand in EVERY GTA? 🏖️🏍️ gta shorts (42.162) | `5-1vPkxPMdA` |
+| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 18.535 | Ketika Lu Diem Depan NPC di GTA San Andreas vs GTA 5 vs GTA 6 🤣 (13.947) | `AdYlPnI0aXQ` |
+| 7 | 🐊 Tiere & Natur | 3 | 3 | 15.735 | Ketika Lu Diem Depan NPC di GTA San Andreas vs GTA 5 vs GTA 6 🤣 (13.947) | `AdYlPnI0aXQ` |
+| 8 | 📱 Handy & Social Media | 3 | 3 | 13.498 | 🔴 GTA 6 LIVE Back to the Very Beginning! 🎄 Christmas Eve Special PS5 … (7.728) | `ENlAowl09AA` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Ordinary days shine because of you gta gta6 shorts | 681.741 | 14.3 | `6ro-bnXovvM` |
-| Who can resist this unexpected joke gta gta6 shorts | 283.110 | 18.3 | `E0MqfVV2EVE` |
-| Has this ever happened to you gta gta6 shorts | 231.542 | 12.3 | `V_BnpzGrWDY` |
-| Has this ever happened to you gta gta6 shorts | 136.472 | 18.3 | `yOkF_aFsuck` |
-| O Que Meu Irmão Fizer No GTA 6, Faço Na vida Real | 98.462 | 9.0 | `XGDHS5ISZeQ` |
+| Ordinary days shine because of you gta gta6 shorts | 438.691 | 23.6 | `6ro-bnXovvM` |
+| Has this ever happened to you gta gta6 shorts | 209.282 | 3.6 | `Smz9ABQpk80` |
+| Has this ever happened to you gta gta6 shorts | 163.698 | 21.5 | `V_BnpzGrWDY` |
+| Travel together, share bitter and sweet gta gta6 shorts | 154.660 | 4.6 | `EAA33Yqzj2s` |
+| Travel together, share bitter and sweet gta gta6 shorts | 102.741 | 5.6 | `2ex3Cn6dcD4` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (22) · city (20) · vice (20) · trend (20) · clap (19) · boom (19) · gaming (8) · gtavi (7) · correct (6) · play (5)
+viral (13) · city (11) · vice (11) · trend (9) · clap (9) · boom (9) · gtavi (9) · gaming (5) · moments (5) · character (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Ordinary days shine because of you gta gta6 shorts | 9.771.290 | 14.3 | 681.741 | `6ro-bnXovvM` |
-| 2 | GTA 6 Christmas Gift Challenge! 🎄🎁 💙 Blue Heart vs ❤️ Red Heart Lucia… | 4.875.447 | 15.0 | 325.432 | `o_TrZx5JQwg` |
-| 3 | Who can resist this unexpected joke gta gta6 shorts | 5.190.760 | 18.3 | 283.110 | `E0MqfVV2EVE` |
-| 4 | Has this ever happened to you gta gta6 shorts | 2.855.251 | 12.3 | 231.542 | `V_BnpzGrWDY` |
-| 5 | Has this ever happened to you gta gta6 shorts | 2.502.670 | 18.3 | 136.472 | `yOkF_aFsuck` |
-| 6 | 🔥 Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral magic | 2.126.387 | 15.8 | 134.250 | `CXuZO51WJU8` |
-| 7 | I Bought ₹7000 GTA 6 Mystery Box 📦 | 1.775.177 | 13.2 | 134.248 | `ua9e5mwjOZk` |
-| 8 | O Que Meu Irmão Fizer No GTA 6, Faço Na vida Real | 883.787 | 9.0 | 98.462 | `XGDHS5ISZeQ` |
-| 9 | Big Play Ground 🥰😅 gullibulli cartoon short gta V gta VI new reel | 1.937.978 | 22.8 | 84.877 | `sWpinZWPiLI` |
-| 10 | A POLÍCIA NO GTA 6 Shorts | 861.427 | 10.3 | 83.381 | `eamJqDUw6qQ` |
+| 1 | Ordinary days shine because of you gta gta6 shorts | 10.331.425 | 23.6 | 438.691 | `6ro-bnXovvM` |
+| 2 | Has this ever happened to you gta gta6 shorts | 743.123 | 3.6 | 209.282 | `Smz9ABQpk80` |
+| 3 | Has this ever happened to you gta gta6 shorts | 3.527.554 | 21.5 | 163.698 | `V_BnpzGrWDY` |
+| 4 | Travel together, share bitter and sweet gta gta6 shorts | 703.830 | 4.6 | 154.660 | `EAA33Yqzj2s` |
+| 5 | I Bought ₹7000 GTA 6 Mystery Box 📦 | 2.844.638 | 22.4 | 126.762 | `ua9e5mwjOZk` |
+| 6 | Travel together, share bitter and sweet gta gta6 shorts | 570.726 | 5.6 | 102.741 | `2ex3Cn6dcD4` |
+| 7 | Has this ever happened to you gta gta6 shorts | 549.031 | 5.5 | 98.944 | `Rt_VHH7SIp4` |
+| 8 | I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr… | 647.625 | 7.8 | 82.506 | `gLlWUQyy1oA` |
+| 9 | Lucia Serving after a Crash in GTA 6 be Like : 😭🙏🏼 gta6 jasonduval lu… | 1.074.102 | 13.0 | 82.424 | `yJ0Umn7xCWs` |
+| 10 | Travel together, share bitter and sweet gta gta6 shorts | 1.319.889 | 19.6 | 67.494 | `XqRy3gBAgk0` |
