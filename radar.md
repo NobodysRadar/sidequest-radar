@@ -1,46 +1,43 @@
-# 🎮 Sidequest-Radar – Stand 25.12.2026, 19:43 Uhr
+# 🎮 Sidequest-Radar – Stand 26.12.2026, 02:11 Uhr
 
-Gesichtet: **157 GTA-6-Shorts** der letzten 24 Std. · Median 6.705 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **153 GTA-6-Shorts** der letzten 24 Std. · Median 10.865 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 25 | 25 | 425.857 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (77.574) | `TMRR8oRBdxA` |
-| 2 | 🧑 Jason & Lucia | 18 | 18 | 358.698 | Jason correct face GTA 6 art shorts gta gta6 (143.999) | `iEbXJNqn1Nw` |
-| 3 | 🚗 Autos & Crashs | 21 | 20 | 247.204 | Lucia Serving after a Crash in GTA 6 be Like : 😭🙏🏼 gta6 jasonduval lu… (95.898) | `yJ0Umn7xCWs` |
-| 4 | 🎱 Aktivitäten & Alltag | 4 | 4 | 96.252 | WAIT FOR IT!🤣 gta6 funny dance behindthescenes (92.746) | `stpOACqfZf0` |
-| 5 | 🗺️ Orte & Geheimnisse | 9 | 9 | 33.268 | The Secret Character in GTA 6 💀 (14.272) | `3vh94IGWPGQ` |
-| 6 | 📱 Handy & Social Media | 5 | 4 | 31.402 | Playing The Biggest PUBG Mobile Flash Tournament 🔥 (27.949) | `pZDxAWu9HeU` |
-| 7 | 💥 Physik & Glitches | 11 | 10 | 17.063 | 7 mistakes in GTA 5 that GTA 6 fixed (4.890) | `5oVPWIqySc0` |
-| 8 | 🧍 NPC-Reaktionen | 6 | 6 | 8.753 | GTA VI: SPEED HUGGED THE RED HULK 😭 gta6 shorts (3.613) | `vaDMy44mf8Q` |
-| 9 | 🚤 Boote & Wasser | 3 | 3 | 4.531 | Aliens in GTA 6 🤩🤣 shorts (2.219) | `JjemdVFkxq0` |
+| 1 | 🌴 Vice City & Leonida | 28 | 28 | 569.081 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (71.082) | `wPfLysX3gc4` |
+| 2 | 🧑 Jason & Lucia | 13 | 13 | 280.533 | Jason correct face GTA 6 art shorts gta gta6 (115.236) | `iEbXJNqn1Nw` |
+| 3 | 🚗 Autos & Crashs | 15 | 15 | 148.253 | My GRANDMA Bought Me The WRONG GTA 6 🎁 (44.107) | `mzJHIVCV0uA` |
+| 4 | 🗺️ Orte & Geheimnisse | 9 | 9 | 80.688 | GTA 6 tem voo pro Rio de Janeiro, mas ninguém consegue chegar lá (38.568) | `Ys_IipvagQk` |
+| 5 | 🧍 NPC-Reaktionen | 4 | 4 | 23.754 | DOVE VANNO gli NPC sulla SPIAGGIA?! gta gta6 gtavi (10.865) | `0bYVNlW2QUM` |
+| 6 | 💥 Physik & Glitches | 6 | 6 | 18.097 | GTA 6 VS RDR 2 VS GTA 5 - Blocked Exit Comparison (6.887) | `dokbNpdIRPE` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Kanjoos dad ne kya maang liya?😱💀 Christmas GTA6 chetanmonga comedy ch… | 386.328 | 11.5 | `QiA4hnRczC0` |
-| Travel together, share bitter and sweet gta gta6 shorts | 288.191 | 13.7 | `2ex3Cn6dcD4` |
-| Do you know this feeling? gta gta6 shorts kpop | 254.604 | 5.7 | `MIkKLVyeKF8` |
-| Travel together, share bitter and sweet gta gta6 shorts | 148.385 | 12.7 | `EAA33Yqzj2s` |
-| Has this ever happened to you gta gta6 shorts | 114.374 | 11.7 | `Smz9ABQpk80` |
+| Wife is very dangerous🤣 gtavi shortfeed | 820.976 | 9.2 | `atWD4QgcpX0` |
+| GTA 6 Aura...🥶 | 692.513 | 8.6 | `DjZzpRiMq0o` |
+| Разрезали торт GTA VI под Новый год 🎂 | 368.855 | 19.5 | `m1ZATpGezvU` |
+| Kanjoos dad ne kya maang liya?😱💀 Christmas GTA6 chetanmonga comedy ch… | 270.554 | 17.9 | `QiA4hnRczC0` |
+| Travel together, share bitter and sweet gta gta6 shorts | 264.566 | 20.2 | `2ex3Cn6dcD4` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-city (20) · viral (20) · vice (19) · trend (18) · clap (17) · boom (17) · gtavi (9) · moments (6) · comedy (6) · ranking (6)
+viral (25) · trend (20) · city (20) · vice (20) · clap (19) · boom (19) · gtavi (14) · comedy (8) · moments (5) · correct (4)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Kanjoos dad ne kya maang liya?😱💀 Christmas GTA6 chetanmonga comedy ch… | 4.432.572 | 11.5 | 386.328 | `QiA4hnRczC0` |
-| 2 | Travel together, share bitter and sweet gta gta6 shorts | 3.955.575 | 13.7 | 288.191 | `2ex3Cn6dcD4` |
-| 3 | Do you know this feeling? gta gta6 shorts kpop | 1.457.318 | 5.7 | 254.604 | `MIkKLVyeKF8` |
-| 4 | Travel together, share bitter and sweet gta gta6 shorts | 1.887.661 | 12.7 | 148.385 | `EAA33Yqzj2s` |
-| 5 | Jason correct face GTA 6 art shorts gta gta6 | 2.479.946 | 17.2 | 143.999 | `iEbXJNqn1Nw` |
-| 6 | Has this ever happened to you gta gta6 shorts | 1.340.616 | 11.7 | 114.374 | `Smz9ABQpk80` |
-| 7 | Lucia Serving after a Crash in GTA 6 be Like : 😭🙏🏼 gta6 jasonduval lu… | 2.033.231 | 21.2 | 95.898 | `yJ0Umn7xCWs` |
-| 8 | WAIT FOR IT!🤣 gta6 funny dance behindthescenes | 466.253 | 5.0 | 92.746 | `stpOACqfZf0` |
-| 9 | Big world, small happiness, you’re enough gta gta6 shorts | 1.066.462 | 12.2 | 87.240 | `nBKfVSXt7tU` |
-| 10 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.302.592 | 16.8 | 77.574 | `TMRR8oRBdxA` |
+| 1 | Wife is very dangerous🤣 gtavi shortfeed | 7.527.799 | 9.2 | 820.976 | `atWD4QgcpX0` |
+| 2 | GTA 6 Aura...🥶 | 5.980.921 | 8.6 | 692.513 | `DjZzpRiMq0o` |
+| 3 | Разрезали торт GTA VI под Новый год 🎂 | 7.176.651 | 19.5 | 368.855 | `m1ZATpGezvU` |
+| 4 | Kanjoos dad ne kya maang liya?😱💀 Christmas GTA6 chetanmonga comedy ch… | 4.854.224 | 17.9 | 270.554 | `QiA4hnRczC0` |
+| 5 | Travel together, share bitter and sweet gta gta6 shorts | 5.342.580 | 20.2 | 264.566 | `2ex3Cn6dcD4` |
+| 6 | WAIT FOR IT!🤣 gta6 funny dance behindthescenes | 2.402.078 | 11.5 | 208.959 | `stpOACqfZf0` |
+| 7 | Travel together, share bitter and sweet gta gta6 shorts | 2.662.760 | 19.2 | 138.760 | `EAA33Yqzj2s` |
+| 8 | Do you know this feeling? gta gta6 shorts kpop | 1.665.639 | 12.2 | 136.616 | `MIkKLVyeKF8` |
+| 9 | Jason correct face GTA 6 art shorts gta gta6 | 2.729.950 | 23.7 | 115.236 | `iEbXJNqn1Nw` |
+| 10 | Has this ever happened to you gta gta6 shorts | 1.428.284 | 18.2 | 78.522 | `Smz9ABQpk80` |
