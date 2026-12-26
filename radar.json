@@ -1,277 +1,292 @@
 {
- "stand_utc": "2026-12-26T09:59:22Z",
- "gesichtet": 142,
- "median_vph": 8547.0,
+ "stand_utc": "2026-12-26T17:40:45Z",
+ "gesichtet": 147,
+ "median_vph": 7581.1,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 19,
-   "channels": 18,
-   "vph_sum": 990907,
+   "videos": 30,
+   "channels": 28,
+   "vph_sum": 987399,
    "top": {
-    "id": "oaSp6elZuT8",
+    "id": "LY1SLzleXsQ",
     "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 425391.2
+    "vph": 163366.1
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
    "videos": 24,
    "channels": 24,
-   "vph_sum": 405133,
+   "vph_sum": 221802,
    "top": {
     "id": "c7FfdYuGJOI",
     "title": "Boom Clap 🔥🤯Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 101552.2
+    "vph": 82007.5
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 20,
-   "channels": 20,
-   "vph_sum": 325906,
+   "videos": 24,
+   "channels": 24,
+   "vph_sum": 220338,
    "top": {
     "id": "PGkg0UEH118",
     "title": "Jason correct face GTA 6 (part 1) gta6 art shorts gta",
-    "vph": 84233.6
+    "vph": 70047.5
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 86262,
+   "top": {
+    "id": "Ys_IipvagQk",
+    "title": "GTA 6 tem voo pro Rio de Janeiro, mas ninguém consegue chegar lá",
+    "vph": 34165.3
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 62175,
+   "top": {
+    "id": "bQgKHPXZoNs",
+    "title": "How To Skip Cop Chases When Stealing Cars gta6 gtavi gtaonline",
+    "vph": 58532.2
+   }
+  },
+  {
+   "theme": "🚁 Flugzeuge & Helis",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 56630,
+   "top": {
+    "id": "Ys_IipvagQk",
+    "title": "GTA 6 tem voo pro Rio de Janeiro, mas ninguém consegue chegar lá",
+    "vph": 34165.3
+   }
+  },
+  {
+   "theme": "💥 Physik & Glitches",
+   "videos": 10,
+   "channels": 10,
+   "vph_sum": 40385,
+   "top": {
+    "id": "a518tBO7Xwk",
+    "title": "JET vs POOL in EVERY GTA? (GTA 6)✈️🏊 gta shorts",
+    "vph": 19238.5
    }
   },
   {
    "theme": "🎱 Aktivitäten & Alltag",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 219446,
+   "vph_sum": 28774,
    "top": {
-    "id": "stpOACqfZf0",
-    "title": "WAIT FOR IT!🤣 gta6 funny dance behindthescenes",
-    "vph": 214188.4
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 9,
-   "channels": 8,
-   "vph_sum": 139865,
-   "top": {
-    "id": "Ys_IipvagQk",
-    "title": "GTA 6 tem voo pro Rio de Janeiro, mas ninguém consegue chegar lá",
-    "vph": 43648.2
-   }
-  },
-  {
-   "theme": "🔫 Waffen & Überfälle",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 20187,
-   "top": {
-    "id": "7hxkvTg0lAQ",
-    "title": "New PERFECT Bank Robbery Guide (Hardest Bank) 🤯👀 GTA 6",
-    "vph": 11186.5
+    "id": "a518tBO7Xwk",
+    "title": "JET vs POOL in EVERY GTA? (GTA 6)✈️🏊 gta shorts",
+    "vph": 19238.5
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 15611,
+   "videos": 7,
+   "channels": 6,
+   "vph_sum": 15529,
    "top": {
     "id": "0bYVNlW2QUM",
     "title": "DOVE VANNO gli NPC sulla SPIAGGIA?! gta gta6 gtavi",
-    "vph": 6313.2
-   }
-  },
-  {
-   "theme": "💥 Physik & Glitches",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 14016,
-   "top": {
-    "id": "xr3IZL0kA10",
-    "title": "So machst du in GTA 6 jedes Auto von Giorgio zu deinem eigenen 😳 gta6",
-    "vph": 4964.6
+    "vph": 6536.6
    }
   },
   {
    "theme": "📱 Handy & Social Media",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 6418,
+   "vph_sum": 5081,
    "top": {
-    "id": "3hpcSoyPZ-A",
-    "title": "🔴 GTA 6 LIVE Christmas Day in Vice City! 🎄 Let’s Go To Work Day 25 PS…",
-    "vph": 4281.5
+    "id": "7MOWpD6bbWU",
+    "title": "GAS STATION VS 1 AMMO DAMAGE TEST: GTA 6 VS GTA 5 gta6",
+    "vph": 1985.3
    }
   }
  ],
  "geruechte": [
   {
-   "id": "atWD4QgcpX0",
-   "title": "Wife is very dangerous🤣 gtavi shortfeed",
-   "views": 11622547,
-   "likes": 92459,
-   "comments": 547,
-   "hours": 18.0,
-   "vph": 647052.8,
+   "id": "jdRx2bsPqjM",
+   "title": "Has this ever happened to you gta gta6 shorts",
+   "views": 750648,
+   "likes": 5211,
+   "comments": 2,
+   "hours": 8.7,
+   "vph": 86529.1,
    "themes": []
   },
   {
-   "id": "DjZzpRiMq0o",
-   "title": "GTA 6 Aura...🥶",
-   "views": 6757176,
-   "likes": 16024,
-   "comments": 8005,
-   "hours": 17.4,
-   "vph": 387686.0,
-   "themes": []
-  },
-  {
-   "id": "MIkKLVyeKF8",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 2185180,
-   "likes": 15512,
-   "comments": 6,
-   "hours": 21.0,
-   "vph": 104130.3,
+   "id": "tcoBr2n5quE",
+   "title": "GTA V : WHO’S CHASING AARAV? 😱👀 Shorts gta5 gta6",
+   "views": 730381,
+   "likes": 0,
+   "comments": 1,
+   "hours": 10.9,
+   "vph": 66947.2,
    "themes": []
   },
   {
    "id": "QfBB3btsNBg",
    "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 324413,
-   "likes": 2213,
-   "comments": 2,
-   "hours": 4.5,
-   "vph": 72385.7,
+   "views": 803486,
+   "likes": 4532,
+   "comments": 3,
+   "hours": 12.2,
+   "vph": 66013.8,
    "themes": []
   },
   {
-   "id": "iahyXEBo97I",
-   "title": "Disney Princess in GTA 6!🤫 shorts art gta6 disney",
-   "views": 685804,
-   "likes": 4736,
-   "comments": 24,
-   "hours": 15.2,
-   "vph": 45042.8,
+   "id": "BmCAB9xIjjY",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 499493,
+   "likes": 3182,
+   "comments": 5,
+   "hours": 7.7,
+   "vph": 65084.5,
+   "themes": []
+  },
+  {
+   "id": "Fo970xaveCU",
+   "title": "GTA6 khelne k liye Tv le liya 🙀😨 shorts entertainment gta6 tv",
+   "views": 793053,
+   "likes": 0,
+   "comments": 84,
+   "hours": 16.2,
+   "vph": 49020.0,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "gtavi",
-   18
-  ],
-  [
    "viral",
-   17
-  ],
-  [
-   "vice",
-   14
-  ],
-  [
-   "city",
-   14
-  ],
-  [
-   "trend",
-   12
-  ],
-  [
-   "boom",
-   12
+   20
   ],
   [
    "clap",
-   12
+   18
   ],
   [
-   "ranking",
+   "boom",
+   18
+  ],
+  [
+   "trend",
+   18
+  ],
+  [
+   "vice",
+   18
+  ],
+  [
+   "city",
+   18
+  ],
+  [
+   "gtavi",
+   11
+  ],
+  [
+   "gaming",
    7
   ],
   [
-   "comedy",
-   6
+   "grandtheftauto",
+   5
   ],
   [
    "correct",
-   5
+   4
   ]
  ],
  "top10": [
   {
-   "id": "atWD4QgcpX0",
-   "title": "Wife is very dangerous🤣 gtavi shortfeed",
-   "views": 11622547,
-   "likes": 92459,
-   "comments": 547,
-   "hours": 18.0,
-   "vph": 647052.8,
-   "themes": []
-  },
-  {
-   "id": "oaSp6elZuT8",
+   "id": "LY1SLzleXsQ",
    "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 9776579,
+   "views": 1439633,
    "likes": 0,
-   "comments": 1916,
-   "hours": 23.0,
-   "vph": 425391.2,
+   "comments": 10,
+   "hours": 8.8,
+   "vph": 163366.1,
    "themes": [
     "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "DjZzpRiMq0o",
-   "title": "GTA 6 Aura...🥶",
-   "views": 6757176,
-   "likes": 16024,
-   "comments": 8005,
-   "hours": 17.4,
-   "vph": 387686.0,
-   "themes": []
-  },
-  {
-   "id": "stpOACqfZf0",
-   "title": "WAIT FOR IT!🤣 gta6 funny dance behindthescenes",
-   "views": 4345540,
-   "likes": 22063,
-   "comments": 64,
-   "hours": 20.3,
-   "vph": 214188.4,
-   "themes": [
-    "🎱 Aktivitäten & Alltag"
    ]
   },
   {
    "id": "wPfLysX3gc4",
    "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2083877,
+   "views": 3269148,
    "likes": 0,
-   "comments": 448,
-   "hours": 15.4,
-   "vph": 135321.0,
+   "comments": 595,
+   "hours": 23.1,
+   "vph": 141587.4,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "MIkKLVyeKF8",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 2185180,
-   "likes": 15512,
-   "comments": 6,
-   "hours": 21.0,
-   "vph": 104130.3,
+   "id": "IvURCnhf6FA",
+   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 409519,
+   "likes": 0,
+   "comments": 2,
+   "hours": 4.7,
+   "vph": 87243.4,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "jdRx2bsPqjM",
+   "title": "Has this ever happened to you gta gta6 shorts",
+   "views": 750648,
+   "likes": 5211,
+   "comments": 2,
+   "hours": 8.7,
+   "vph": 86529.1,
    "themes": []
+  },
+  {
+   "id": "cx3QRPcNt94",
+   "title": "Boom Clap Trend VICE CITY X GTA 6 GAMEPLAY shorts viral",
+   "views": 471119,
+   "likes": 2841,
+   "comments": 3,
+   "hours": 5.7,
+   "vph": 83366.1,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "-4nxx-IAKb4",
+   "title": "Boom Clap Trend 💥 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 1110331,
+   "likes": 2921,
+   "comments": 0,
+   "hours": 13.5,
+   "vph": 82190.4,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   },
   {
    "id": "c7FfdYuGJOI",
    "title": "Boom Clap 🔥🤯Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 811098,
+   "views": 1285612,
    "likes": 0,
-   "comments": 10,
-   "hours": 8.0,
-   "vph": 101552.2,
+   "comments": 11,
+   "hours": 15.7,
+   "vph": 82007.5,
    "themes": [
     "🚗 Autos & Crashs",
     "🌴 Vice City & Leonida"
@@ -280,37 +295,34 @@
   {
    "id": "PGkg0UEH118",
    "title": "Jason correct face GTA 6 (part 1) gta6 art shorts gta",
-   "views": 714259,
-   "likes": 3108,
-   "comments": 79,
-   "hours": 8.5,
-   "vph": 84233.6,
+   "views": 1132616,
+   "likes": 4365,
+   "comments": 111,
+   "hours": 16.2,
+   "vph": 70047.5,
    "themes": [
     "🧑 Jason & Lucia"
    ]
   },
   {
-   "id": "QfBB3btsNBg",
-   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
-   "views": 324413,
-   "likes": 2213,
-   "comments": 2,
-   "hours": 4.5,
-   "vph": 72385.7,
+   "id": "tcoBr2n5quE",
+   "title": "GTA V : WHO’S CHASING AARAV? 😱👀 Shorts gta5 gta6",
+   "views": 730381,
+   "likes": 0,
+   "comments": 1,
+   "hours": 10.9,
+   "vph": 66947.2,
    "themes": []
   },
   {
-   "id": "bQgKHPXZoNs",
-   "title": "How To Skip Cop Chases When Stealing Cars gta6 gtavi gtaonline",
-   "views": 958205,
-   "likes": 27542,
-   "comments": 321,
-   "hours": 15.0,
-   "vph": 63944.0,
-   "themes": [
-    "🚓 Polizei & Verfolgung",
-    "🚗 Autos & Crashs"
-   ]
+   "id": "QfBB3btsNBg",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 803486,
+   "likes": 4532,
+   "comments": 3,
+   "hours": 12.2,
+   "vph": 66013.8,
+   "themes": []
   }
  ],
  "stoerungen": []
