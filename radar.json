@@ -1,221 +1,232 @@
 {
- "stand_utc": "2026-12-28T22:28:26Z",
- "gesichtet": 155,
- "median_vph": 6837.0,
+ "stand_utc": "2026-12-29T07:07:43Z",
+ "gesichtet": 133,
+ "median_vph": 8832.0,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 23,
-   "channels": 23,
-   "vph_sum": 498672,
+   "videos": 27,
+   "channels": 26,
+   "vph_sum": 601073,
    "top": {
-    "id": "I8wzKZZuNvM",
-    "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 65483.6
+    "id": "uYIU0rZ0P_I",
+    "title": "GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts",
+    "vph": 95288.2
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 21,
-   "channels": 21,
-   "vph_sum": 254546,
+   "videos": 20,
+   "channels": 20,
+   "vph_sum": 351202,
    "top": {
-    "id": "rF6Cn8u4BJY",
-    "title": "GTA 6: Tiny Lucia & Jason Got the Wrong Closets 🖤💗 Shorts",
-    "vph": 55637.7
+    "id": "uYIU0rZ0P_I",
+    "title": "GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts",
+    "vph": 95288.2
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 20,
-   "channels": 20,
-   "vph_sum": 239986,
+   "videos": 13,
+   "channels": 13,
+   "vph_sum": 285989,
    "top": {
-    "id": "rF6Cn8u4BJY",
-    "title": "GTA 6: Tiny Lucia & Jason Got the Wrong Closets 🖤💗 Shorts",
-    "vph": 55637.7
+    "id": "uYIU0rZ0P_I",
+    "title": "GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts",
+    "vph": 95288.2
+   }
+  },
+  {
+   "theme": "🚓 Polizei & Verfolgung",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 113684,
+   "top": {
+    "id": "EL8-wHQkXPc",
+    "title": "Your Like's Last Digit = Your GTA 6 Setup 🎮😂 Bro Wanted 4 or 8 shorts",
+    "vph": 88578.8
+   }
+  },
+  {
+   "theme": "🎱 Aktivitäten & Alltag",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 79938,
+   "top": {
+    "id": "HDlR52eqwuM",
+    "title": "Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6",
+    "vph": 56778.1
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 73013,
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 59754,
    "top": {
-    "id": "4cOtpY-FM-k",
-    "title": "BRO REFUSED TO EVEN SAY TREVOR'S NAME 💀 GTA VI shorts",
-    "vph": 32708.3
+    "id": "Nq87lk18f5U",
+    "title": "Bro really went for Lucia😂",
+    "vph": 37453.3
    }
   },
   {
-   "theme": "🔫 Waffen & Überfälle",
-   "videos": 6,
-   "channels": 6,
-   "vph_sum": 57375,
+   "theme": "📱 Handy & Social Media",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 42440,
    "top": {
-    "id": "tpI93-sy17s",
-    "title": "How To Find Lucia's First Gun gta6 gtavi gtaonline",
-    "vph": 38664.0
+    "id": "zTLXoK4sMzg",
+    "title": "HEAVY FIRE TRUCK VS HIGHEST FALL DAMAGE: GTA 6 VS GTA 5 gta6",
+    "vph": 19890.1
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 41652,
+   "top": {
+    "id": "sUOfzuvKZxs",
+    "title": "6 details that do make sense in GTA 6",
+    "vph": 16401.6
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 5,
    "channels": 5,
-   "vph_sum": 31470,
+   "vph_sum": 33975,
    "top": {
-    "id": "5GJXcpKSIYc",
-    "title": "TIRE vs CURB in EVERY GTA? (GTA 6)🛞🧱 gta shorts",
-    "vph": 12028.9
+    "id": "sUOfzuvKZxs",
+    "title": "6 details that do make sense in GTA 6",
+    "vph": 16401.6
    }
   },
   {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 14171,
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 16082,
    "top": {
-    "id": "cGGvIXZj2Mk",
-    "title": "🔴LIVE - CHAPTER 4 GRINDING GTA 6 - Day 15",
-    "vph": 5056.4
+    "id": "GPmvzNGWgIg",
+    "title": "How To Get Guns From Cop Cars In GTA 6 gta6 gtavi gtaonline",
+    "vph": 14502.5
    }
   }
  ],
  "geruechte": [
   {
-   "id": "kAcwLwUZ414",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 863605,
-   "likes": 4947,
-   "comments": 1,
-   "hours": 10.5,
-   "vph": 82480.2,
+   "id": "kj_O--ChvcQ",
+   "title": "GTA VI ✨ Which One Looks Better? ⬅️➡️ Left Or Right? gta6 shorts spot…",
+   "views": 1910060,
+   "likes": 6941,
+   "comments": 1304,
+   "hours": 18.6,
+   "vph": 102547.4,
    "themes": []
   },
   {
-   "id": "0a19FCWrmMk",
-   "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 539719,
-   "likes": 1863,
-   "comments": 1,
-   "hours": 9.5,
-   "vph": 56976.4,
+   "id": "J4xHwdPVjxk",
+   "title": "gta gta6 shorts",
+   "views": 687419,
+   "likes": 3923,
+   "comments": 2,
+   "hours": 11.1,
+   "vph": 61798.2,
    "themes": []
   },
   {
    "id": "Wb856cgAxw4",
    "title": "HE SMASHED THE GTA 6 CAPSULE?! 💥😱 WHO WON? gta6 shorts",
-   "views": 582593,
-   "likes": 1889,
-   "comments": 13,
-   "hours": 11.1,
-   "vph": 52344.9,
+   "views": 1055101,
+   "likes": 3336,
+   "comments": 15,
+   "hours": 19.8,
+   "vph": 53329.8,
    "themes": []
   },
   {
-   "id": "JvwkjPc-CM0",
-   "title": "Eating Candy M 🤣 Animation Meme funny gta6 tf2",
-   "views": 592786,
-   "likes": 2224,
-   "comments": 3,
-   "hours": 11.7,
-   "vph": 50586.6,
+   "id": "Z54rzGhqMdM",
+   "title": "GTA 6 ACTOR HATES VIDEO GAMES shorts",
+   "views": 355506,
+   "likes": 25334,
+   "comments": 1375,
+   "hours": 7.0,
+   "vph": 50593.8,
    "themes": []
   },
   {
-   "id": "El6sCLmhhs8",
-   "title": "gta6 shorts",
-   "views": 549774,
-   "likes": 4638,
-   "comments": 8,
-   "hours": 11.0,
-   "vph": 50124.2,
+   "id": "kAcwLwUZ414",
+   "title": "Do you know this feeling? gta gta6 shorts kpop",
+   "views": 965991,
+   "likes": 5729,
+   "comments": 1,
+   "hours": 19.1,
+   "vph": 50509.3,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   19
-  ],
-  [
-   "vice",
-   16
+   21
   ],
   [
    "city",
-   16
+   17
   ],
   [
-   "gtavi",
-   16
+   "vice",
+   17
   ],
   [
    "trend",
+   17
+  ],
+  [
+   "clap",
    15
   ],
   [
    "boom",
-   14
+   15
   ],
   [
-   "clap",
-   13
+   "gtavi",
+   9
   ],
   [
    "gaming",
-   13
-  ],
-  [
-   "part",
-   6
+   8
   ],
   [
    "moments",
+   8
+  ],
+  [
+   "part",
    6
   ]
  ],
  "top10": [
   {
-   "id": "kAcwLwUZ414",
-   "title": "Do you know this feeling? gta gta6 shorts kpop",
-   "views": 863605,
-   "likes": 4947,
-   "comments": 1,
-   "hours": 10.5,
-   "vph": 82480.2,
+   "id": "kj_O--ChvcQ",
+   "title": "GTA VI ✨ Which One Looks Better? ⬅️➡️ Left Or Right? gta6 shorts spot…",
+   "views": 1910060,
+   "likes": 6941,
+   "comments": 1304,
+   "hours": 18.6,
+   "vph": 102547.4,
    "themes": []
   },
   {
-   "id": "I8wzKZZuNvM",
-   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 947686,
-   "likes": 0,
+   "id": "uYIU0rZ0P_I",
+   "title": "GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts",
+   "views": 679220,
+   "likes": 4321,
    "comments": 1,
-   "hours": 14.5,
-   "vph": 65483.6,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "0a19FCWrmMk",
-   "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 539719,
-   "likes": 1863,
-   "comments": 1,
-   "hours": 9.5,
-   "vph": 56976.4,
-   "themes": []
-  },
-  {
-   "id": "rF6Cn8u4BJY",
-   "title": "GTA 6: Tiny Lucia & Jason Got the Wrong Closets 🖤💗 Shorts",
-   "views": 762957,
-   "likes": 5476,
-   "comments": 3,
-   "hours": 13.7,
-   "vph": 55637.7,
+   "hours": 7.1,
+   "vph": 95288.2,
    "themes": [
     "🚗 Autos & Crashs",
     "🧑 Jason & Lucia",
@@ -223,69 +234,92 @@
    ]
   },
   {
-   "id": "Wb856cgAxw4",
-   "title": "HE SMASHED THE GTA 6 CAPSULE?! 💥😱 WHO WON? gta6 shorts",
-   "views": 582593,
-   "likes": 1889,
-   "comments": 13,
-   "hours": 11.1,
-   "vph": 52344.9,
-   "themes": []
-  },
-  {
-   "id": "spVWKMhBvls",
-   "title": "NEVER STEAL This SHARK TOOTH CAR in GTA 6",
-   "views": 868657,
-   "likes": 32803,
-   "comments": 308,
-   "hours": 16.7,
-   "vph": 52007.9,
+   "id": "EL8-wHQkXPc",
+   "title": "Your Like's Last Digit = Your GTA 6 Setup 🎮😂 Bro Wanted 4 or 8 shorts",
+   "views": 1964850,
+   "likes": 0,
+   "comments": 212,
+   "hours": 22.2,
+   "vph": 88578.8,
    "themes": [
-    "🚗 Autos & Crashs",
-    "🐊 Tiere & Natur"
+    "🚓 Polizei & Verfolgung"
    ]
   },
   {
-   "id": "JvwkjPc-CM0",
-   "title": "Eating Candy M 🤣 Animation Meme funny gta6 tf2",
-   "views": 592786,
-   "likes": 2224,
-   "comments": 3,
-   "hours": 11.7,
-   "vph": 50586.6,
+   "id": "J4xHwdPVjxk",
+   "title": "gta gta6 shorts",
+   "views": 687419,
+   "likes": 3923,
+   "comments": 2,
+   "hours": 11.1,
+   "vph": 61798.2,
    "themes": []
   },
   {
-   "id": "El6sCLmhhs8",
-   "title": "gta6 shorts",
-   "views": 549774,
-   "likes": 4638,
-   "comments": 8,
-   "hours": 11.0,
-   "vph": 50124.2,
+   "id": "HDlR52eqwuM",
+   "title": "Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6",
+   "views": 751396,
+   "likes": 4459,
+   "comments": 2,
+   "hours": 13.2,
+   "vph": 56778.1,
+   "themes": [
+    "🎱 Aktivitäten & Alltag"
+   ]
+  },
+  {
+   "id": "Wb856cgAxw4",
+   "title": "HE SMASHED THE GTA 6 CAPSULE?! 💥😱 WHO WON? gta6 shorts",
+   "views": 1055101,
+   "likes": 3336,
+   "comments": 15,
+   "hours": 19.8,
+   "vph": 53329.8,
    "themes": []
   },
   {
-   "id": "p7MU3xPLfDE",
-   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 914194,
-   "likes": 3249,
-   "comments": 0,
-   "hours": 18.6,
-   "vph": 49263.8,
+   "id": "Z54rzGhqMdM",
+   "title": "GTA 6 ACTOR HATES VIDEO GAMES shorts",
+   "views": 355506,
+   "likes": 25334,
+   "comments": 1375,
+   "hours": 7.0,
+   "vph": 50593.8,
+   "themes": []
+  },
+  {
+   "id": "kAcwLwUZ414",
+   "title": "Do you know this feeling? gta gta6 shorts kpop",
+   "views": 965991,
+   "likes": 5729,
+   "comments": 1,
+   "hours": 19.1,
+   "vph": 50509.3,
+   "themes": []
+  },
+  {
+   "id": "I8wzKZZuNvM",
+   "title": "Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 968969,
+   "likes": 0,
+   "comments": 2,
+   "hours": 23.1,
+   "vph": 41898.3,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "o5S0Q9fnA6w",
-   "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 630373,
-   "likes": 2366,
-   "comments": 3,
-   "hours": 13.5,
-   "vph": 46785.1,
-   "themes": []
+   "id": "wqi68P8A8Mw",
+   "title": "😱Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 792019,
+   "likes": 8677,
+   "comments": 186,
+   "hours": 19.6,
+   "vph": 40490.6,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   }
  ],
  "stoerungen": []

@@ -1,44 +1,47 @@
-# 🎮 Sidequest-Radar – Stand 28.12.2026, 23:28 Uhr
+# 🎮 Sidequest-Radar – Stand 29.12.2026, 08:07 Uhr
 
-Gesichtet: **155 GTA-6-Shorts** der letzten 24 Std. · Median 6.837 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **133 GTA-6-Shorts** der letzten 24 Std. · Median 8.832 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 23 | 23 | 498.672 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral (65.484) | `I8wzKZZuNvM` |
-| 2 | 🚗 Autos & Crashs | 21 | 21 | 254.546 | GTA 6: Tiny Lucia & Jason Got the Wrong Closets 🖤💗 Shorts (55.638) | `rF6Cn8u4BJY` |
-| 3 | 🧑 Jason & Lucia | 20 | 20 | 239.986 | GTA 6: Tiny Lucia & Jason Got the Wrong Closets 🖤💗 Shorts (55.638) | `rF6Cn8u4BJY` |
-| 4 | 🧍 NPC-Reaktionen | 7 | 7 | 73.013 | BRO REFUSED TO EVEN SAY TREVOR'S NAME 💀 GTA VI shorts (32.708) | `4cOtpY-FM-k` |
-| 5 | 🔫 Waffen & Überfälle | 6 | 6 | 57.375 | How To Find Lucia's First Gun gta6 gtavi gtaonline (38.664) | `tpI93-sy17s` |
-| 6 | 💥 Physik & Glitches | 5 | 5 | 31.470 | TIRE vs CURB in EVERY GTA? (GTA 6)🛞🧱 gta shorts (12.029) | `5GJXcpKSIYc` |
-| 7 | 🗺️ Orte & Geheimnisse | 7 | 7 | 14.171 | 🔴LIVE - CHAPTER 4 GRINDING GTA 6 - Day 15 (5.056) | `cGGvIXZj2Mk` |
+| 1 | 🌴 Vice City & Leonida | 27 | 26 | 601.073 | GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts (95.288) | `uYIU0rZ0P_I` |
+| 2 | 🚗 Autos & Crashs | 20 | 20 | 351.202 | GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts (95.288) | `uYIU0rZ0P_I` |
+| 3 | 🧑 Jason & Lucia | 13 | 13 | 285.989 | GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts (95.288) | `uYIU0rZ0P_I` |
+| 4 | 🚓 Polizei & Verfolgung | 3 | 3 | 113.684 | Your Like's Last Digit = Your GTA 6 Setup 🎮😂 Bro Wanted 4 or 8 shorts (88.579) | `EL8-wHQkXPc` |
+| 5 | 🎱 Aktivitäten & Alltag | 3 | 3 | 79.938 | Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 (56.778) | `HDlR52eqwuM` |
+| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 59.754 | Bro really went for Lucia😂 (37.453) | `Nq87lk18f5U` |
+| 7 | 📱 Handy & Social Media | 4 | 4 | 42.440 | HEAVY FIRE TRUCK VS HIGHEST FALL DAMAGE: GTA 6 VS GTA 5 gta6 (19.890) | `zTLXoK4sMzg` |
+| 8 | 🗺️ Orte & Geheimnisse | 5 | 5 | 41.652 | 6 details that do make sense in GTA 6 (16.402) | `sUOfzuvKZxs` |
+| 9 | 💥 Physik & Glitches | 5 | 5 | 33.975 | 6 details that do make sense in GTA 6 (16.402) | `sUOfzuvKZxs` |
+| 10 | 🔫 Waffen & Überfälle | 3 | 3 | 16.082 | How To Get Guns From Cop Cars In GTA 6 gta6 gtavi gtaonline (14.502) | `GPmvzNGWgIg` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Do you know this feeling? gta gta6 shorts kpop | 82.480 | 10.5 | `kAcwLwUZ414` |
-| Has this ever happened to you gta gta6 shorts | 56.976 | 9.5 | `0a19FCWrmMk` |
-| HE SMASHED THE GTA 6 CAPSULE?! 💥😱 WHO WON? gta6 shorts | 52.345 | 11.1 | `Wb856cgAxw4` |
-| Eating Candy M 🤣 Animation Meme funny gta6 tf2 | 50.587 | 11.7 | `JvwkjPc-CM0` |
-| gta6 shorts | 50.124 | 11.0 | `El6sCLmhhs8` |
+| GTA VI ✨ Which One Looks Better? ⬅️➡️ Left Or Right? gta6 shorts spot… | 102.547 | 18.6 | `kj_O--ChvcQ` |
+| gta gta6 shorts | 61.798 | 11.1 | `J4xHwdPVjxk` |
+| HE SMASHED THE GTA 6 CAPSULE?! 💥😱 WHO WON? gta6 shorts | 53.330 | 19.8 | `Wb856cgAxw4` |
+| GTA 6 ACTOR HATES VIDEO GAMES shorts | 50.594 | 7.0 | `Z54rzGhqMdM` |
+| Do you know this feeling? gta gta6 shorts kpop | 50.509 | 19.1 | `kAcwLwUZ414` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (19) · vice (16) · city (16) · gtavi (16) · trend (15) · boom (14) · clap (13) · gaming (13) · part (6) · moments (6)
+viral (21) · city (17) · vice (17) · trend (17) · clap (15) · boom (15) · gtavi (9) · gaming (8) · moments (8) · part (6)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Do you know this feeling? gta gta6 shorts kpop | 863.605 | 10.5 | 82.480 | `kAcwLwUZ414` |
-| 2 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 947.686 | 14.5 | 65.484 | `I8wzKZZuNvM` |
-| 3 | Has this ever happened to you gta gta6 shorts | 539.719 | 9.5 | 56.976 | `0a19FCWrmMk` |
-| 4 | GTA 6: Tiny Lucia & Jason Got the Wrong Closets 🖤💗 Shorts | 762.957 | 13.7 | 55.638 | `rF6Cn8u4BJY` |
-| 5 | HE SMASHED THE GTA 6 CAPSULE?! 💥😱 WHO WON? gta6 shorts | 582.593 | 11.1 | 52.345 | `Wb856cgAxw4` |
-| 6 | NEVER STEAL This SHARK TOOTH CAR in GTA 6 | 868.657 | 16.7 | 52.008 | `spVWKMhBvls` |
-| 7 | Eating Candy M 🤣 Animation Meme funny gta6 tf2 | 592.786 | 11.7 | 50.587 | `JvwkjPc-CM0` |
-| 8 | gta6 shorts | 549.774 | 11.0 | 50.124 | `El6sCLmhhs8` |
-| 9 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 914.194 | 18.6 | 49.264 | `p7MU3xPLfDE` |
-| 10 | Has this ever happened to you gta gta6 shorts | 630.373 | 13.5 | 46.785 | `o5S0Q9fnA6w` |
+| 1 | GTA VI ✨ Which One Looks Better? ⬅️➡️ Left Or Right? gta6 shorts spot… | 1.910.060 | 18.6 | 102.547 | `kj_O--ChvcQ` |
+| 2 | GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts | 679.220 | 7.1 | 95.288 | `uYIU0rZ0P_I` |
+| 3 | Your Like's Last Digit = Your GTA 6 Setup 🎮😂 Bro Wanted 4 or 8 shorts | 1.964.850 | 22.2 | 88.579 | `EL8-wHQkXPc` |
+| 4 | gta gta6 shorts | 687.419 | 11.1 | 61.798 | `J4xHwdPVjxk` |
+| 5 | Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 | 751.396 | 13.2 | 56.778 | `HDlR52eqwuM` |
+| 6 | HE SMASHED THE GTA 6 CAPSULE?! 💥😱 WHO WON? gta6 shorts | 1.055.101 | 19.8 | 53.330 | `Wb856cgAxw4` |
+| 7 | GTA 6 ACTOR HATES VIDEO GAMES shorts | 355.506 | 7.0 | 50.594 | `Z54rzGhqMdM` |
+| 8 | Do you know this feeling? gta gta6 shorts kpop | 965.991 | 19.1 | 50.509 | `kAcwLwUZ414` |
+| 9 | Gangnam style Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 968.969 | 23.1 | 41.898 | `I8wzKZZuNvM` |
+| 10 | 😱Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 792.019 | 19.6 | 40.491 | `wqi68P8A8Mw` |
