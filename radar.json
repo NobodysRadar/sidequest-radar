@@ -1,320 +1,302 @@
 {
- "stand_utc": "2026-12-29T17:16:08Z",
- "gesichtet": 144,
- "median_vph": 7747.65,
+ "stand_utc": "2026-12-29T23:38:43Z",
+ "gesichtet": 151,
+ "median_vph": 7765.9,
  "trends": [
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 19,
-   "channels": 19,
-   "vph_sum": 806976,
+   "videos": 26,
+   "channels": 25,
+   "vph_sum": 883658,
    "top": {
     "id": "Cg9Sd5MVaT4",
     "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 304977.3
+    "vph": 399473.8
    }
   },
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 21,
-   "channels": 21,
-   "vph_sum": 442621,
+   "videos": 18,
+   "channels": 18,
+   "vph_sum": 299829,
    "top": {
     "id": "lSBna4RY998",
     "title": "Jason Picked the Wrong Getaway Ride 😂 shorts gta6 art",
-    "vph": 116544.3
+    "vph": 93829.7
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 23,
-   "channels": 23,
-   "vph_sum": 335146,
+   "videos": 22,
+   "channels": 22,
+   "vph_sum": 217968,
    "top": {
-    "id": "f6mRIwBAkkQ",
-    "title": "Grand Theft Auto VI- GTA 6 Jason & Lucia Paper puzzle ✨️ art",
-    "vph": 113070.1
-   }
-  },
-  {
-   "theme": "🎱 Aktivitäten & Alltag",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 294391,
-   "top": {
-    "id": "HDlR52eqwuM",
-    "title": "Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6",
-    "vph": 171046.0
-   }
-  },
-  {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 87089,
-   "top": {
-    "id": "s0P8TjyDTJ0",
-    "title": "Bro really wanted to swallow GTA 6 🥀😭",
-    "vph": 73198.2
-   }
-  },
-  {
-   "theme": "🔫 Waffen & Überfälle",
-   "videos": 5,
-   "channels": 5,
-   "vph_sum": 27284,
-   "top": {
-    "id": "DLYD5EDVV-M",
-    "title": "Lucia Has No Patience 😤 gta6 shorts",
-    "vph": 12822.0
+    "id": "uYIU0rZ0P_I",
+    "title": "GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts",
+    "vph": 66526.3
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 7,
-   "channels": 7,
-   "vph_sum": 25940,
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 81781,
    "top": {
-    "id": "Ri1bfJidQ4g",
-    "title": "New PERFECT Jewelry Heist Guide (Pro Stealth) 🤯👀 GTA 6",
-    "vph": 10931.4
+    "id": "j1zYiWQkD5s",
+    "title": "IF JASON ONLY KNEW... 💀 GTA VI shorts",
+    "vph": 24383.2
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 7,
    "channels": 7,
-   "vph_sum": 18461,
+   "vph_sum": 72873,
    "top": {
-    "id": "wtjPXFvyItU",
-    "title": "Pizza FAIL! Carl vs Big Smouk🍕 funny gta6 tf2",
-    "vph": 6954.4
+    "id": "ghas9i6xZMg",
+    "title": "Free GTA 6 Unpatched Glitch 😭✌️ GTA5 GTA6 Target YouTubeShorts",
+    "vph": 38969.9
+   }
+  },
+  {
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 31805,
+   "top": {
+    "id": "Ri1bfJidQ4g",
+    "title": "New PERFECT Jewelry Heist Guide (Pro Stealth) 🤯👀 GTA 6",
+    "vph": 22722.2
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 4,
+   "channels": 4,
+   "vph_sum": 18828,
+   "top": {
+    "id": "s9muAm-DbCs",
+    "title": "Jason Under The Taker Duval🔥 gtavi gta6 grandtheftauto6 grandtheftaut…",
+    "vph": 10559.8
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
    "videos": 4,
    "channels": 4,
-   "vph_sum": 16259,
+   "vph_sum": 15502,
    "top": {
-    "id": "DLYD5EDVV-M",
-    "title": "Lucia Has No Patience 😤 gta6 shorts",
-    "vph": 12822.0
+    "id": "s9muAm-DbCs",
+    "title": "Jason Under The Taker Duval🔥 gtavi gta6 grandtheftauto6 grandtheftaut…",
+    "vph": 10559.8
    }
   }
  ],
  "geruechte": [
   {
+   "id": "mAvkXd2FRPE",
+   "title": "In 2027 he’s going to play less GTA 6 and study more",
+   "views": 1408267,
+   "likes": 15580,
+   "comments": 589,
+   "hours": 8.9,
+   "vph": 158792.8,
+   "themes": []
+  },
+  {
+   "id": "ie6d79LwhvA",
+   "title": "Cuando Pides GTA 6 de Regalo de NAVIDAD🎁❌ comedia",
+   "views": 844061,
+   "likes": 7779,
+   "comments": 94,
+   "hours": 6.1,
+   "vph": 138585.9,
+   "themes": []
+  },
+  {
+   "id": "B2jtL_Tkpxo",
+   "title": "gta gta6 shorts",
+   "views": 825984,
+   "likes": 4928,
+   "comments": 3,
+   "hours": 7.6,
+   "vph": 108172.5,
+   "themes": []
+  },
+  {
    "id": "r3TZzLAVRtI",
    "title": "Who can resist this unexpected joke gta gta6 shorts",
-   "views": 551111,
-   "likes": 4372,
+   "views": 876494,
+   "likes": 5014,
    "comments": 3,
-   "hours": 6.3,
-   "vph": 87969.7,
+   "hours": 12.6,
+   "vph": 69335.4,
    "themes": []
   },
   {
-   "id": "D1XkjEKqrqM",
-   "title": "Разрезали торт GTA VI на фоне заснеженного замка 🎂",
-   "views": 1004133,
-   "likes": 3303,
-   "comments": 5,
-   "hours": 11.7,
-   "vph": 86066.1,
-   "themes": []
-  },
-  {
-   "id": "1tdLXDnSczg",
-   "title": "Sabko GTA 6 Apne Method Se Khelni Hai",
-   "views": 574020,
-   "likes": 15429,
-   "comments": 96,
-   "hours": 7.7,
-   "vph": 74284.8,
-   "themes": []
-  },
-  {
-   "id": "ZrT3tXn0tHU",
-   "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 490713,
-   "likes": 1881,
-   "comments": 2,
-   "hours": 7.3,
-   "vph": 67601.1,
-   "themes": []
-  },
-  {
-   "id": "JIHWQqUhjXw",
-   "title": "I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr…",
-   "views": 906829,
-   "likes": 3833,
-   "comments": 7,
-   "hours": 14.3,
-   "vph": 63356.5,
+   "id": "rDU6cyI3_Pc",
+   "title": "puede envejecer el personaje al esperar muchos años en gta6",
+   "views": 1545439,
+   "likes": 27558,
+   "comments": 221,
+   "hours": 23.2,
+   "vph": 66752.9,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   20
-  ],
-  [
-   "trend",
-   15
+   21
   ],
   [
    "vice",
-   15
+   20
   ],
   [
    "city",
-   15
+   19
+  ],
+  [
+   "trend",
+   18
   ],
   [
    "boom",
-   14
+   18
   ],
   [
    "clap",
-   13
+   17
   ],
   [
    "gaming",
    12
   ],
   [
-   "gtavi",
-   11
+   "moments",
+   8
+  ],
+  [
+   "ranking",
+   7
   ],
   [
    "memes",
-   9
-  ],
-  [
-   "part",
-   8
+   7
   ]
  ],
  "top10": [
   {
    "id": "Cg9Sd5MVaT4",
    "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2661538,
+   "views": 6033485,
    "likes": 0,
-   "comments": 15,
-   "hours": 8.7,
-   "vph": 304977.3,
+   "comments": 25,
+   "hours": 15.1,
+   "vph": 399473.8,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "HDlR52eqwuM",
-   "title": "Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6",
-   "views": 3998069,
-   "likes": 21677,
-   "comments": 12,
-   "hours": 23.4,
-   "vph": 171046.0,
-   "themes": [
-    "🎱 Aktivitäten & Alltag"
-   ]
+   "id": "mAvkXd2FRPE",
+   "title": "In 2027 he’s going to play less GTA 6 and study more",
+   "views": 1408267,
+   "likes": 15580,
+   "comments": 589,
+   "hours": 8.9,
+   "vph": 158792.8,
+   "themes": []
   },
   {
-   "id": "lSBna4RY998",
-   "title": "Jason Picked the Wrong Getaway Ride 😂 shorts gta6 art",
-   "views": 1876241,
-   "likes": 5672,
-   "comments": 975,
-   "hours": 16.1,
-   "vph": 116544.3,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "f6mRIwBAkkQ",
-   "title": "Grand Theft Auto VI- GTA 6 Jason & Lucia Paper puzzle ✨️ art",
-   "views": 2404631,
-   "likes": 11163,
-   "comments": 13,
-   "hours": 21.3,
-   "vph": 113070.1,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia"
-   ]
+   "id": "ie6d79LwhvA",
+   "title": "Cuando Pides GTA 6 de Regalo de NAVIDAD🎁❌ comedia",
+   "views": 844061,
+   "likes": 7779,
+   "comments": 94,
+   "hours": 6.1,
+   "vph": 138585.9,
+   "themes": []
   },
   {
    "id": "djEg6Bgd4gg",
    "title": "Boom Club Trend VICE CITY GTA 6 GAMEPLAY shorts viral relatable bts",
-   "views": 989443,
+   "views": 2200519,
    "likes": 0,
-   "comments": 14,
-   "hours": 10.4,
-   "vph": 95336.8,
+   "comments": 57,
+   "hours": 16.8,
+   "vph": 131335.3,
    "themes": [
     "🎱 Aktivitäten & Alltag",
     "🌴 Vice City & Leonida"
    ]
   },
   {
+   "id": "B2jtL_Tkpxo",
+   "title": "gta gta6 shorts",
+   "views": 825984,
+   "likes": 4928,
+   "comments": 3,
+   "hours": 7.6,
+   "vph": 108172.5,
+   "themes": []
+  },
+  {
+   "id": "lSBna4RY998",
+   "title": "Jason Picked the Wrong Getaway Ride 😂 shorts gta6 art",
+   "views": 2108873,
+   "likes": 6068,
+   "comments": 1066,
+   "hours": 22.5,
+   "vph": 93829.7,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
+  },
+  {
    "id": "r3TZzLAVRtI",
    "title": "Who can resist this unexpected joke gta gta6 shorts",
-   "views": 551111,
-   "likes": 4372,
+   "views": 876494,
+   "likes": 5014,
    "comments": 3,
-   "hours": 6.3,
-   "vph": 87969.7,
+   "hours": 12.6,
+   "vph": 69335.4,
    "themes": []
   },
   {
-   "id": "D1XkjEKqrqM",
-   "title": "Разрезали торт GTA VI на фоне заснеженного замка 🎂",
-   "views": 1004133,
-   "likes": 3303,
-   "comments": 5,
-   "hours": 11.7,
-   "vph": 86066.1,
+   "id": "rDU6cyI3_Pc",
+   "title": "puede envejecer el personaje al esperar muchos años en gta6",
+   "views": 1545439,
+   "likes": 27558,
+   "comments": 221,
+   "hours": 23.2,
+   "vph": 66752.9,
    "themes": []
-  },
-  {
-   "id": "1tdLXDnSczg",
-   "title": "Sabko GTA 6 Apne Method Se Khelni Hai",
-   "views": 574020,
-   "likes": 15429,
-   "comments": 96,
-   "hours": 7.7,
-   "vph": 74284.8,
-   "themes": []
-  },
-  {
-   "id": "s0P8TjyDTJ0",
-   "title": "Bro really wanted to swallow GTA 6 🥀😭",
-   "views": 1337051,
-   "likes": 7446,
-   "comments": 328,
-   "hours": 18.3,
-   "vph": 73198.2,
-   "themes": [
-    "🚓 Polizei & Verfolgung"
-   ]
   },
   {
    "id": "uYIU0rZ0P_I",
    "title": "GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts",
-   "views": 1247363,
-   "likes": 8871,
-   "comments": 3,
-   "hours": 17.3,
-   "vph": 72233.9,
+   "views": 1573013,
+   "likes": 10379,
+   "comments": 5,
+   "hours": 23.6,
+   "vph": 66526.3,
    "themes": [
     "🚗 Autos & Crashs",
     "🧑 Jason & Lucia",
     "🌴 Vice City & Leonida"
    ]
+  },
+  {
+   "id": "dSAz_Qw_Nqg",
+   "title": "GTA 6 DISC CHALLENGE – Who Can Save the Characters? 😱",
+   "views": 762337,
+   "likes": 2765,
+   "comments": 9,
+   "hours": 12.1,
+   "vph": 62972.9,
+   "themes": []
   }
  ],
  "stoerungen": []
