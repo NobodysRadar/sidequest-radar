@@ -1,83 +1,94 @@
 {
- "stand_utc": "2026-12-30T19:24:36Z",
- "gesichtet": 151,
- "median_vph": 6603.1,
+ "stand_utc": "2026-12-30T23:38:40Z",
+ "gesichtet": 142,
+ "median_vph": 10479.9,
  "trends": [
   {
    "theme": "🧑 Jason & Lucia",
-   "videos": 25,
-   "channels": 24,
-   "vph_sum": 837567,
+   "videos": 23,
+   "channels": 22,
+   "vph_sum": 771356,
    "top": {
     "id": "QbaLtYXzlRY",
     "title": "GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho…",
-    "vph": 541404.6
+    "vph": 446115.1
    }
   },
   {
    "theme": "🌴 Vice City & Leonida",
-   "videos": 21,
-   "channels": 19,
-   "vph_sum": 517280,
+   "videos": 25,
+   "channels": 24,
+   "vph_sum": 607899,
    "top": {
-    "id": "5veM5BP_6NA",
-    "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 80174.7
+    "id": "UxMQ_QEAAf4",
+    "title": "Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 86226.9
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 20,
-   "channels": 20,
-   "vph_sum": 234920,
+   "videos": 17,
+   "channels": 16,
+   "vph_sum": 184203,
    "top": {
     "id": "Qtxo5EyDA3U",
     "title": "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne…",
-    "vph": 56406.4
+    "vph": 63887.2
    }
   },
   {
    "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 11,
-   "channels": 11,
-   "vph_sum": 126010,
+   "videos": 8,
+   "channels": 8,
+   "vph_sum": 129830,
    "top": {
     "id": "Qtxo5EyDA3U",
     "title": "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne…",
-    "vph": 56406.4
+    "vph": 63887.2
    }
   },
   {
    "theme": "💥 Physik & Glitches",
    "videos": 12,
    "channels": 12,
-   "vph_sum": 89448,
+   "vph_sum": 93118,
    "top": {
     "id": "d7KhShtOOtU",
     "title": "Did this glitch break my game? gta6",
-    "vph": 28355.8
+    "vph": 36936.5
+   }
+  },
+  {
+   "theme": "🔫 Waffen & Überfälle",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 42705,
+   "top": {
+    "id": "iqNw8cIwRhY",
+    "title": "Jason choosing his weapon in GTA VI be like:q",
+    "vph": 22220.8
+   }
+  },
+  {
+   "theme": "🚤 Boote & Wasser",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 15151,
+   "top": {
+    "id": "noU3wMran8E",
+    "title": "You Can SHOOT This Bank VAULT Open in GTA 6 🤯",
+    "vph": 12461.3
    }
   },
   {
    "theme": "🧍 NPC-Reaktionen",
-   "videos": 4,
-   "channels": 4,
-   "vph_sum": 17215,
-   "top": {
-    "id": "kvciDn78vsk",
-    "title": "Harry Potter In GTA 6 😭",
-    "vph": 13126.0
-   }
-  },
-  {
-   "theme": "🐊 Tiere & Natur",
    "videos": 3,
    "channels": 3,
-   "vph_sum": 5228,
+   "vph_sum": 11400,
    "top": {
-    "id": "jkSW1mnt93A",
-    "title": "GTA 6 vs Far Cry 5 🐻 Which Game Has More Realistic Bears?",
-    "vph": 2425.3
+    "id": "L-naiWB_Fxw",
+    "title": "I Should've Listened to This NPC in GTA 6...",
+    "vph": 8023.2
    }
   }
  ],
@@ -85,93 +96,93 @@
   {
    "id": "VzYbXndAb4A",
    "title": "Do you know this feeling? gta gta6 shorts",
-   "views": 2433167,
-   "likes": 15784,
+   "views": 2604290,
+   "likes": 17056,
    "comments": 1,
-   "hours": 8.4,
-   "vph": 289431.0,
+   "hours": 12.6,
+   "vph": 206015.1,
    "themes": []
   },
   {
    "id": "KGLB8-XQ2Hk",
    "title": "GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact…",
-   "views": 2156856,
-   "likes": 4960,
+   "views": 2392007,
+   "likes": 5594,
    "comments": 9,
-   "hours": 18.7,
-   "vph": 115171.9,
+   "hours": 23.0,
+   "vph": 104173.3,
+   "themes": []
+  },
+  {
+   "id": "Zr80Q3XlNhk",
+   "title": "Tu set de consola gta 6 🤩🕹️",
+   "views": 608409,
+   "likes": 6684,
+   "comments": 380,
+   "hours": 6.6,
+   "vph": 91652.7,
+   "themes": []
+  },
+  {
+   "id": "BaI3_O2Xpro",
+   "title": "GTA VI Policajt mě nenechá na pokoji 😤",
+   "views": 584557,
+   "likes": 4653,
+   "comments": 15,
+   "hours": 10.6,
+   "vph": 54915.9,
    "themes": []
   },
   {
    "id": "36NBWaNekzA",
    "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 523895,
-   "likes": 3554,
-   "comments": 4,
-   "hours": 8.4,
-   "vph": 62337.1,
-   "themes": []
-  },
-  {
-   "id": "RnWo-rUbxjQ",
-   "title": "A POLÍCIA NO GTA 6 Shorts",
-   "views": 564621,
-   "likes": 2927,
-   "comments": 4,
-   "hours": 11.2,
-   "vph": 50247.8,
-   "themes": []
-  },
-  {
-   "id": "5kCrsI3A7Mo",
-   "title": "Bro had to prove he‘s Sober because of GTA 6😭🙏🏼 gta6 jasonduval lucia…",
-   "views": 884532,
-   "likes": 4687,
-   "comments": 141,
-   "hours": 19.7,
-   "vph": 44889.2,
+   "views": 633542,
+   "likes": 4228,
+   "comments": 5,
+   "hours": 12.6,
+   "vph": 50126.9,
    "themes": []
   }
  ],
  "woerter": [
   [
    "viral",
-   14
+   18
   ],
   [
    "city",
-   12
+   15
   ],
   [
    "vice",
-   12
+   15
   ],
   [
    "trend",
-   10
-  ],
-  [
-   "gaming",
-   10
+   12
   ],
   [
    "clap",
-   9
+   12
   ],
   [
    "boom",
-   9
+   12
   ],
   [
    "moments",
-   8
+   10
   ],
   [
-   "last",
-   5
+   "gtavi",
+   9
   ],
   [
-   "ranking",
+   "gaming",
+   9
+  ],
+  [
+   "rockstar",
    5
   ]
  ],
@@ -179,11 +190,11 @@
   {
    "id": "QbaLtYXzlRY",
    "title": "GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho…",
-   "views": 5049081,
+   "views": 6049510,
    "likes": 0,
-   "comments": 3793,
-   "hours": 9.3,
-   "vph": 541404.6,
+   "comments": 4113,
+   "hours": 13.6,
+   "vph": 446115.1,
    "themes": [
     "🧑 Jason & Lucia"
    ]
@@ -191,89 +202,77 @@
   {
    "id": "VzYbXndAb4A",
    "title": "Do you know this feeling? gta gta6 shorts",
-   "views": 2433167,
-   "likes": 15784,
+   "views": 2604290,
+   "likes": 17056,
    "comments": 1,
-   "hours": 8.4,
-   "vph": 289431.0,
+   "hours": 12.6,
+   "vph": 206015.1,
    "themes": []
   },
   {
    "id": "KGLB8-XQ2Hk",
    "title": "GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact…",
-   "views": 2156856,
-   "likes": 4960,
+   "views": 2392007,
+   "likes": 5594,
    "comments": 9,
-   "hours": 18.7,
-   "vph": 115171.9,
+   "hours": 23.0,
+   "vph": 104173.3,
    "themes": []
   },
   {
-   "id": "5veM5BP_6NA",
-   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 874399,
-   "likes": 0,
-   "comments": 39,
-   "hours": 10.9,
-   "vph": 80174.7,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "4-p3wreFq-M",
-   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 989152,
-   "likes": 0,
-   "comments": 4,
-   "hours": 13.9,
-   "vph": 71337.1,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "KT0u-3zJnBc",
-   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 1060813,
-   "likes": 0,
-   "comments": 440,
-   "hours": 15.9,
-   "vph": 66679.1,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "36NBWaNekzA",
-   "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 523895,
-   "likes": 3554,
-   "comments": 4,
-   "hours": 8.4,
-   "vph": 62337.1,
+   "id": "Zr80Q3XlNhk",
+   "title": "Tu set de consola gta 6 🤩🕹️",
+   "views": 608409,
+   "likes": 6684,
+   "comments": 380,
+   "hours": 6.6,
+   "vph": 91652.7,
    "themes": []
   },
   {
    "id": "UxMQ_QEAAf4",
    "title": "Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 363879,
-   "likes": 2471,
+   "views": 874545,
+   "likes": 4072,
    "comments": 3,
-   "hours": 5.9,
-   "vph": 61592.6,
+   "hours": 10.1,
+   "vph": 86226.9,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
+   "id": "5veM5BP_6NA",
+   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 1299726,
+   "likes": 0,
+   "comments": 59,
+   "hours": 15.1,
+   "vph": 85843.2,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "OabP6pSiNiU",
+   "title": "Cupid Jason Shoots Himself in the Forehead! 🏹 shorts gta6",
+   "views": 1485569,
+   "likes": 6057,
+   "comments": 727,
+   "hours": 21.6,
+   "vph": 68861.8,
+   "themes": [
+    "🧑 Jason & Lucia"
+   ]
+  },
+  {
    "id": "Qtxo5EyDA3U",
    "title": "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne…",
-   "views": 1059722,
-   "likes": 32701,
-   "comments": 923,
-   "hours": 18.8,
-   "vph": 56406.4,
+   "views": 1470798,
+   "likes": 46570,
+   "comments": 1199,
+   "hours": 23.0,
+   "vph": 63887.2,
    "themes": [
     "🚗 Autos & Crashs",
     "🗺️ Orte & Geheimnisse",
@@ -281,14 +280,28 @@
    ]
   },
   {
-   "id": "RnWo-rUbxjQ",
-   "title": "A POLÍCIA NO GTA 6 Shorts",
-   "views": 564621,
-   "likes": 2927,
+   "id": "xYqu_7WAY9w",
+   "title": "Ele tentou viajar de avião SEM PASSAGEM no GTA 6 shorts",
+   "views": 358244,
+   "likes": 11164,
+   "comments": 41,
+   "hours": 5.7,
+   "vph": 62750.4,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "4-p3wreFq-M",
+   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 1026032,
+   "likes": 0,
    "comments": 4,
-   "hours": 11.2,
-   "vph": 50247.8,
-   "themes": []
+   "hours": 18.1,
+   "vph": 56685.5,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
   }
  ],
  "stoerungen": []

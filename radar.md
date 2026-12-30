@@ -1,44 +1,45 @@
-# 🎮 Sidequest-Radar – Stand 30.12.2026, 20:24 Uhr
+# 🎮 Sidequest-Radar – Stand 31.12.2026, 00:38 Uhr
 
-Gesichtet: **151 GTA-6-Shorts** der letzten 24 Std. · Median 6.603 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **142 GTA-6-Shorts** der letzten 24 Std. · Median 10.480 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 25 | 24 | 837.567 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… (541.405) | `QbaLtYXzlRY` |
-| 2 | 🌴 Vice City & Leonida | 21 | 19 | 517.280 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (80.175) | `5veM5BP_6NA` |
-| 3 | 🚗 Autos & Crashs | 20 | 20 | 234.920 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… (56.406) | `Qtxo5EyDA3U` |
-| 4 | 🗺️ Orte & Geheimnisse | 11 | 11 | 126.010 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… (56.406) | `Qtxo5EyDA3U` |
-| 5 | 💥 Physik & Glitches | 12 | 12 | 89.448 | Did this glitch break my game? gta6 (28.356) | `d7KhShtOOtU` |
-| 6 | 🧍 NPC-Reaktionen | 4 | 4 | 17.215 | Harry Potter In GTA 6 😭 (13.126) | `kvciDn78vsk` |
-| 7 | 🐊 Tiere & Natur | 3 | 3 | 5.228 | GTA 6 vs Far Cry 5 🐻 Which Game Has More Realistic Bears? (2.425) | `jkSW1mnt93A` |
+| 1 | 🧑 Jason & Lucia | 23 | 22 | 771.356 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… (446.115) | `QbaLtYXzlRY` |
+| 2 | 🌴 Vice City & Leonida | 25 | 24 | 607.899 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral (86.227) | `UxMQ_QEAAf4` |
+| 3 | 🚗 Autos & Crashs | 17 | 16 | 184.203 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… (63.887) | `Qtxo5EyDA3U` |
+| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 129.830 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… (63.887) | `Qtxo5EyDA3U` |
+| 5 | 💥 Physik & Glitches | 12 | 12 | 93.118 | Did this glitch break my game? gta6 (36.936) | `d7KhShtOOtU` |
+| 6 | 🔫 Waffen & Überfälle | 3 | 3 | 42.705 | Jason choosing his weapon in GTA VI be like:q (22.221) | `iqNw8cIwRhY` |
+| 7 | 🚤 Boote & Wasser | 3 | 3 | 15.151 | You Can SHOOT This Bank VAULT Open in GTA 6 🤯 (12.461) | `noU3wMran8E` |
+| 8 | 🧍 NPC-Reaktionen | 3 | 3 | 11.400 | I Should've Listened to This NPC in GTA 6... (8.023) | `L-naiWB_Fxw` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Do you know this feeling? gta gta6 shorts | 289.431 | 8.4 | `VzYbXndAb4A` |
-| GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 115.172 | 18.7 | `KGLB8-XQ2Hk` |
-| Has this ever happened to you gta gta6 shorts | 62.337 | 8.4 | `36NBWaNekzA` |
-| A POLÍCIA NO GTA 6 Shorts | 50.248 | 11.2 | `RnWo-rUbxjQ` |
-| Bro had to prove he‘s Sober because of GTA 6😭🙏🏼 gta6 jasonduval lucia… | 44.889 | 19.7 | `5kCrsI3A7Mo` |
+| Do you know this feeling? gta gta6 shorts | 206.015 | 12.6 | `VzYbXndAb4A` |
+| GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 104.173 | 23.0 | `KGLB8-XQ2Hk` |
+| Tu set de consola gta 6 🤩🕹️ | 91.653 | 6.6 | `Zr80Q3XlNhk` |
+| GTA VI Policajt mě nenechá na pokoji 😤 | 54.916 | 10.6 | `BaI3_O2Xpro` |
+| Has this ever happened to you gta gta6 shorts | 50.127 | 12.6 | `36NBWaNekzA` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (14) · city (12) · vice (12) · trend (10) · gaming (10) · clap (9) · boom (9) · moments (8) · last (5) · ranking (5)
+viral (18) · city (15) · vice (15) · trend (12) · clap (12) · boom (12) · moments (10) · gtavi (9) · gaming (9) · rockstar (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… | 5.049.081 | 9.3 | 541.405 | `QbaLtYXzlRY` |
-| 2 | Do you know this feeling? gta gta6 shorts | 2.433.167 | 8.4 | 289.431 | `VzYbXndAb4A` |
-| 3 | GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 2.156.856 | 18.7 | 115.172 | `KGLB8-XQ2Hk` |
-| 4 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 874.399 | 10.9 | 80.175 | `5veM5BP_6NA` |
-| 5 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 989.152 | 13.9 | 71.337 | `4-p3wreFq-M` |
-| 6 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.060.813 | 15.9 | 66.679 | `KT0u-3zJnBc` |
-| 7 | Has this ever happened to you gta gta6 shorts | 523.895 | 8.4 | 62.337 | `36NBWaNekzA` |
-| 8 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral | 363.879 | 5.9 | 61.593 | `UxMQ_QEAAf4` |
-| 9 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… | 1.059.722 | 18.8 | 56.406 | `Qtxo5EyDA3U` |
-| 10 | A POLÍCIA NO GTA 6 Shorts | 564.621 | 11.2 | 50.248 | `RnWo-rUbxjQ` |
+| 1 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… | 6.049.510 | 13.6 | 446.115 | `QbaLtYXzlRY` |
+| 2 | Do you know this feeling? gta gta6 shorts | 2.604.290 | 12.6 | 206.015 | `VzYbXndAb4A` |
+| 3 | GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 2.392.007 | 23.0 | 104.173 | `KGLB8-XQ2Hk` |
+| 4 | Tu set de consola gta 6 🤩🕹️ | 608.409 | 6.6 | 91.653 | `Zr80Q3XlNhk` |
+| 5 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral | 874.545 | 10.1 | 86.227 | `UxMQ_QEAAf4` |
+| 6 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.299.726 | 15.1 | 85.843 | `5veM5BP_6NA` |
+| 7 | Cupid Jason Shoots Himself in the Forehead! 🏹 shorts gta6 | 1.485.569 | 21.6 | 68.862 | `OabP6pSiNiU` |
+| 8 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… | 1.470.798 | 23.0 | 63.887 | `Qtxo5EyDA3U` |
+| 9 | Ele tentou viajar de avião SEM PASSAGEM no GTA 6 shorts | 358.244 | 5.7 | 62.750 | `xYqu_7WAY9w` |
+| 10 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.026.032 | 18.1 | 56.686 | `4-p3wreFq-M` |
