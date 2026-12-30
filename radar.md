@@ -1,45 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 30.12.2026, 00:38 Uhr
+# 🎮 Sidequest-Radar – Stand 30.12.2026, 07:27 Uhr
 
-Gesichtet: **151 GTA-6-Shorts** der letzten 24 Std. · Median 7.766 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **140 GTA-6-Shorts** der letzten 24 Std. · Median 6.998 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 26 | 25 | 883.658 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (399.474) | `Cg9Sd5MVaT4` |
-| 2 | 🧑 Jason & Lucia | 18 | 18 | 299.829 | Jason Picked the Wrong Getaway Ride 😂 shorts gta6 art (93.830) | `lSBna4RY998` |
-| 3 | 🚗 Autos & Crashs | 22 | 22 | 217.968 | GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts (66.526) | `uYIU0rZ0P_I` |
-| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 81.781 | IF JASON ONLY KNEW... 💀 GTA VI shorts (24.383) | `j1zYiWQkD5s` |
-| 5 | 💥 Physik & Glitches | 7 | 7 | 72.873 | Free GTA 6 Unpatched Glitch 😭✌️ GTA5 GTA6 Target YouTubeShorts (38.970) | `ghas9i6xZMg` |
-| 6 | 🔫 Waffen & Überfälle | 3 | 3 | 31.805 | New PERFECT Jewelry Heist Guide (Pro Stealth) 🤯👀 GTA 6 (22.722) | `Ri1bfJidQ4g` |
-| 7 | 📱 Handy & Social Media | 4 | 4 | 18.828 | Jason Under The Taker Duval🔥 gtavi gta6 grandtheftauto6 grandtheftaut… (10.560) | `s9muAm-DbCs` |
-| 8 | 🧍 NPC-Reaktionen | 4 | 4 | 15.502 | Jason Under The Taker Duval🔥 gtavi gta6 grandtheftauto6 grandtheftaut… (10.560) | `s9muAm-DbCs` |
+| 1 | 🌴 Vice City & Leonida | 17 | 16 | 801.007 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (434.381) | `Cg9Sd5MVaT4` |
+| 2 | 🎱 Aktivitäten & Alltag | 3 | 3 | 233.464 | Boom Club Trend VICE CITY GTA 6 GAMEPLAY shorts viral relatable bts (209.550) | `djEg6Bgd4gg` |
+| 3 | 🧑 Jason & Lucia | 17 | 17 | 189.466 | Find Jason Correct Face GTA VI Art & Craft gta6 jasonlucia (36.984) | `PYxdnkCam8c` |
+| 4 | 🚗 Autos & Crashs | 16 | 16 | 141.588 | Why You Should Let These 3 People SCAM You in GTA 6 (37.667) | `lA8YfN7aGDw` |
+| 5 | 🗺️ Orte & Geheimnisse | 10 | 10 | 83.927 | IF JASON ONLY KNEW... 💀 GTA VI shorts (19.333) | `j1zYiWQkD5s` |
+| 6 | 💥 Physik & Glitches | 6 | 6 | 37.520 | GTA 6: So klaust du den blauen Whisler Yours Elegy! (11.617) | `0zJZmrsJNJ4` |
+| 7 | 🧍 NPC-Reaktionen | 3 | 3 | 12.135 | Jason Under The Taker Duval🔥 gtavi gta6 grandtheftauto6 grandtheftaut… (9.330) | `s9muAm-DbCs` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| In 2027 he’s going to play less GTA 6 and study more | 158.793 | 8.9 | `mAvkXd2FRPE` |
-| Cuando Pides GTA 6 de Regalo de NAVIDAD🎁❌ comedia | 138.586 | 6.1 | `ie6d79LwhvA` |
-| gta gta6 shorts | 108.172 | 7.6 | `B2jtL_Tkpxo` |
-| Who can resist this unexpected joke gta gta6 shorts | 69.335 | 12.6 | `r3TZzLAVRtI` |
-| puede envejecer el personaje al esperar muchos años en gta6 | 66.753 | 23.2 | `rDU6cyI3_Pc` |
+| Cuando Pides GTA 6 de Regalo de NAVIDAD🎁❌ comedia | 182.282 | 12.9 | `ie6d79LwhvA` |
+| GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 165.168 | 5.8 | `KGLB8-XQ2Hk` |
+| gta gta6 shorts | 114.211 | 14.5 | `B2jtL_Tkpxo` |
+| In 2027 he’s going to play less GTA 6 and study more | 107.115 | 15.7 | `mAvkXd2FRPE` |
+| GTA 6 DISC CHALLENGE – Who Can Save the Characters? 😱 | 53.966 | 18.9 | `dSAz_Qw_Nqg` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (21) · vice (20) · city (19) · trend (18) · boom (18) · clap (17) · gaming (12) · moments (8) · ranking (7) · memes (7)
+vice (13) · city (12) · viral (11) · boom (10) · trend (10) · moments (10) · gaming (10) · clap (9) · ranking (8) · part (6)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 6.033.485 | 15.1 | 399.474 | `Cg9Sd5MVaT4` |
-| 2 | In 2027 he’s going to play less GTA 6 and study more | 1.408.267 | 8.9 | 158.793 | `mAvkXd2FRPE` |
-| 3 | Cuando Pides GTA 6 de Regalo de NAVIDAD🎁❌ comedia | 844.061 | 6.1 | 138.586 | `ie6d79LwhvA` |
-| 4 | Boom Club Trend VICE CITY GTA 6 GAMEPLAY shorts viral relatable bts | 2.200.519 | 16.8 | 131.335 | `djEg6Bgd4gg` |
-| 5 | gta gta6 shorts | 825.984 | 7.6 | 108.172 | `B2jtL_Tkpxo` |
-| 6 | Jason Picked the Wrong Getaway Ride 😂 shorts gta6 art | 2.108.873 | 22.5 | 93.830 | `lSBna4RY998` |
-| 7 | Who can resist this unexpected joke gta gta6 shorts | 876.494 | 12.6 | 69.335 | `r3TZzLAVRtI` |
-| 8 | puede envejecer el personaje al esperar muchos años en gta6 | 1.545.439 | 23.2 | 66.753 | `rDU6cyI3_Pc` |
-| 9 | GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 Shorts | 1.573.013 | 23.6 | 66.526 | `uYIU0rZ0P_I` |
-| 10 | GTA 6 DISC CHALLENGE – Who Can Save the Characters? 😱 | 762.337 | 12.1 | 62.973 | `dSAz_Qw_Nqg` |
+| 1 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 9.522.694 | 21.9 | 434.381 | `Cg9Sd5MVaT4` |
+| 2 | Boom Club Trend VICE CITY GTA 6 GAMEPLAY shorts viral relatable bts | 4.939.909 | 23.6 | 209.550 | `djEg6Bgd4gg` |
+| 3 | Cuando Pides GTA 6 de Regalo de NAVIDAD🎁❌ comedia | 2.353.148 | 12.9 | 182.282 | `ie6d79LwhvA` |
+| 4 | GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 954.936 | 5.8 | 165.168 | `KGLB8-XQ2Hk` |
+| 5 | gta gta6 shorts | 1.650.880 | 14.5 | 114.211 | `B2jtL_Tkpxo` |
+| 6 | In 2027 he’s going to play less GTA 6 and study more | 1.680.359 | 15.7 | 107.115 | `mAvkXd2FRPE` |
+| 7 | GTA 6 DISC CHALLENGE – Who Can Save the Characters? 😱 | 1.021.290 | 18.9 | 53.966 | `dSAz_Qw_Nqg` |
+| 8 | Who can resist this unexpected joke gta gta6 shorts | 921.609 | 19.5 | 47.359 | `r3TZzLAVRtI` |
+| 9 | Sabko GTA 6 Apne Method Se Khelni Hai | 951.899 | 20.9 | 45.496 | `1tdLXDnSczg` |
+| 10 | Has this ever happened to you gta gta6 shorts | 915.214 | 20.5 | 44.744 | `ZrT3tXn0tHU` |
