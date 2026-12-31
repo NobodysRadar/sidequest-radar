@@ -1,44 +1,46 @@
-# 🎮 Sidequest-Radar – Stand 31.12.2026, 07:22 Uhr
+# 🎮 Sidequest-Radar – Stand 31.12.2026, 18:12 Uhr
 
-Gesichtet: **136 GTA-6-Shorts** der letzten 24 Std. · Median 9.283 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **141 GTA-6-Shorts** der letzten 24 Std. · Median 4.012 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 24 | 23 | 818.207 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… (308.233) | `QbaLtYXzlRY` |
-| 2 | 🌴 Vice City & Leonida | 26 | 25 | 716.237 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (132.701) | `5veM5BP_6NA` |
-| 3 | 🚗 Autos & Crashs | 19 | 19 | 532.400 | It’s either this or walk, Lu 🛶 gta6 gaming shorts (142.242) | `Lo959AAdje0` |
-| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 114.073 | Did Rockstar Just Reveal the PS6 Before Sony?!💀 gta6 ps6 (67.182) | `aA2tNwn-_3E` |
-| 5 | 💥 Physik & Glitches | 11 | 10 | 92.896 | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts (39.612) | `g1ECEUL_-m4` |
-| 6 | 🚓 Polizei & Verfolgung | 3 | 3 | 74.144 | You wanted GTA 6. Claude gave you this 🚔 (60.604) | `oy2UywwK860` |
-| 7 | 🔫 Waffen & Überfälle | 3 | 3 | 23.221 | Jason choosing his weapon in GTA VI be like:q (18.947) | `iqNw8cIwRhY` |
+| 1 | 🌴 Vice City & Leonida | 16 | 15 | 413.372 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral (80.781) | `IRLLqouPjQs` |
+| 2 | 🧑 Jason & Lucia | 31 | 30 | 173.740 | The Coolest Hat For Jason In GTA 6 Can´t Be Bought??? (24.418) | `llwT49NSuYA` |
+| 3 | 🚗 Autos & Crashs | 23 | 23 | 151.752 | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts (60.649) | `g1ECEUL_-m4` |
+| 4 | 💥 Physik & Glitches | 9 | 9 | 82.514 | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts (60.649) | `g1ECEUL_-m4` |
+| 5 | 🧍 NPC-Reaktionen | 5 | 5 | 67.394 | los npc pueden recibir daño en el oido en gta6 (59.676) | `lD_D9vMYi0k` |
+| 6 | 🔫 Waffen & Überfälle | 7 | 7 | 59.991 | Jason choosing his weapon in GTA VI be like:q (15.770) | `iqNw8cIwRhY` |
+| 7 | 🗺️ Orte & Geheimnisse | 14 | 13 | 45.844 | New PERFECT Bank Vault Robbery Guide (Secret Tech) 🤯👀 GTA 6 (13.215) | `mADfPe8hS2w` |
+| 8 | 📱 Handy & Social Media | 3 | 3 | 15.550 | This Simple Gun Trick Opens Bank Vaults! gta6 gtavi shorts gaming (10.824) | `wFP7DJY7jBU` |
+| 9 | 🐊 Tiere & Natur | 3 | 3 | 8.686 | What If GTA 6 Went Underwater? 🌊 (4.602) | `cB2WFN6Q4z4` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 | 170.869 | 5.2 | `agFL1Psdj5g` |
-| Do you know this feeling? gta gta6 shorts | 153.565 | 19.4 | `VzYbXndAb4A` |
-| Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 60.690 | 21.3 | `Z0QYZTH6o2k` |
-| Tu set de consola gta 6 🤩🕹️ | 53.228 | 13.4 | `Zr80Q3XlNhk` |
-| Has this ever happened to you gta gta6 shorts | 44.000 | 19.4 | `36NBWaNekzA` |
+| Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 | 527.382 | 16.0 | `agFL1Psdj5g` |
+| Do you know this feeling? gta gta6 shorts | 299.837 | 9.2 | `DLx0hIzHes0` |
+| gta gta6 shorts | 42.618 | 22.2 | `-ndsC0-0_Ac` |
+| Travel together, share bitter and sweet gta gta6 shorts | 41.224 | 10.2 | `BnYSfTLfSyg` |
+| 家庭 搞笑 日常 医生 护士 gta gta6 shorts | 34.919 | 15.7 | `gZ_WMSIcbvI` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (18) · vice (15) · city (15) · moments (13) · clap (11) · boom (11) · trend (11) · ranking (9) · gaming (8) · gtavi (6)
+gaming (17) · viral (16) · gtavi (11) · vice (10) · city (10) · trend (9) · boom (9) · clap (9) · moments (8) · ranking (5)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… | 6.254.243 | 20.3 | 308.233 | `QbaLtYXzlRY` |
-| 2 | Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 | 885.449 | 5.2 | 170.869 | `agFL1Psdj5g` |
-| 3 | Do you know this feeling? gta gta6 shorts | 2.974.773 | 19.4 | 153.565 | `VzYbXndAb4A` |
-| 4 | It’s either this or walk, Lu 🛶 gta6 gaming shorts | 2.192.240 | 15.4 | 142.242 | `Lo959AAdje0` |
-| 5 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 2.902.290 | 21.9 | 132.701 | `5veM5BP_6NA` |
-| 6 | a dinâmica de Jason e Lucia gta6 games viral | 1.952.003 | 14.9 | 131.273 | `h3q_gyHP40A` |
-| 7 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral | 2.084.715 | 16.9 | 123.556 | `UxMQ_QEAAf4` |
-| 8 | Did Rockstar Just Reveal the PS6 Before Sony?!💀 gta6 ps6 | 1.256.424 | 18.7 | 67.182 | `aA2tNwn-_3E` |
-| 9 | Ele tentou viajar de avião SEM PASSAGEM no GTA 6 shorts | 799.869 | 12.4 | 64.302 | `xYqu_7WAY9w` |
-| 10 | Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 1.292.610 | 21.3 | 60.690 | `Z0QYZTH6o2k` |
+| 1 | Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 | 8.446.497 | 16.0 | 527.382 | `agFL1Psdj5g` |
+| 2 | Do you know this feeling? gta gta6 shorts | 2.760.435 | 9.2 | 299.837 | `DLx0hIzHes0` |
+| 3 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.809.500 | 22.4 | 80.781 | `IRLLqouPjQs` |
+| 4 | Boom Clap Trend 😳 VICE CITY GTA 6 GAMEPLAY shorts viral ytshorts | 692.441 | 9.0 | 77.298 | `RR_7raJhNCQ` |
+| 5 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 641.254 | 9.0 | 71.641 | `tmu5n78ulUc` |
+| 6 | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts | 1.452.408 | 23.9 | 60.649 | `g1ECEUL_-m4` |
+| 7 | los npc pueden recibir daño en el oido en gta6 | 1.296.904 | 21.7 | 59.676 | `lD_D9vMYi0k` |
+| 8 | gta gta6 shorts | 946.477 | 22.2 | 42.618 | `-ndsC0-0_Ac` |
+| 9 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY Shorts viral | 391.286 | 9.2 | 42.499 | `QfPgmg4KXWQ` |
+| 10 | Travel together, share bitter and sweet gta gta6 shorts | 420.710 | 10.2 | 41.224 | `BnYSfTLfSyg` |

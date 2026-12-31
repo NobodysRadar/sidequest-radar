@@ -1,83 +1,105 @@
 {
- "stand_utc": "2026-12-31T06:22:29Z",
- "gesichtet": 136,
- "median_vph": 9282.8,
+ "stand_utc": "2026-12-31T17:12:31Z",
+ "gesichtet": 141,
+ "median_vph": 4011.9,
  "trends": [
   {
-   "theme": "🧑 Jason & Lucia",
-   "videos": 24,
-   "channels": 23,
-   "vph_sum": 818207,
+   "theme": "🌴 Vice City & Leonida",
+   "videos": 16,
+   "channels": 15,
+   "vph_sum": 413372,
    "top": {
-    "id": "QbaLtYXzlRY",
-    "title": "GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho…",
-    "vph": 308233.0
+    "id": "IRLLqouPjQs",
+    "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
+    "vph": 80781.0
    }
   },
   {
-   "theme": "🌴 Vice City & Leonida",
-   "videos": 26,
-   "channels": 25,
-   "vph_sum": 716237,
+   "theme": "🧑 Jason & Lucia",
+   "videos": 31,
+   "channels": 30,
+   "vph_sum": 173740,
    "top": {
-    "id": "5veM5BP_6NA",
-    "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-    "vph": 132700.9
+    "id": "llwT49NSuYA",
+    "title": "The Coolest Hat For Jason In GTA 6 Can´t Be Bought???",
+    "vph": 24418.0
    }
   },
   {
    "theme": "🚗 Autos & Crashs",
-   "videos": 19,
-   "channels": 19,
-   "vph_sum": 532400,
+   "videos": 23,
+   "channels": 23,
+   "vph_sum": 151752,
    "top": {
-    "id": "Lo959AAdje0",
-    "title": "It’s either this or walk, Lu 🛶 gta6 gaming shorts",
-    "vph": 142242.2
-   }
-  },
-  {
-   "theme": "🗺️ Orte & Geheimnisse",
-   "videos": 8,
-   "channels": 8,
-   "vph_sum": 114073,
-   "top": {
-    "id": "aA2tNwn-_3E",
-    "title": "Did Rockstar Just Reveal the PS6 Before Sony?!💀 gta6 ps6",
-    "vph": 67182.2
+    "id": "g1ECEUL_-m4",
+    "title": "This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts",
+    "vph": 60648.8
    }
   },
   {
    "theme": "💥 Physik & Glitches",
-   "videos": 11,
-   "channels": 10,
-   "vph_sum": 92896,
+   "videos": 9,
+   "channels": 9,
+   "vph_sum": 82514,
    "top": {
     "id": "g1ECEUL_-m4",
     "title": "This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts",
-    "vph": 39611.5
+    "vph": 60648.8
    }
   },
   {
-   "theme": "🚓 Polizei & Verfolgung",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 74144,
+   "theme": "🧍 NPC-Reaktionen",
+   "videos": 5,
+   "channels": 5,
+   "vph_sum": 67394,
    "top": {
-    "id": "oy2UywwK860",
-    "title": "You wanted GTA 6. Claude gave you this 🚔",
-    "vph": 60604.1
+    "id": "lD_D9vMYi0k",
+    "title": "los npc pueden recibir daño en el oido en gta6",
+    "vph": 59675.6
    }
   },
   {
    "theme": "🔫 Waffen & Überfälle",
-   "videos": 3,
-   "channels": 3,
-   "vph_sum": 23221,
+   "videos": 7,
+   "channels": 7,
+   "vph_sum": 59991,
    "top": {
     "id": "iqNw8cIwRhY",
     "title": "Jason choosing his weapon in GTA VI be like:q",
-    "vph": 18946.6
+    "vph": 15770.3
+   }
+  },
+  {
+   "theme": "🗺️ Orte & Geheimnisse",
+   "videos": 14,
+   "channels": 13,
+   "vph_sum": 45844,
+   "top": {
+    "id": "mADfPe8hS2w",
+    "title": "New PERFECT Bank Vault Robbery Guide (Secret Tech) 🤯👀 GTA 6",
+    "vph": 13215.0
+   }
+  },
+  {
+   "theme": "📱 Handy & Social Media",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 15550,
+   "top": {
+    "id": "wFP7DJY7jBU",
+    "title": "This Simple Gun Trick Opens Bank Vaults! gta6 gtavi shorts gaming",
+    "vph": 10823.7
+   }
+  },
+  {
+   "theme": "🐊 Tiere & Natur",
+   "videos": 3,
+   "channels": 3,
+   "vph_sum": 8686,
+   "top": {
+    "id": "cB2WFN6Q4z4",
+    "title": "What If GTA 6 Went Underwater? 🌊",
+    "vph": 4601.6
    }
   }
  ],
@@ -85,217 +107,212 @@
   {
    "id": "agFL1Psdj5g",
    "title": "Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6",
-   "views": 885449,
-   "likes": 20787,
-   "comments": 11,
-   "hours": 5.2,
-   "vph": 170869.3,
+   "views": 8446497,
+   "likes": 53898,
+   "comments": 23,
+   "hours": 16.0,
+   "vph": 527382.2,
    "themes": [
     "🎱 Aktivitäten & Alltag"
    ]
   },
   {
-   "id": "VzYbXndAb4A",
+   "id": "DLx0hIzHes0",
    "title": "Do you know this feeling? gta gta6 shorts",
-   "views": 2974773,
-   "likes": 20361,
+   "views": 2760435,
+   "likes": 44017,
+   "comments": 8,
+   "hours": 9.2,
+   "vph": 299837.1,
+   "themes": []
+  },
+  {
+   "id": "-ndsC0-0_Ac",
+   "title": "gta gta6 shorts",
+   "views": 946477,
+   "likes": 7437,
+   "comments": 10,
+   "hours": 22.2,
+   "vph": 42617.5,
+   "themes": []
+  },
+  {
+   "id": "BnYSfTLfSyg",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 420710,
+   "likes": 2498,
    "comments": 1,
-   "hours": 19.4,
-   "vph": 153564.6,
+   "hours": 10.2,
+   "vph": 41224.5,
    "themes": []
   },
   {
-   "id": "Z0QYZTH6o2k",
-   "title": "Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis…",
-   "views": 1292610,
-   "likes": 0,
-   "comments": 27,
-   "hours": 21.3,
-   "vph": 60689.6,
-   "themes": []
-  },
-  {
-   "id": "Zr80Q3XlNhk",
-   "title": "Tu set de consola gta 6 🤩🕹️",
-   "views": 711569,
-   "likes": 7791,
-   "comments": 425,
-   "hours": 13.4,
-   "vph": 53227.6,
-   "themes": []
-  },
-  {
-   "id": "36NBWaNekzA",
-   "title": "Has this ever happened to you gta gta6 shorts",
-   "views": 852237,
-   "likes": 5909,
-   "comments": 5,
-   "hours": 19.4,
-   "vph": 44000.1,
+   "id": "gZ_WMSIcbvI",
+   "title": "家庭 搞笑 日常 医生 护士 gta gta6 shorts",
+   "views": 548272,
+   "likes": 5308,
+   "comments": 1,
+   "hours": 15.7,
+   "vph": 34919.2,
    "themes": []
   }
  ],
  "woerter": [
   [
-   "viral",
-   18
-  ],
-  [
-   "vice",
-   15
-  ],
-  [
-   "city",
-   15
-  ],
-  [
-   "moments",
-   13
-  ],
-  [
-   "clap",
-   11
-  ],
-  [
-   "boom",
-   11
-  ],
-  [
-   "trend",
-   11
-  ],
-  [
-   "ranking",
-   9
-  ],
-  [
    "gaming",
-   8
+   17
+  ],
+  [
+   "viral",
+   16
   ],
   [
    "gtavi",
-   6
+   11
+  ],
+  [
+   "vice",
+   10
+  ],
+  [
+   "city",
+   10
+  ],
+  [
+   "trend",
+   9
+  ],
+  [
+   "boom",
+   9
+  ],
+  [
+   "clap",
+   9
+  ],
+  [
+   "moments",
+   8
+  ],
+  [
+   "ranking",
+   5
   ]
  ],
  "top10": [
   {
-   "id": "QbaLtYXzlRY",
-   "title": "GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho…",
-   "views": 6254243,
-   "likes": 0,
-   "comments": 4301,
-   "hours": 20.3,
-   "vph": 308233.0,
-   "themes": [
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
    "id": "agFL1Psdj5g",
    "title": "Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6",
-   "views": 885449,
-   "likes": 20787,
-   "comments": 11,
-   "hours": 5.2,
-   "vph": 170869.3,
+   "views": 8446497,
+   "likes": 53898,
+   "comments": 23,
+   "hours": 16.0,
+   "vph": 527382.2,
    "themes": [
     "🎱 Aktivitäten & Alltag"
    ]
   },
   {
-   "id": "VzYbXndAb4A",
+   "id": "DLx0hIzHes0",
    "title": "Do you know this feeling? gta gta6 shorts",
-   "views": 2974773,
-   "likes": 20361,
-   "comments": 1,
-   "hours": 19.4,
-   "vph": 153564.6,
+   "views": 2760435,
+   "likes": 44017,
+   "comments": 8,
+   "hours": 9.2,
+   "vph": 299837.1,
    "themes": []
   },
   {
-   "id": "Lo959AAdje0",
-   "title": "It’s either this or walk, Lu 🛶 gta6 gaming shorts",
-   "views": 2192240,
-   "likes": 50795,
-   "comments": 373,
-   "hours": 15.4,
-   "vph": 142242.2,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia"
-   ]
-  },
-  {
-   "id": "5veM5BP_6NA",
-   "title": "Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2902290,
+   "id": "IRLLqouPjQs",
+   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 1809500,
    "likes": 0,
-   "comments": 164,
-   "hours": 21.9,
-   "vph": 132700.9,
+   "comments": 10,
+   "hours": 22.4,
+   "vph": 80781.0,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "h3q_gyHP40A",
-   "title": "a dinâmica de Jason e Lucia gta6 games viral",
-   "views": 1952003,
-   "likes": 31135,
-   "comments": 876,
-   "hours": 14.9,
-   "vph": 131272.9,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "🧑 Jason & Lucia",
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "UxMQ_QEAAf4",
-   "title": "Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral",
-   "views": 2084715,
-   "likes": 8997,
-   "comments": 9,
-   "hours": 16.9,
-   "vph": 123556.4,
+   "id": "RR_7raJhNCQ",
+   "title": "Boom Clap Trend 😳 VICE CITY GTA 6 GAMEPLAY shorts viral ytshorts",
+   "views": 692441,
+   "likes": 5176,
+   "comments": 0,
+   "hours": 9.0,
+   "vph": 77297.6,
    "themes": [
     "🌴 Vice City & Leonida"
    ]
   },
   {
-   "id": "aA2tNwn-_3E",
-   "title": "Did Rockstar Just Reveal the PS6 Before Sony?!💀 gta6 ps6",
-   "views": 1256424,
-   "likes": 6474,
-   "comments": 171,
-   "hours": 18.7,
-   "vph": 67182.2,
-   "themes": [
-    "🚗 Autos & Crashs",
-    "🗺️ Orte & Geheimnisse"
-   ]
-  },
-  {
-   "id": "xYqu_7WAY9w",
-   "title": "Ele tentou viajar de avião SEM PASSAGEM no GTA 6 shorts",
-   "views": 799869,
-   "likes": 17817,
-   "comments": 55,
-   "hours": 12.4,
-   "vph": 64302.0,
-   "themes": [
-    "🌴 Vice City & Leonida"
-   ]
-  },
-  {
-   "id": "Z0QYZTH6o2k",
-   "title": "Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis…",
-   "views": 1292610,
+   "id": "tmu5n78ulUc",
+   "title": "Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral",
+   "views": 641254,
    "likes": 0,
-   "comments": 27,
-   "hours": 21.3,
-   "vph": 60689.6,
+   "comments": 4,
+   "hours": 9.0,
+   "vph": 71641.3,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "g1ECEUL_-m4",
+   "title": "This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts",
+   "views": 1452408,
+   "likes": 41185,
+   "comments": 189,
+   "hours": 23.9,
+   "vph": 60648.8,
+   "themes": [
+    "🚗 Autos & Crashs",
+    "💥 Physik & Glitches"
+   ]
+  },
+  {
+   "id": "lD_D9vMYi0k",
+   "title": "los npc pueden recibir daño en el oido en gta6",
+   "views": 1296904,
+   "likes": 19564,
+   "comments": 142,
+   "hours": 21.7,
+   "vph": 59675.6,
+   "themes": [
+    "🧍 NPC-Reaktionen"
+   ]
+  },
+  {
+   "id": "-ndsC0-0_Ac",
+   "title": "gta gta6 shorts",
+   "views": 946477,
+   "likes": 7437,
+   "comments": 10,
+   "hours": 22.2,
+   "vph": 42617.5,
+   "themes": []
+  },
+  {
+   "id": "QfPgmg4KXWQ",
+   "title": "Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY Shorts viral",
+   "views": 391286,
+   "likes": 891,
+   "comments": 6,
+   "hours": 9.2,
+   "vph": 42498.7,
+   "themes": [
+    "🌴 Vice City & Leonida"
+   ]
+  },
+  {
+   "id": "BnYSfTLfSyg",
+   "title": "Travel together, share bitter and sweet gta gta6 shorts",
+   "views": 420710,
+   "likes": 2498,
+   "comments": 1,
+   "hours": 10.2,
+   "vph": 41224.5,
    "themes": []
   }
  ],
