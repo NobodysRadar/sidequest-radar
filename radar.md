@@ -1,45 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 31.12.2026, 00:38 Uhr
+# 🎮 Sidequest-Radar – Stand 31.12.2026, 07:22 Uhr
 
-Gesichtet: **142 GTA-6-Shorts** der letzten 24 Std. · Median 10.480 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **136 GTA-6-Shorts** der letzten 24 Std. · Median 9.283 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🧑 Jason & Lucia | 23 | 22 | 771.356 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… (446.115) | `QbaLtYXzlRY` |
-| 2 | 🌴 Vice City & Leonida | 25 | 24 | 607.899 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral (86.227) | `UxMQ_QEAAf4` |
-| 3 | 🚗 Autos & Crashs | 17 | 16 | 184.203 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… (63.887) | `Qtxo5EyDA3U` |
-| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 129.830 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… (63.887) | `Qtxo5EyDA3U` |
-| 5 | 💥 Physik & Glitches | 12 | 12 | 93.118 | Did this glitch break my game? gta6 (36.936) | `d7KhShtOOtU` |
-| 6 | 🔫 Waffen & Überfälle | 3 | 3 | 42.705 | Jason choosing his weapon in GTA VI be like:q (22.221) | `iqNw8cIwRhY` |
-| 7 | 🚤 Boote & Wasser | 3 | 3 | 15.151 | You Can SHOOT This Bank VAULT Open in GTA 6 🤯 (12.461) | `noU3wMran8E` |
-| 8 | 🧍 NPC-Reaktionen | 3 | 3 | 11.400 | I Should've Listened to This NPC in GTA 6... (8.023) | `L-naiWB_Fxw` |
+| 1 | 🧑 Jason & Lucia | 24 | 23 | 818.207 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… (308.233) | `QbaLtYXzlRY` |
+| 2 | 🌴 Vice City & Leonida | 26 | 25 | 716.237 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (132.701) | `5veM5BP_6NA` |
+| 3 | 🚗 Autos & Crashs | 19 | 19 | 532.400 | It’s either this or walk, Lu 🛶 gta6 gaming shorts (142.242) | `Lo959AAdje0` |
+| 4 | 🗺️ Orte & Geheimnisse | 8 | 8 | 114.073 | Did Rockstar Just Reveal the PS6 Before Sony?!💀 gta6 ps6 (67.182) | `aA2tNwn-_3E` |
+| 5 | 💥 Physik & Glitches | 11 | 10 | 92.896 | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! gta6 shorts (39.612) | `g1ECEUL_-m4` |
+| 6 | 🚓 Polizei & Verfolgung | 3 | 3 | 74.144 | You wanted GTA 6. Claude gave you this 🚔 (60.604) | `oy2UywwK860` |
+| 7 | 🔫 Waffen & Überfälle | 3 | 3 | 23.221 | Jason choosing his weapon in GTA VI be like:q (18.947) | `iqNw8cIwRhY` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Do you know this feeling? gta gta6 shorts | 206.015 | 12.6 | `VzYbXndAb4A` |
-| GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 104.173 | 23.0 | `KGLB8-XQ2Hk` |
-| Tu set de consola gta 6 🤩🕹️ | 91.653 | 6.6 | `Zr80Q3XlNhk` |
-| GTA VI Policajt mě nenechá na pokoji 😤 | 54.916 | 10.6 | `BaI3_O2Xpro` |
-| Has this ever happened to you gta gta6 shorts | 50.127 | 12.6 | `36NBWaNekzA` |
+| Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 | 170.869 | 5.2 | `agFL1Psdj5g` |
+| Do you know this feeling? gta gta6 shorts | 153.565 | 19.4 | `VzYbXndAb4A` |
+| Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 60.690 | 21.3 | `Z0QYZTH6o2k` |
+| Tu set de consola gta 6 🤩🕹️ | 53.228 | 13.4 | `Zr80Q3XlNhk` |
+| Has this ever happened to you gta gta6 shorts | 44.000 | 19.4 | `36NBWaNekzA` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (18) · city (15) · vice (15) · trend (12) · clap (12) · boom (12) · moments (10) · gtavi (9) · gaming (9) · rockstar (5)
+viral (18) · vice (15) · city (15) · moments (13) · clap (11) · boom (11) · trend (11) · ranking (9) · gaming (8) · gtavi (6)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… | 6.049.510 | 13.6 | 446.115 | `QbaLtYXzlRY` |
-| 2 | Do you know this feeling? gta gta6 shorts | 2.604.290 | 12.6 | 206.015 | `VzYbXndAb4A` |
-| 3 | GTA IV OLD vs GTA VI UPGRADED Characters! GTAIV GTAVI GTAV GTACharact… | 2.392.007 | 23.0 | 104.173 | `KGLB8-XQ2Hk` |
-| 4 | Tu set de consola gta 6 🤩🕹️ | 608.409 | 6.6 | 91.653 | `Zr80Q3XlNhk` |
-| 5 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral | 874.545 | 10.1 | 86.227 | `UxMQ_QEAAf4` |
-| 6 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.299.726 | 15.1 | 85.843 | `5veM5BP_6NA` |
-| 7 | Cupid Jason Shoots Himself in the Forehead! 🏹 shorts gta6 | 1.485.569 | 21.6 | 68.862 | `OabP6pSiNiU` |
-| 8 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret Ne… | 1.470.798 | 23.0 | 63.887 | `Qtxo5EyDA3U` |
-| 9 | Ele tentou viajar de avião SEM PASSAGEM no GTA 6 shorts | 358.244 | 5.7 | 62.750 | `xYqu_7WAY9w` |
-| 10 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.026.032 | 18.1 | 56.686 | `4-p3wreFq-M` |
+| 1 | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos GTA VI sho… | 6.254.243 | 20.3 | 308.233 | `QbaLtYXzlRY` |
+| 2 | Cactuc talk vs medic dance part 1 tf2 memes funny tf2edit gaming gta6 | 885.449 | 5.2 | 170.869 | `agFL1Psdj5g` |
+| 3 | Do you know this feeling? gta gta6 shorts | 2.974.773 | 19.4 | 153.565 | `VzYbXndAb4A` |
+| 4 | It’s either this or walk, Lu 🛶 gta6 gaming shorts | 2.192.240 | 15.4 | 142.242 | `Lo959AAdje0` |
+| 5 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 2.902.290 | 21.9 | 132.701 | `5veM5BP_6NA` |
+| 6 | a dinâmica de Jason e Lucia gta6 games viral | 1.952.003 | 14.9 | 131.273 | `h3q_gyHP40A` |
+| 7 | Jingle Bell x Brazilian VICE CITY GTA 6 GAMEPLAY shorts viral | 2.084.715 | 16.9 | 123.556 | `UxMQ_QEAAf4` |
+| 8 | Did Rockstar Just Reveal the PS6 Before Sony?!💀 gta6 ps6 | 1.256.424 | 18.7 | 67.182 | `aA2tNwn-_3E` |
+| 9 | Ele tentou viajar de avião SEM PASSAGEM no GTA 6 shorts | 799.869 | 12.4 | 64.302 | `xYqu_7WAY9w` |
+| 10 | Flower In A Hurricane – GTA 6 lyrics aesthetic WhatsApp Status Englis… | 1.292.610 | 21.3 | 60.690 | `Z0QYZTH6o2k` |
