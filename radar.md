@@ -1,44 +1,43 @@
-# 🎮 Sidequest-Radar – Stand 01.01.2027, 07:55 Uhr
+# 🎮 Sidequest-Radar – Stand 01.01.2027, 18:25 Uhr
 
-Gesichtet: **138 GTA-6-Shorts** der letzten 24 Std. · Median 7.932 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **144 GTA-6-Shorts** der letzten 24 Std. · Median 5.663 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 21 | 20 | 397.916 | Boom Clap Trend 😳 VICE CITY GTA 6 GAMEPLAY shorts viral ytshorts (94.055) | `RR_7raJhNCQ` |
-| 2 | 🚗 Autos & Crashs | 13 | 13 | 121.510 | GTA 6 - 99% of Players Didn’t Know This (27.280) | `bq1pQ5TzEWg` |
-| 3 | 🧑 Jason & Lucia | 16 | 15 | 120.511 | Jason vs Franklin Best Partner 💀🔥 GTA 6 vs GTA 5 gta6 gta5 shorts (27.580) | `9zO4SEEZYSk` |
-| 4 | 💥 Physik & Glitches | 7 | 6 | 39.418 | GTA 5 vs GTA 6 - Train Hits Car Door! 🚆💥😳 gta5 gta6 gtavi gtacomparis… (14.275) | `9reidXfvomU` |
-| 5 | 🗺️ Orte & Geheimnisse | 3 | 3 | 38.748 | GTA 6 - 99% of Players Didn’t Know This (27.280) | `bq1pQ5TzEWg` |
-| 6 | 📱 Handy & Social Media | 4 | 4 | 26.362 | 🔴NEW - Robbing BANK and GANGS in GTA 6 (17.997) | `aHPHZEENDF8` |
-| 7 | 🧍 NPC-Reaktionen | 3 | 3 | 17.251 | GTA 5 vs GTA 6 - How Alive The Streets Feel (11.447) | `emTmMLWVFX0` |
+| 1 | 🌴 Vice City & Leonida | 18 | 17 | 1.615.795 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (366.849) | `DFxT6nyZ3uA` |
+| 2 | 🚗 Autos & Crashs | 14 | 13 | 462.897 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (366.849) | `DFxT6nyZ3uA` |
+| 3 | 🧑 Jason & Lucia | 21 | 20 | 154.595 | resumindo Jason e Lúcia no GTA 6 meme memes gta6shorts gta6 animação (26.816) | `0V1s4i6KXFI` |
+| 4 | 🗺️ Orte & Geheimnisse | 5 | 5 | 20.502 | How Many NUKES Does It Take To Wipe Out GTA 6?! (9.602) | `1Oo1rlnlAZ8` |
+| 5 | 💥 Physik & Glitches | 8 | 7 | 18.926 | Switching Characters Before a Helicopter Crash in GTA 6! (4.708) | `Pv3UnUV_ngU` |
+| 6 | 🚓 Polizei & Verfolgung | 4 | 4 | 11.894 | HOW TO ROB POLICE STATION IN GTA 6 UNDETECED! 🚓🚨 gta gta6 (5.389) | `Hk73h4Dkv3c` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Do you know this feeling? gta gta6 shorts | 307.131 | 22.9 | `DLx0hIzHes0` |
-| gta gta6 shorts | 135.850 | 8.9 | `jGIR5Y6nvoM` |
-| Bro used a cheat code for GTA 6 | 91.368 | 14.0 | `a9rFyRJiTHM` |
-| ENCONTRÉ MI CASA EN GTA 6 😳 gta gta6 gtav gta5 | 70.847 | 9.7 | `hE8fdWEix-I` |
-| I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr… | 62.794 | 16.3 | `JG7DG77I4X8` |
+| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 343.311 | 6.4 | `BykjmhLs554` |
+| gta gta6 shorts | 151.150 | 19.4 | `jGIR5Y6nvoM` |
+| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 115.826 | 7.4 | `W8hTgzqH7Wg` |
+| ক্লাসরুমের বেঞ্চের নিচে গোপন বাঙ্কার বানিয়ে GTA 6 খেলার জিনিয়াস বুদ্ধি | 101.993 | 3.5 | `m-Qt46sc00Y` |
+| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 99.707 | 6.4 | `MXjHucO1hYM` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-viral (20) · city (16) · vice (16) · trend (13) · moments (13) · clap (12) · boom (12) · ranking (11) · gaming (7) · funniest (7)
+viral (14) · clap (11) · city (11) · trend (11) · vice (11) · boom (11) · moments (11) · ranking (10) · year (9) · happy (9)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Do you know this feeling? gta gta6 shorts | 7.039.071 | 22.9 | 307.131 | `DLx0hIzHes0` |
-| 2 | gta gta6 shorts | 1.211.391 | 8.9 | 135.850 | `jGIR5Y6nvoM` |
-| 3 | Boom Clap Trend 😳 VICE CITY GTA 6 GAMEPLAY shorts viral ytshorts | 2.132.265 | 22.7 | 94.055 | `RR_7raJhNCQ` |
-| 4 | Bro used a cheat code for GTA 6 | 1.275.725 | 14.0 | 91.368 | `a9rFyRJiTHM` |
-| 5 | ENCONTRÉ MI CASA EN GTA 6 😳 gta gta6 gtav gta5 | 689.297 | 9.7 | 70.847 | `hE8fdWEix-I` |
-| 6 | I Played Draw Bridge Game in GTA 6 Gameplay 😱 Draw BridgeChallenge cr… | 1.022.639 | 16.3 | 62.794 | `JG7DG77I4X8` |
-| 7 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.398.416 | 22.7 | 61.704 | `tmu5n78ulUc` |
-| 8 | GTA 6 vs Doomsday youtubeshorts shorts | 520.741 | 11.9 | 43.702 | `__A3ASzBl20` |
-| 9 | Has this ever happened to you gta gta6 shorts | 847.715 | 19.9 | 42.572 | `HQqt_6sAo6Q` |
-| 10 | Papa Ke Bister Ka Hava 🥰😂 gullibulli gta5 gta 6 viral Video Cartoon | 702.091 | 17.4 | 40.341 | `1pA5SiYvUGE` |
+| 1 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 4.780.330 | 13.0 | 366.849 | `DFxT6nyZ3uA` |
+| 2 | Boom Clap Trend 😳 VICE CITY GTA 6 GAMEPLAY shorts viral ytshorts | 4.940.076 | 14.1 | 350.838 | `lkaaMM07cjA` |
+| 3 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 2.202.318 | 6.4 | 343.311 | `BykjmhLs554` |
+| 4 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 4.271.059 | 12.7 | 335.206 | `QkaVBZI2onY` |
+| 5 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.827.095 | 6.9 | 265.226 | `iCJ98Mm4wIM` |
+| 6 | gta gta6 shorts | 2.935.071 | 19.4 | 151.150 | `jGIR5Y6nvoM` |
+| 7 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 859.616 | 7.4 | 115.826 | `W8hTgzqH7Wg` |
+| 8 | ক্লাসরুমের বেঞ্চের নিচে গোপন বাঙ্কার বানিয়ে GTA 6 খেলার জিনিয়াস বুদ্ধি | 358.724 | 3.5 | 101.993 | `m-Qt46sc00Y` |
+| 9 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 639.473 | 6.4 | 99.707 | `MXjHucO1hYM` |
+| 10 | gta gta6 shorts | 1.809.028 | 20.4 | 88.629 | `T-06j5IqZc0` |
