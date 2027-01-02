@@ -1,43 +1,44 @@
-# 🎮 Sidequest-Radar – Stand 02.01.2027, 07:16 Uhr
+# 🎮 Sidequest-Radar – Stand 02.01.2027, 14:52 Uhr
 
-Gesichtet: **145 GTA-6-Shorts** der letzten 24 Std. · Median 9.749 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
+Gesichtet: **145 GTA-6-Shorts** der letzten 24 Std. · Median 7.364 Aufrufe/Std. · Quelle: YouTube. Gespeichert werden nur Zahlen, gekürzte Titel und Video-IDs.
 
 ## ✅ Bestätigte Trends (mind. 3 Videos von 3 Kanälen)
 
 | Rang | Thema | Videos | Kanäle | Aufrufe/Std. gesamt | Spitzen-Video (Aufrufe/Std.) | Video-ID |
 |---|---|---|---|---|---|---|
-| 1 | 🌴 Vice City & Leonida | 26 | 22 | 787.286 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral (162.364) | `iCJ98Mm4wIM` |
-| 2 | 🧑 Jason & Lucia | 18 | 18 | 268.548 | Best GTA Friendship 🤯🔥 gta6 gta5 shorts (54.074) | `pcmO6kUoqRE` |
-| 3 | 🚗 Autos & Crashs | 16 | 16 | 231.185 | Best GTA Friendship 🤯🔥 gta6 gta5 shorts (54.074) | `pcmO6kUoqRE` |
-| 4 | 🗺️ Orte & Geheimnisse | 9 | 8 | 91.189 | GTA 6: Jason & Lucia Outsmarted the Cops! 😂 Which Picture Is Hidden? … (29.583) | `s-4p6zSah0o` |
-| 5 | 💥 Physik & Glitches | 5 | 5 | 31.662 | GTA 6 VS RDR 2 VS GTA 5 - Sticky Bomb Comparison (14.158) | `kCGgkUtU2Jg` |
-| 6 | 📱 Handy & Social Media | 3 | 3 | 20.498 | 🔴NEW - Robbing BANK and GANGS in GTA 6 (17.457) | `HDpAdVL5S7M` |
+| 1 | 🌴 Vice City & Leonida | 22 | 21 | 938.570 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY memes usa (329.044) | `pmKWTCuOKbg` |
+| 2 | 🧑 Jason & Lucia | 27 | 26 | 249.701 | GTA VI Jason & Lucia Zombie DIY Cardboard Challenge Game! (53.545) | `c8iGhVOac9c` |
+| 3 | 🚗 Autos & Crashs | 25 | 25 | 134.467 | VIAJAR AL ESPACIO EN GTA 6🚀 espacio humor gtaonline gta6 gtavi (25.430) | `5vvNDHF_3Kg` |
+| 4 | 🗺️ Orte & Geheimnisse | 12 | 11 | 60.992 | I Found A Hidden Taxi Detail In Gta 6😱 gta (13.314) | `W0mSgRifEac` |
+| 5 | 💥 Physik & Glitches | 14 | 14 | 51.590 | the physics in gta 6 make no sense 😭 (17.929) | `HYyz6W7Ewzg` |
+| 6 | 🚤 Boote & Wasser | 4 | 4 | 16.013 | Ranking GTA 6 funniest Animation Jason and lucia😂 (12.874) | `DnCgGnt_yrU` |
+| 7 | 🧍 NPC-Reaktionen | 7 | 7 | 13.586 | GTA 6 but it's an Anime Comedy 😂 Lucia & Jason Cute Reaction gta6 ani… (4.051) | `xWvNycUnv8Y` |
 
 ## 🔎 Gerüchte – unbestätigt, auf eigene Gefahr
 
 | Titel (gekürzt) | Aufrufe/Std. | Alter (Std.) | Video-ID |
 |---|---|---|---|
-| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 181.416 | 19.3 | `BykjmhLs554` |
-| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 74.804 | 20.3 | `W8hTgzqH7Wg` |
-| gta gta6 shorts | 68.715 | 7.3 | `M0meC2LV5-4` |
-| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 67.427 | 21.3 | `Q1Dlj9LHxjs` |
-| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 65.498 | 21.3 | `XjqIpAFCSrY` |
+| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 326.991 | 8.9 | `ebkJPott9QE` |
+| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 152.952 | 6.9 | `-ZYNH9LSJ3c` |
+| VIP Had a Bigger Heart Up His Sleeve 💛 shorts gta6 art | 139.047 | 11.8 | `lJ3u4FYt108` |
+| Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 122.097 | 4.9 | `TXr2mFJqsIA` |
+| ক্লাসরুমের বেঞ্চের নিচে গোপন বাঙ্কার বানিয়ে GTA 6 খেলার জিনিয়াস বুদ্ধি | 76.895 | 24.0 | `m-Qt46sc00Y` |
 
 ## 🆕 Auffällige Wörter (mind. 3 Kanäle, noch keinem Thema zugeordnet)
 
-vice (17) · city (17) · viral (17) · boom (14) · trend (14) · clap (14) · happy (11) · year (11) · gtavi (7) · moments (5)
+trend (15) · vice (15) · city (15) · viral (15) · clap (14) · boom (14) · ranking (9) · moments (9) · year (7) · gtavi (7)
 
 ## 🏆 Top 10 nach Aufrufen pro Stunde
 
 | # | Titel (gekürzt) | Aufrufe | Alter (Std.) | Aufrufe/Std. | Video-ID |
 |---|---|---|---|---|---|
-| 1 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 3.494.457 | 19.3 | 181.416 | `BykjmhLs554` |
-| 2 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 3.204.417 | 19.7 | 162.364 | `iCJ98Mm4wIM` |
-| 3 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.073.470 | 8.2 | 130.598 | `9KD6XtJh1Rk` |
-| 4 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 1.516.197 | 20.3 | 74.804 | `W8hTgzqH7Wg` |
-| 5 | gta gta6 shorts | 499.459 | 7.3 | 68.715 | `M0meC2LV5-4` |
-| 6 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 1.433.998 | 21.3 | 67.427 | `Q1Dlj9LHxjs` |
-| 7 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 1.393.036 | 21.3 | 65.498 | `XjqIpAFCSrY` |
-| 8 | shorts gta gta6 | 1.292.488 | 20.2 | 63.980 | `ZE52fvTPxao` |
-| 9 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 1.187.295 | 19.3 | 61.643 | `MXjHucO1hYM` |
-| 10 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 1.262.650 | 21.8 | 58.002 | `Ap4Qx-aghlY` |
+| 1 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY memes usa | 3.970.127 | 12.1 | 329.044 | `pmKWTCuOKbg` |
+| 2 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 2.900.440 | 8.9 | 326.991 | `ebkJPott9QE` |
+| 3 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 1.051.217 | 6.9 | 152.952 | `-ZYNH9LSJ3c` |
+| 4 | VIP Had a Bigger Heart Up His Sleeve 💛 shorts gta6 art | 1.647.609 | 11.8 | 139.047 | `lJ3u4FYt108` |
+| 5 | Happy New Year! 🎉 (≧ω≦ )♪ gta gta6 shorts | 594.591 | 4.9 | 122.097 | `TXr2mFJqsIA` |
+| 6 | Boom Clap Trend VICE CITY X GTA 6 GAMEPLAY shorts viral | 2.493.188 | 22.3 | 111.653 | `OfrFk8-0Ia0` |
+| 7 | Boom Clap Trend 😱 VICE CITY GTA 6 GAMEPLAY shorts viral | 1.321.715 | 15.8 | 83.507 | `9KD6XtJh1Rk` |
+| 8 | Boom Clap Trend VICE CITY GTA 6 GAMEPLAY shorts viral | 350.198 | 4.4 | 80.191 | `zqnd4iYcDi8` |
+| 9 | ক্লাসরুমের বেঞ্চের নিচে গোপন বাঙ্কার বানিয়ে GTA 6 খেলার জিনিয়াস বুদ্ধি | 1.843.355 | 24.0 | 76.895 | `m-Qt46sc00Y` |
+| 10 | The GTA 6 mods just keep getting even more insane | 996.244 | 15.4 | 64.563 | `uuWUrSPdEkY` |
